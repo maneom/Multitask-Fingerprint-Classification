@@ -1,0 +1,2 @@
+'Arch':0, 'Left Loop':1, 'Right Loop':2, 'Tented Arch':3,'Whorl':4
+'M':0, 'F':1

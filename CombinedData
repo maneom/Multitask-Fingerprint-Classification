@@ -1,0 +1,1001 @@
+,annotation_id,annotator,created_at,id,image,label,lead_time,updated_at,image_name,gender
+0,1,1,2025-04-26T15:01:07.556397Z,1,/data/upload/1/821da386-1__M_Left_index_finger.BMP,Whorl,23.657,2025-04-26T15:01:07.556414Z,1__M_Left_index_finger.BMP,M
+1,3,1,2025-04-26T15:02:01.913358Z,2,/data/upload/1/c5e00288-1__M_Left_little_finger.BMP,Arch,23.799,2025-04-26T15:02:01.913404Z,1__M_Left_little_finger.BMP,M
+2,2,1,2025-04-26T15:01:34.918945Z,3,/data/upload/1/ac2b6536-1__M_Left_middle_finger.BMP,Whorl,3.642,2025-04-26T15:01:34.918960Z,1__M_Left_middle_finger.BMP,M
+3,4,1,2025-04-26T15:03:56.923799Z,4,/data/upload/1/779c17a8-1__M_Left_ring_finger.BMP,Arch,29.264,2025-04-26T15:03:56.923821Z,1__M_Left_ring_finger.BMP,M
+4,5,1,2025-04-26T15:04:13.615352Z,5,/data/upload/1/3d7d040b-1__M_Left_thumb_finger.BMP,Arch,13.447,2025-04-26T15:04:13.615367Z,1__M_Left_thumb_finger.BMP,M
+5,6,1,2025-04-26T15:04:23.554619Z,6,/data/upload/1/1514ae15-1__M_Right_index_finger.BMP,Whorl,8.268,2025-04-26T15:04:23.554634Z,1__M_Right_index_finger.BMP,M
+6,7,1,2025-04-26T15:04:52.159326Z,7,/data/upload/1/31c81691-1__M_Right_little_finger.BMP,Arch,26.212,2025-04-26T15:04:52.159341Z,1__M_Right_little_finger.BMP,M
+7,8,1,2025-04-26T15:05:04.688833Z,8,/data/upload/1/af5f2435-1__M_Right_middle_finger.BMP,Whorl,9.6,2025-04-26T15:05:04.688849Z,1__M_Right_middle_finger.BMP,M
+8,9,1,2025-04-26T15:05:18.837095Z,9,/data/upload/1/45386969-1__M_Right_ring_finger.BMP,Whorl,11.67,2025-04-26T15:05:18.837110Z,1__M_Right_ring_finger.BMP,M
+9,10,1,2025-04-26T15:06:37.599791Z,10,/data/upload/1/b55d4baf-1__M_Right_thumb_finger.BMP,Left Loop,45.556,2025-04-26T15:06:37.599806Z,1__M_Right_thumb_finger.BMP,M
+10,11,1,2025-04-26T15:06:48.674606Z,11,/data/upload/1/12998748-2__F_Left_index_finger.BMP,Arch,9.832,2025-04-26T15:06:48.674621Z,2__F_Left_index_finger.BMP,F
+11,12,1,2025-04-26T15:07:09.736106Z,12,/data/upload/1/9f4e06e5-2__F_Left_little_finger.BMP,Left Loop,15.957,2025-04-26T15:07:09.736134Z,2__F_Left_little_finger.BMP,F
+12,13,1,2025-04-26T15:07:19.485528Z,13,/data/upload/1/cf9bb630-2__F_Left_middle_finger.BMP,Right Loop,7.732,2025-04-26T15:07:19.485543Z,2__F_Left_middle_finger.BMP,F
+13,14,1,2025-04-26T15:07:37.883927Z,14,/data/upload/1/8ce90a25-2__F_Left_ring_finger.BMP,Arch,16.565,2025-04-26T15:07:37.883946Z,2__F_Left_ring_finger.BMP,F
+14,15,1,2025-04-26T15:08:05.080538Z,15,/data/upload/1/a3f72265-2__F_Left_thumb_finger.BMP,Right Loop,25.257,2025-04-26T15:08:05.080554Z,2__F_Left_thumb_finger.BMP,F
+15,16,1,2025-04-26T15:08:47.598668Z,16,/data/upload/1/f86413dc-2__F_Right_index_finger.BMP,Left Loop,17.525,2025-04-26T15:08:47.598683Z,2__F_Right_index_finger.BMP,F
+16,17,1,2025-04-26T15:08:56.324021Z,17,/data/upload/1/d189ba0b-2__F_Right_little_finger.BMP,Arch,6.76,2025-04-26T15:08:56.324036Z,2__F_Right_little_finger.BMP,F
+17,18,1,2025-04-26T15:09:07.276361Z,18,/data/upload/1/089b2cad-2__F_Right_middle_finger.BMP,Left Loop,8.105,2025-04-26T15:09:07.276387Z,2__F_Right_middle_finger.BMP,F
+18,19,1,2025-04-26T15:09:26.050007Z,19,/data/upload/1/8f07b1d9-2__F_Right_ring_finger.BMP,Right Loop,15.952,2025-04-26T15:09:26.050025Z,2__F_Right_ring_finger.BMP,F
+19,20,1,2025-04-26T15:09:40.505017Z,20,/data/upload/1/dc01a0ef-2__F_Right_thumb_finger.BMP,Arch,11.755,2025-04-26T15:09:40.505034Z,2__F_Right_thumb_finger.BMP,F
+20,21,1,2025-04-26T15:09:49.186466Z,21,/data/upload/1/664e05a4-3__M_Left_index_finger.BMP,Arch,6.015,2025-04-26T15:09:49.186482Z,3__M_Left_index_finger.BMP,M
+21,22,1,2025-04-26T15:09:58.367734Z,22,/data/upload/1/42f88a15-3__M_Left_little_finger.BMP,Left Loop,6.834,2025-04-26T15:09:58.367752Z,3__M_Left_little_finger.BMP,M
+22,23,1,2025-04-26T15:10:08.800073Z,23,/data/upload/1/2f2522b6-3__M_Left_middle_finger.BMP,Arch,8.47,2025-04-26T15:10:08.800089Z,3__M_Left_middle_finger.BMP,M
+23,24,1,2025-04-26T15:10:36.956269Z,24,/data/upload/1/9de4fa76-3__M_Left_ring_finger.BMP,Arch,25.98,2025-04-26T15:10:36.956286Z,3__M_Left_ring_finger.BMP,M
+24,25,1,2025-04-26T15:10:45.166859Z,25,/data/upload/1/49e420a2-3__M_Left_thumb_finger.BMP,Right Loop,5.831,2025-04-26T15:10:45.166893Z,3__M_Left_thumb_finger.BMP,M
+25,29,1,2025-04-26T15:11:51.790901Z,26,/data/upload/1/2377d081-3__M_Right_index_finger.BMP,Arch,5.228,2025-04-26T15:11:51.790920Z,3__M_Right_index_finger.BMP,M
+26,30,1,2025-04-26T15:11:56.162930Z,27,/data/upload/1/08ea6a9c-3__M_Right_little_finger.BMP,Arch,8.119,2025-04-26T15:11:56.162959Z,3__M_Right_little_finger.BMP,M
+27,26,1,2025-04-26T15:11:08.585815Z,28,/data/upload/1/b3b2af1c-3__M_Right_middle_finger.BMP,Whorl,9.756,2025-04-26T15:11:08.585832Z,3__M_Right_middle_finger.BMP,M
+28,27,1,2025-04-26T15:11:19.169384Z,29,/data/upload/1/b36b4d8f-3__M_Right_ring_finger.BMP,Right Loop,8.673,2025-04-26T15:11:19.169400Z,3__M_Right_ring_finger.BMP,M
+29,28,1,2025-04-26T15:11:41.801725Z,30,/data/upload/1/51fc3d88-3__M_Right_thumb_finger.BMP,Arch,21.269,2025-04-26T15:11:41.801741Z,3__M_Right_thumb_finger.BMP,M
+30,31,1,2025-04-26T15:12:48.205548Z,31,/data/upload/1/99721b07-4__M_Left_index_finger.BMP,Right Loop,33.349,2025-04-26T15:12:48.205564Z,4__M_Left_index_finger.BMP,M
+31,32,1,2025-04-26T15:13:51.468622Z,32,/data/upload/1/193b4af7-4__M_Left_little_finger.BMP,Whorl,60.707,2025-04-26T15:13:51.468648Z,4__M_Left_little_finger.BMP,M
+32,33,1,2025-04-26T15:14:03.553136Z,33,/data/upload/1/653779df-4__M_Left_middle_finger.BMP,Arch,10.822,2025-04-26T15:14:03.553152Z,4__M_Left_middle_finger.BMP,M
+33,34,1,2025-04-26T15:14:26.852115Z,34,/data/upload/1/ea10d11d-4__M_Left_ring_finger.BMP,Left Loop,22.043,2025-04-26T15:14:26.852132Z,4__M_Left_ring_finger.BMP,M
+34,35,1,2025-04-26T15:14:31.989724Z,35,/data/upload/1/f05f4ef0-4__M_Left_thumb_finger.BMP,Arch,3.177,2025-04-26T15:14:31.989740Z,4__M_Left_thumb_finger.BMP,M
+35,36,1,2025-04-26T15:14:39.817204Z,36,/data/upload/1/862cbbd6-4__M_Right_index_finger.BMP,Whorl,5.969,2025-04-26T15:14:39.817220Z,4__M_Right_index_finger.BMP,M
+36,37,1,2025-04-26T15:14:44.311976Z,37,/data/upload/1/70af5ee7-4__M_Right_little_finger.BMP,Arch,3.399,2025-04-26T15:14:44.311992Z,4__M_Right_little_finger.BMP,M
+37,38,1,2025-04-26T15:14:55.375660Z,38,/data/upload/1/aae74e7a-4__M_Right_middle_finger.BMP,Arch,9.472,2025-04-26T15:14:55.375676Z,4__M_Right_middle_finger.BMP,M
+38,39,1,2025-04-26T15:15:02.322261Z,39,/data/upload/1/ef5eda85-4__M_Right_ring_finger.BMP,Arch,5.276,2025-04-26T15:15:02.322278Z,4__M_Right_ring_finger.BMP,M
+39,40,1,2025-04-26T15:15:07.339818Z,40,/data/upload/1/4b433dd0-4__M_Right_thumb_finger.BMP,Arch,3.76,2025-04-26T15:15:07.339835Z,4__M_Right_thumb_finger.BMP,M
+40,41,1,2025-04-26T15:15:11.483305Z,41,/data/upload/1/98d7dd60-5__M_Left_index_finger.BMP,Whorl,3.021,2025-04-26T15:15:11.483321Z,5__M_Left_index_finger.BMP,M
+41,42,1,2025-04-26T15:15:22.393322Z,42,/data/upload/1/c24a894d-5__M_Left_little_finger.BMP,Left Loop,9.334,2025-04-26T15:15:22.393348Z,5__M_Left_little_finger.BMP,M
+42,43,1,2025-04-26T15:15:28.992820Z,43,/data/upload/1/d070dc76-5__M_Left_middle_finger.BMP,Arch,5.392,2025-04-26T15:15:28.992836Z,5__M_Left_middle_finger.BMP,M
+43,44,1,2025-04-26T15:15:41.277578Z,44,/data/upload/1/2a51ef22-5__M_Left_ring_finger.BMP,Left Loop,11.028,2025-04-26T15:15:41.277608Z,5__M_Left_ring_finger.BMP,M
+44,45,1,2025-04-26T15:15:46.911783Z,45,/data/upload/1/3c267bb9-5__M_Left_thumb_finger.BMP,Whorl,3.296,2025-04-26T15:15:46.911799Z,5__M_Left_thumb_finger.BMP,M
+45,46,1,2025-04-26T15:16:06.587292Z,46,/data/upload/1/43f033dd-5__M_Right_index_finger.BMP,Tented Arch,18.459,2025-04-26T15:16:06.587308Z,5__M_Right_index_finger.BMP,M
+46,47,1,2025-04-26T15:16:17.529925Z,47,/data/upload/1/99ba13fb-5__M_Right_little_finger.BMP,Tented Arch,9.705,2025-04-26T15:16:17.529945Z,5__M_Right_little_finger.BMP,M
+47,48,1,2025-04-26T15:16:24.147695Z,48,/data/upload/1/8d98ddfb-5__M_Right_middle_finger.BMP,Arch,5.298,2025-04-26T15:16:24.147712Z,5__M_Right_middle_finger.BMP,M
+48,49,1,2025-04-26T15:16:30.596002Z,49,/data/upload/1/1678fb30-5__M_Right_ring_finger.BMP,Arch,4.935,2025-04-26T15:16:30.596019Z,5__M_Right_ring_finger.BMP,M
+49,50,1,2025-04-26T15:16:35.145558Z,50,/data/upload/1/c2b78bb8-5__M_Right_thumb_finger.BMP,Whorl,3.379,2025-04-26T15:16:35.145574Z,5__M_Right_thumb_finger.BMP,M
+50,51,1,2025-04-26T15:16:45.967238Z,51,/data/upload/1/71fdc05b-6__M_Left_index_finger.BMP,Arch,9.45,2025-04-26T15:16:45.967262Z,6__M_Left_index_finger.BMP,M
+51,52,1,2025-04-26T15:16:49.718487Z,52,/data/upload/1/039aa4ea-6__M_Left_little_finger.BMP,Arch,2.666,2025-04-26T15:16:49.718503Z,6__M_Left_little_finger.BMP,M
+52,53,1,2025-04-26T15:16:57.253126Z,53,/data/upload/1/7aeed506-6__M_Left_middle_finger.BMP,Arch,5.33,2025-04-26T15:16:57.253141Z,6__M_Left_middle_finger.BMP,M
+53,54,1,2025-04-26T15:17:02.905678Z,54,/data/upload/1/4f3b025c-6__M_Left_ring_finger.BMP,Tented Arch,4.287,2025-04-26T15:17:02.905693Z,6__M_Left_ring_finger.BMP,M
+54,55,1,2025-04-26T15:17:16.604694Z,55,/data/upload/1/1e21cbff-6__M_Left_thumb_finger.BMP,Right Loop,12.541,2025-04-26T15:17:16.604711Z,6__M_Left_thumb_finger.BMP,M
+55,56,1,2025-04-26T15:17:22.185020Z,56,/data/upload/1/60b0aa08-6__M_Right_index_finger.BMP,Left Loop,3.87,2025-04-26T15:17:22.185037Z,6__M_Right_index_finger.BMP,M
+56,57,1,2025-04-26T15:17:28.957651Z,57,/data/upload/1/d4934509-6__M_Right_little_finger.BMP,Right Loop,5.295,2025-04-26T15:17:28.957669Z,6__M_Right_little_finger.BMP,M
+57,58,1,2025-04-26T15:17:34.256514Z,58,/data/upload/1/f9dd0003-6__M_Right_middle_finger.BMP,Arch,4.19,2025-04-26T15:17:34.256529Z,6__M_Right_middle_finger.BMP,M
+58,59,1,2025-04-26T15:17:45.873549Z,59,/data/upload/1/054d1af0-6__M_Right_ring_finger.BMP,Right Loop,9.961,2025-04-26T15:17:45.873565Z,6__M_Right_ring_finger.BMP,M
+59,60,1,2025-04-26T15:17:51.993129Z,60,/data/upload/1/d422accb-6__M_Right_thumb_finger.BMP,Arch,4.861,2025-04-26T15:17:51.993145Z,6__M_Right_thumb_finger.BMP,M
+60,61,1,2025-04-26T15:17:56.633517Z,61,/data/upload/1/e2723b7f-7__M_Left_index_finger.BMP,Arch,2.926,2025-04-26T15:17:56.633533Z,7__M_Left_index_finger.BMP,M
+61,62,1,2025-04-26T15:18:00.923167Z,62,/data/upload/1/eab46a74-7__M_Left_little_finger.BMP,Arch,3.057,2025-04-26T15:18:00.923182Z,7__M_Left_little_finger.BMP,M
+62,63,1,2025-04-26T15:18:05.063828Z,63,/data/upload/1/b8cd40e7-7__M_Left_middle_finger.BMP,Arch,2.523,2025-04-26T15:18:05.063844Z,7__M_Left_middle_finger.BMP,M
+63,64,1,2025-04-26T15:18:09.265362Z,64,/data/upload/1/3be39840-7__M_Left_ring_finger.BMP,Arch,2.533,2025-04-26T15:18:09.265377Z,7__M_Left_ring_finger.BMP,M
+64,65,1,2025-04-26T15:18:14.121891Z,65,/data/upload/1/d825b44d-7__M_Left_thumb_finger.BMP,Arch,3.246,2025-04-26T15:18:14.121909Z,7__M_Left_thumb_finger.BMP,M
+65,66,1,2025-04-26T15:18:18.602319Z,66,/data/upload/1/bec462a0-7__M_Right_index_finger.BMP,Arch,2.7,2025-04-26T15:18:18.602335Z,7__M_Right_index_finger.BMP,M
+66,67,1,2025-04-26T15:18:23.197675Z,67,/data/upload/1/ba673b48-7__M_Right_little_finger.BMP,Arch,3.423,2025-04-26T15:18:23.197690Z,7__M_Right_little_finger.BMP,M
+67,68,1,2025-04-26T15:18:26.912969Z,68,/data/upload/1/41537ee6-7__M_Right_middle_finger.BMP,Arch,2.662,2025-04-26T15:18:26.912985Z,7__M_Right_middle_finger.BMP,M
+68,69,1,2025-04-26T15:18:32.315886Z,69,/data/upload/1/c4e77d14-7__M_Right_ring_finger.BMP,Arch,4.181,2025-04-26T15:18:32.315902Z,7__M_Right_ring_finger.BMP,M
+69,70,1,2025-04-26T15:18:39.722419Z,70,/data/upload/1/b37f702f-7__M_Right_thumb_finger.BMP,Left Loop,6.17,2025-04-26T15:18:39.722435Z,7__M_Right_thumb_finger.BMP,M
+70,71,1,2025-04-26T15:18:47.554502Z,71,/data/upload/1/9eb295bb-8__M_Left_index_finger.BMP,Arch,6.66,2025-04-26T15:18:47.554518Z,8__M_Left_index_finger.BMP,M
+71,72,1,2025-04-26T15:18:52.662499Z,72,/data/upload/1/b3946c65-8__M_Left_little_finger.BMP,Arch,3.939,2025-04-26T15:18:52.662515Z,8__M_Left_little_finger.BMP,M
+72,73,1,2025-04-26T15:19:00.255379Z,73,/data/upload/1/98c7bef0-8__M_Left_middle_finger.BMP,Arch,5.681,2025-04-26T15:19:00.255396Z,8__M_Left_middle_finger.BMP,M
+73,74,1,2025-04-26T15:19:08.853625Z,74,/data/upload/1/5c1482e6-8__M_Left_ring_finger.BMP,Arch,7.364,2025-04-26T15:19:08.853642Z,8__M_Left_ring_finger.BMP,M
+74,75,1,2025-04-26T15:19:13.269433Z,75,/data/upload/1/15a7ee2c-8__M_Left_thumb_finger.BMP,Arch,3.364,2025-04-26T15:19:13.269462Z,8__M_Left_thumb_finger.BMP,M
+75,76,1,2025-04-26T15:19:18.539127Z,76,/data/upload/1/fca07ea2-8__M_Right_index_finger.BMP,Arch,3.305,2025-04-26T15:19:18.539142Z,8__M_Right_index_finger.BMP,M
+76,77,1,2025-04-26T15:19:48.303176Z,77,/data/upload/1/f5ca0d65-8__M_Right_little_finger.BMP,Right Loop,19.933,2025-04-26T15:19:48.303205Z,8__M_Right_little_finger.BMP,M
+77,78,1,2025-04-26T15:20:06.782727Z,78,/data/upload/1/0928747e-8__M_Right_middle_finger.BMP,Arch,5.94,2025-04-26T15:20:06.782749Z,8__M_Right_middle_finger.BMP,M
+78,79,1,2025-04-26T15:20:40.644758Z,79,/data/upload/1/601ee7fe-8__M_Right_ring_finger.BMP,Arch,30.176,2025-04-26T15:20:40.644776Z,8__M_Right_ring_finger.BMP,M
+79,80,1,2025-04-26T15:20:46.844202Z,80,/data/upload/1/14218625-8__M_Right_thumb_finger.BMP,Arch,2.592,2025-04-26T15:20:46.844217Z,8__M_Right_thumb_finger.BMP,M
+80,81,1,2025-04-26T15:20:50.331081Z,81,/data/upload/1/0e642139-9__M_Left_index_finger.BMP,Arch,2.348,2025-04-26T15:20:50.331097Z,9__M_Left_index_finger.BMP,M
+81,82,1,2025-04-26T15:20:54.293804Z,82,/data/upload/1/f6398126-9__M_Left_little_finger.BMP,Arch,2.696,2025-04-26T15:20:54.293820Z,9__M_Left_little_finger.BMP,M
+82,83,1,2025-04-26T15:21:05.885625Z,83,/data/upload/1/99506092-9__M_Left_middle_finger.BMP,Arch,9.884,2025-04-26T15:21:05.885641Z,9__M_Left_middle_finger.BMP,M
+83,84,1,2025-04-26T15:21:09.939991Z,84,/data/upload/1/e3e5a6bf-9__M_Left_ring_finger.BMP,Arch,2.362,2025-04-26T15:21:09.940007Z,9__M_Left_ring_finger.BMP,M
+84,85,1,2025-04-26T15:21:14.430204Z,85,/data/upload/1/30f5a994-9__M_Left_thumb_finger.BMP,Arch,3.44,2025-04-26T15:21:14.430236Z,9__M_Left_thumb_finger.BMP,M
+85,86,1,2025-04-26T15:21:24.141463Z,86,/data/upload/1/f1d48e2a-9__M_Right_index_finger.BMP,Arch,8.105,2025-04-26T15:21:24.141480Z,9__M_Right_index_finger.BMP,M
+86,87,1,2025-04-26T15:21:28.781584Z,87,/data/upload/1/b6022a2a-9__M_Right_little_finger.BMP,Arch,3.434,2025-04-26T15:21:28.781600Z,9__M_Right_little_finger.BMP,M
+87,88,1,2025-04-26T15:21:33.629152Z,88,/data/upload/1/44486978-9__M_Right_middle_finger.BMP,Arch,2.793,2025-04-26T15:21:33.629168Z,9__M_Right_middle_finger.BMP,M
+88,89,1,2025-04-26T15:21:37.431345Z,89,/data/upload/1/12cb0c27-9__M_Right_ring_finger.BMP,Arch,2.708,2025-04-26T15:21:37.431359Z,9__M_Right_ring_finger.BMP,M
+89,90,1,2025-04-26T15:21:45.303032Z,90,/data/upload/1/b5d70c5c-9__M_Right_thumb_finger.BMP,Arch,6.597,2025-04-26T15:21:45.303048Z,9__M_Right_thumb_finger.BMP,M
+90,91,1,2025-04-26T15:22:01.885354Z,91,/data/upload/1/0dbffbcf-10__M_Left_index_finger.BMP,Left Loop,13.699,2025-04-26T15:22:01.885369Z,10__M_Left_index_finger.BMP,M
+91,92,1,2025-04-26T15:22:10.174445Z,92,/data/upload/1/3d87f28b-10__M_Left_little_finger.BMP,Right Loop,6.747,2025-04-26T15:22:10.174461Z,10__M_Left_little_finger.BMP,M
+92,93,1,2025-04-26T15:22:23.203965Z,93,/data/upload/1/3905a9ca-10__M_Left_middle_finger.BMP,Arch,11.091,2025-04-26T15:22:23.203980Z,10__M_Left_middle_finger.BMP,M
+93,94,1,2025-04-26T15:22:31.389777Z,94,/data/upload/1/d6abc5cd-10__M_Left_ring_finger.BMP,Arch,5.334,2025-04-26T15:22:31.389793Z,10__M_Left_ring_finger.BMP,M
+94,95,1,2025-04-26T15:22:36.140128Z,95,/data/upload/1/86424a30-10__M_Left_thumb_finger.BMP,Arch,3.551,2025-04-26T15:22:36.140145Z,10__M_Left_thumb_finger.BMP,M
+95,96,1,2025-04-26T15:22:39.685590Z,96,/data/upload/1/0d6e8cf8-10__M_Right_index_finger.BMP,Arch,2.43,2025-04-26T15:22:39.685606Z,10__M_Right_index_finger.BMP,M
+96,97,1,2025-04-26T15:22:44.828044Z,97,/data/upload/1/bc54228d-10__M_Right_little_finger.BMP,Arch,3.953,2025-04-26T15:22:44.828059Z,10__M_Right_little_finger.BMP,M
+97,98,1,2025-04-26T15:22:53.447962Z,98,/data/upload/1/40075d96-10__M_Right_middle_finger.BMP,Right Loop,6.387,2025-04-26T15:22:53.447988Z,10__M_Right_middle_finger.BMP,M
+98,99,1,2025-04-26T15:23:18.535611Z,99,/data/upload/1/d1214553-10__M_Right_ring_finger.BMP,Right Loop,23.424,2025-04-26T15:23:18.535626Z,10__M_Right_ring_finger.BMP,M
+99,100,1,2025-04-26T15:23:26.068553Z,100,/data/upload/1/b3c26ceb-10__M_Right_thumb_finger.BMP,Arch,5.495,2025-04-26T15:23:26.068567Z,10__M_Right_thumb_finger.BMP,M
+100,101,1,2025-04-27T13:39:50.465060Z,101,/data/upload/2/e53c153b-11__M_Left_index_finger.BMP,Left Loop,34.344,2025-04-27T13:39:50.465076Z,11__M_Left_index_finger.BMP,M
+101,102,1,2025-04-27T13:40:02.741800Z,102,/data/upload/2/7b7aed0c-11__M_Left_little_finger.BMP,Left Loop,11.007,2025-04-27T13:40:02.741816Z,11__M_Left_little_finger.BMP,M
+102,103,1,2025-04-27T13:40:10.802194Z,103,/data/upload/2/6b8434b4-11__M_Left_middle_finger.BMP,Left Loop,6.674,2025-04-27T13:40:10.802212Z,11__M_Left_middle_finger.BMP,M
+103,104,1,2025-04-27T13:40:18.113524Z,104,/data/upload/2/f62a3702-11__M_Left_ring_finger.BMP,Left Loop,6.051,2025-04-27T13:40:18.113540Z,11__M_Left_ring_finger.BMP,M
+104,105,1,2025-04-27T13:40:28.801484Z,105,/data/upload/2/cb0caa61-11__M_Left_thumb_finger.BMP,Arch,9.322,2025-04-27T13:40:28.801500Z,11__M_Left_thumb_finger.BMP,M
+105,106,1,2025-04-27T13:40:47.279364Z,106,/data/upload/2/2b9f6315-11__M_Right_index_finger.BMP,Tented Arch,16.726,2025-04-27T13:40:47.279386Z,11__M_Right_index_finger.BMP,M
+106,107,1,2025-04-27T13:41:06.958453Z,107,/data/upload/2/d0b99a7c-11__M_Right_little_finger.BMP,Right Loop,18.297,2025-04-27T13:41:06.958474Z,11__M_Right_little_finger.BMP,M
+107,108,1,2025-04-27T13:41:12.393174Z,108,/data/upload/2/d28f2049-11__M_Right_middle_finger.BMP,Right Loop,4.264,2025-04-27T13:41:12.393190Z,11__M_Right_middle_finger.BMP,M
+108,109,1,2025-04-27T13:41:22.023731Z,109,/data/upload/2/d69ce55b-11__M_Right_ring_finger.BMP,Right Loop,7.838,2025-04-27T13:41:22.023758Z,11__M_Right_ring_finger.BMP,M
+109,110,1,2025-04-27T13:41:28.800785Z,110,/data/upload/2/21d20b34-11__M_Right_thumb_finger.BMP,Arch,4.122,2025-04-27T13:41:28.800804Z,11__M_Right_thumb_finger.BMP,M
+110,111,1,2025-04-27T13:41:42.699339Z,111,/data/upload/2/9b575615-12__M_Left_index_finger.BMP,Arch,11.882,2025-04-27T13:41:42.699355Z,12__M_Left_index_finger.BMP,M
+111,112,1,2025-04-27T13:41:49.782111Z,112,/data/upload/2/c05dbbf7-12__M_Left_little_finger.BMP,Whorl,3.917,2025-04-27T13:41:49.782127Z,12__M_Left_little_finger.BMP,M
+112,113,1,2025-04-27T13:41:56.926885Z,113,/data/upload/2/84deb543-12__M_Left_middle_finger.BMP,Whorl,3.761,2025-04-27T13:41:56.926903Z,12__M_Left_middle_finger.BMP,M
+113,114,1,2025-04-27T14:03:52.977646Z,114,/data/upload/2/b07f21ff-12__M_Left_ring_finger.BMP,Left Loop,7.076,2025-04-27T14:03:52.977663Z,12__M_Left_ring_finger.BMP,M
+114,115,1,2025-04-27T14:03:57.906444Z,115,/data/upload/2/722762aa-12__M_Left_thumb_finger.BMP,Arch,3.879,2025-04-27T14:03:57.906461Z,12__M_Left_thumb_finger.BMP,M
+115,116,1,2025-04-27T14:04:51.814120Z,116,/data/upload/2/93e336d6-12__M_Right_index_finger.BMP,Arch,52.634,2025-04-27T14:04:51.814136Z,12__M_Right_index_finger.BMP,M
+116,117,1,2025-04-27T14:05:05.259915Z,117,/data/upload/2/93648dfe-12__M_Right_little_finger.BMP,Right Loop,12.137,2025-04-27T14:05:05.259932Z,12__M_Right_little_finger.BMP,M
+117,118,1,2025-04-27T14:05:14.879218Z,118,/data/upload/2/30ee6fbd-12__M_Right_middle_finger.BMP,Right Loop,203.934,2025-04-27T14:08:44.942482Z,12__M_Right_middle_finger.BMP,M
+118,119,1,2025-04-27T14:09:04.870485Z,119,/data/upload/2/51997680-12__M_Right_ring_finger.BMP,Right Loop,18.347,2025-04-27T14:09:04.870501Z,12__M_Right_ring_finger.BMP,M
+119,120,1,2025-04-27T14:09:10.593478Z,120,/data/upload/2/cdc48179-12__M_Right_thumb_finger.BMP,Arch,4.472,2025-04-27T14:09:10.593494Z,12__M_Right_thumb_finger.BMP,M
+120,121,1,2025-04-27T14:09:21.438154Z,121,/data/upload/2/5f03b53a-13__F_Left_index_finger.BMP,Tented Arch,9.192,2025-04-27T14:09:21.438173Z,13__F_Left_index_finger.BMP,F
+121,122,1,2025-04-27T14:09:39.186657Z,122,/data/upload/2/23bb6aa2-13__F_Left_little_finger.BMP,Left Loop,16.472,2025-04-27T14:09:39.186674Z,13__F_Left_little_finger.BMP,F
+122,123,1,2025-04-27T14:09:51.527945Z,123,/data/upload/2/7d3d7b46-13__F_Left_middle_finger.BMP,Arch,11.136,2025-04-27T14:09:51.527962Z,13__F_Left_middle_finger.BMP,F
+123,124,1,2025-04-27T14:10:33.232687Z,124,/data/upload/2/4d2be38b-13__F_Left_ring_finger.BMP,Left Loop,40.123,2025-04-27T14:10:33.232716Z,13__F_Left_ring_finger.BMP,F
+124,125,1,2025-04-27T14:10:42.469383Z,125,/data/upload/2/52312791-13__F_Left_thumb_finger.BMP,Arch,7.773,2025-04-27T14:10:42.469399Z,13__F_Left_thumb_finger.BMP,F
+125,126,1,2025-04-27T14:10:52.597576Z,126,/data/upload/2/0d6f0df7-13__F_Right_index_finger.BMP,Right Loop,8.717,2025-04-27T14:10:52.597592Z,13__F_Right_index_finger.BMP,F
+126,127,1,2025-04-27T14:10:58.413123Z,127,/data/upload/2/4717f582-13__F_Right_little_finger.BMP,Right Loop,4.366,2025-04-27T14:10:58.413139Z,13__F_Right_little_finger.BMP,F
+127,128,1,2025-04-27T14:11:07.673733Z,128,/data/upload/2/56e021ca-13__F_Right_middle_finger.BMP,Tented Arch,7.583,2025-04-27T14:11:07.673751Z,13__F_Right_middle_finger.BMP,F
+128,129,1,2025-04-27T14:11:15.328886Z,129,/data/upload/2/bac3e0ee-13__F_Right_ring_finger.BMP,Right Loop,6.505,2025-04-27T14:11:15.328902Z,13__F_Right_ring_finger.BMP,F
+129,130,1,2025-04-27T14:11:32.941037Z,130,/data/upload/2/e38e4ee2-13__F_Right_thumb_finger.BMP,Arch,13.468,2025-04-27T14:11:32.941052Z,13__F_Right_thumb_finger.BMP,F
+130,131,1,2025-04-27T14:11:48.457424Z,131,/data/upload/2/927f280e-14__M_Left_index_finger.BMP,Left Loop,13.772,2025-04-27T14:11:48.457440Z,14__M_Left_index_finger.BMP,M
+131,132,1,2025-04-27T14:11:57.294618Z,132,/data/upload/2/911b337d-14__M_Left_little_finger.BMP,Arch,7.185,2025-04-27T14:11:57.294634Z,14__M_Left_little_finger.BMP,M
+132,133,1,2025-04-27T14:12:04.028375Z,133,/data/upload/2/780130d8-14__M_Left_middle_finger.BMP,Left Loop,4.303,2025-04-27T14:12:04.028392Z,14__M_Left_middle_finger.BMP,M
+133,134,1,2025-04-27T14:12:12.614670Z,134,/data/upload/2/65ee886f-14__M_Left_ring_finger.BMP,Left Loop,7.147,2025-04-27T14:12:12.614687Z,14__M_Left_ring_finger.BMP,M
+134,135,1,2025-04-27T14:12:17.984878Z,135,/data/upload/2/d63481c4-14__M_Left_thumb_finger.BMP,Arch,4.122,2025-04-27T14:12:17.984897Z,14__M_Left_thumb_finger.BMP,M
+135,136,1,2025-04-27T14:14:09.397570Z,136,/data/upload/2/bfda3545-14__M_Right_index_finger.BMP,Right Loop,34.182,2025-04-27T14:14:09.397585Z,14__M_Right_index_finger.BMP,M
+136,137,1,2025-04-27T14:14:15.390011Z,137,/data/upload/2/aa27a8a2-14__M_Right_little_finger.BMP,Arch,4.841,2025-04-27T14:14:15.390027Z,14__M_Right_little_finger.BMP,M
+137,138,1,2025-04-27T14:14:20.625583Z,138,/data/upload/2/e177bca1-14__M_Right_middle_finger.BMP,Right Loop,4.116,2025-04-27T14:14:20.625601Z,14__M_Right_middle_finger.BMP,M
+138,139,1,2025-04-27T14:14:28.620218Z,139,/data/upload/2/28b2d984-14__M_Right_ring_finger.BMP,Left Loop,6.81,2025-04-27T14:14:28.620234Z,14__M_Right_ring_finger.BMP,M
+139,140,1,2025-04-27T14:14:33.330752Z,140,/data/upload/2/a0001c95-14__M_Right_thumb_finger.BMP,Arch,2.558,2025-04-27T14:14:33.330768Z,14__M_Right_thumb_finger.BMP,M
+140,141,1,2025-04-27T14:14:41.714777Z,141,/data/upload/2/793271db-15__F_Left_index_finger.BMP,Left Loop,7.354,2025-04-27T14:14:41.714794Z,15__F_Left_index_finger.BMP,F
+141,142,1,2025-04-27T14:14:45.198439Z,142,/data/upload/2/b46ad3c6-15__F_Left_little_finger.BMP,Arch,2.404,2025-04-27T14:14:45.198455Z,15__F_Left_little_finger.BMP,F
+142,143,1,2025-04-27T14:14:50.489170Z,143,/data/upload/2/0744f820-15__F_Left_middle_finger.BMP,Arch,4.004,2025-04-27T14:14:50.489187Z,15__F_Left_middle_finger.BMP,F
+143,144,1,2025-04-27T14:15:07.656077Z,144,/data/upload/2/4b3589de-15__F_Left_ring_finger.BMP,Arch,15.746,2025-04-27T14:15:07.656107Z,15__F_Left_ring_finger.BMP,F
+144,145,1,2025-04-27T14:15:13.603428Z,145,/data/upload/2/f8bdc36b-15__F_Left_thumb_finger.BMP,Arch,4.097,2025-04-27T14:15:13.603445Z,15__F_Left_thumb_finger.BMP,F
+145,146,1,2025-04-27T14:16:46.183649Z,146,/data/upload/2/f07907d1-15__F_Right_index_finger.BMP,Right Loop,91.27,2025-04-27T14:16:46.183676Z,15__F_Right_index_finger.BMP,F
+146,147,1,2025-04-27T14:17:14.592400Z,147,/data/upload/2/4d7fb0b5-15__F_Right_little_finger.BMP,Left Loop,26.996,2025-04-27T14:17:14.592417Z,15__F_Right_little_finger.BMP,F
+147,148,1,2025-04-27T14:17:26.028576Z,148,/data/upload/2/68009faa-15__F_Right_middle_finger.BMP,Arch,5.174,2025-04-27T14:17:26.028592Z,15__F_Right_middle_finger.BMP,F
+148,149,1,2025-04-27T14:17:34.713491Z,149,/data/upload/2/63e3e0a8-15__F_Right_ring_finger.BMP,Arch,11.193,2025-04-27T14:17:34.713506Z,15__F_Right_ring_finger.BMP,F
+149,150,1,2025-04-27T14:17:41.818143Z,150,/data/upload/2/fc973424-15__F_Right_thumb_finger.BMP,Arch,5.342,2025-04-27T14:17:41.818159Z,15__F_Right_thumb_finger.BMP,F
+150,151,1,2025-04-27T14:17:59.817723Z,151,/data/upload/2/17156070-16__M_Left_index_finger.BMP,Right Loop,16.308,2025-04-27T14:17:59.817741Z,16__M_Left_index_finger.BMP,M
+151,152,1,2025-04-27T14:18:05.300043Z,152,/data/upload/2/08cd5a5c-16__M_Left_little_finger.BMP,Arch,3.076,2025-04-27T14:18:05.300060Z,16__M_Left_little_finger.BMP,M
+152,153,1,2025-04-27T14:18:09.396534Z,153,/data/upload/2/33aee44f-16__M_Left_middle_finger.BMP,Arch,2.737,2025-04-27T14:18:09.396551Z,16__M_Left_middle_finger.BMP,M
+153,154,1,2025-04-27T14:18:14.805340Z,154,/data/upload/2/483b7f89-16__M_Left_ring_finger.BMP,Arch,3.602,2025-04-27T14:18:14.805356Z,16__M_Left_ring_finger.BMP,M
+154,155,1,2025-04-27T14:18:19.825707Z,155,/data/upload/2/691ddd66-16__M_Left_thumb_finger.BMP,Arch,3.946,2025-04-27T14:18:19.825724Z,16__M_Left_thumb_finger.BMP,M
+155,156,1,2025-04-27T14:18:24.589121Z,156,/data/upload/2/81b8c601-16__M_Right_index_finger.BMP,Arch,3.159,2025-04-27T14:18:24.589144Z,16__M_Right_index_finger.BMP,M
+156,157,1,2025-04-27T14:18:28.542191Z,157,/data/upload/2/12e35ae8-16__M_Right_little_finger.BMP,Arch,2.329,2025-04-27T14:18:28.542207Z,16__M_Right_little_finger.BMP,M
+157,158,1,2025-04-27T14:18:32.325673Z,158,/data/upload/2/bdfa08e5-16__M_Right_middle_finger.BMP,Arch,2.413,2025-04-27T14:18:32.325690Z,16__M_Right_middle_finger.BMP,M
+158,159,1,2025-04-27T14:18:35.849712Z,159,/data/upload/2/73631e7a-16__M_Right_ring_finger.BMP,Arch,2.59,2025-04-27T14:18:35.849737Z,16__M_Right_ring_finger.BMP,M
+159,160,1,2025-04-27T14:18:44.376054Z,160,/data/upload/2/40387d38-16__M_Right_thumb_finger.BMP,Arch,6.691,2025-04-27T14:18:44.376071Z,16__M_Right_thumb_finger.BMP,M
+160,161,1,2025-04-27T14:18:59.180741Z,161,/data/upload/2/a196280f-17__M_Left_index_finger.BMP,Right Loop,10.153,2025-04-27T14:18:59.180759Z,17__M_Left_index_finger.BMP,M
+161,162,1,2025-04-27T14:19:09.952534Z,162,/data/upload/2/f4a43a1d-17__M_Left_little_finger.BMP,Arch,9.565,2025-04-27T14:19:09.952556Z,17__M_Left_little_finger.BMP,M
+162,163,1,2025-04-27T14:19:27.200263Z,163,/data/upload/2/3221d1e9-17__M_Left_middle_finger.BMP,Left Loop,14.894,2025-04-27T14:19:27.200280Z,17__M_Left_middle_finger.BMP,M
+163,164,1,2025-04-27T14:19:36.987893Z,164,/data/upload/2/4dac6168-17__M_Left_ring_finger.BMP,Arch,6.994,2025-04-27T14:19:36.987922Z,17__M_Left_ring_finger.BMP,M
+164,165,1,2025-04-27T14:19:51.395653Z,165,/data/upload/2/68e30e29-17__M_Left_thumb_finger.BMP,Arch,12.576,2025-04-27T14:19:51.395700Z,17__M_Left_thumb_finger.BMP,M
+165,166,1,2025-04-27T14:20:04.070434Z,166,/data/upload/2/9053330c-17__M_Right_index_finger.BMP,Right Loop,11.454,2025-04-27T14:20:04.070468Z,17__M_Right_index_finger.BMP,M
+166,167,1,2025-04-27T14:20:10.000028Z,167,/data/upload/2/a9d96b0f-17__M_Right_little_finger.BMP,Right Loop,4.307,2025-04-27T14:20:10.000044Z,17__M_Right_little_finger.BMP,M
+167,168,1,2025-04-27T14:20:21.530100Z,168,/data/upload/2/aee53b9a-17__M_Right_middle_finger.BMP,Arch,10.417,2025-04-27T14:20:21.530115Z,17__M_Right_middle_finger.BMP,M
+168,169,1,2025-04-27T14:20:44.848638Z,169,/data/upload/2/78d219e6-17__M_Right_ring_finger.BMP,Left Loop,22.053,2025-04-27T14:20:44.848656Z,17__M_Right_ring_finger.BMP,M
+169,170,1,2025-04-27T14:20:50.774700Z,170,/data/upload/2/55ba5094-17__M_Right_thumb_finger.BMP,Arch,4.676,2025-04-27T14:20:50.774718Z,17__M_Right_thumb_finger.BMP,M
+170,171,1,2025-04-27T14:20:56.466258Z,171,/data/upload/2/d3e76283-18__M_Left_index_finger.BMP,Left Loop,4.664,2025-04-27T14:20:56.466274Z,18__M_Left_index_finger.BMP,M
+171,172,1,2025-04-27T14:21:01.873531Z,172,/data/upload/2/9c2e0540-18__M_Left_little_finger.BMP,Left Loop,4.173,2025-04-27T14:21:01.873559Z,18__M_Left_little_finger.BMP,M
+172,173,1,2025-04-27T14:21:07.007334Z,173,/data/upload/2/7d0999bd-18__M_Left_middle_finger.BMP,Arch,3.993,2025-04-27T14:21:07.007353Z,18__M_Left_middle_finger.BMP,M
+173,174,1,2025-04-27T14:21:16.484102Z,174,/data/upload/2/45cbca69-18__M_Left_ring_finger.BMP,Arch,8.186,2025-04-27T14:21:16.484120Z,18__M_Left_ring_finger.BMP,M
+174,175,1,2025-04-27T14:21:20.323172Z,175,/data/upload/2/cdd87d06-18__M_Left_thumb_finger.BMP,Arch,2.85,2025-04-27T14:21:20.323188Z,18__M_Left_thumb_finger.BMP,M
+175,176,1,2025-04-27T14:21:26.672339Z,176,/data/upload/2/37518f21-18__M_Right_index_finger.BMP,Right Loop,4.221,2025-04-27T14:21:26.672355Z,18__M_Right_index_finger.BMP,M
+176,177,1,2025-04-27T14:21:51.165606Z,177,/data/upload/2/4ab36c2a-18__M_Right_little_finger.BMP,Right Loop,23.383,2025-04-27T14:21:51.165630Z,18__M_Right_little_finger.BMP,M
+177,178,1,2025-04-27T14:21:57.506499Z,178,/data/upload/2/4ee96d37-18__M_Right_middle_finger.BMP,Right Loop,4.605,2025-04-27T14:21:57.506523Z,18__M_Right_middle_finger.BMP,M
+178,179,1,2025-04-27T14:22:02.086378Z,179,/data/upload/2/af8848dd-18__M_Right_ring_finger.BMP,Right Loop,3.084,2025-04-27T14:22:02.086395Z,18__M_Right_ring_finger.BMP,M
+179,180,1,2025-04-27T14:22:12.370050Z,180,/data/upload/2/173d4984-18__M_Right_thumb_finger.BMP,Arch,9.051,2025-04-27T14:22:12.370067Z,18__M_Right_thumb_finger.BMP,M
+180,181,1,2025-04-27T14:22:25.874761Z,181,/data/upload/2/79d76015-19__M_Left_index_finger.BMP,Left Loop,12.171,2025-04-27T14:22:25.874776Z,19__M_Left_index_finger.BMP,M
+181,182,1,2025-04-27T14:22:32.587180Z,182,/data/upload/2/92706a48-19__M_Left_little_finger.BMP,Left Loop,5.122,2025-04-27T14:22:32.587197Z,19__M_Left_little_finger.BMP,M
+182,183,1,2025-04-27T14:22:38.922480Z,183,/data/upload/2/801c7c68-19__M_Left_middle_finger.BMP,Left Loop,4.917,2025-04-27T14:22:38.922497Z,19__M_Left_middle_finger.BMP,M
+183,184,1,2025-04-27T14:22:44.421032Z,184,/data/upload/2/a213fcf5-19__M_Left_ring_finger.BMP,Left Loop,3.58,2025-04-27T14:22:44.421048Z,19__M_Left_ring_finger.BMP,M
+184,185,1,2025-04-27T14:22:49.536412Z,185,/data/upload/2/c4433b9c-19__M_Left_thumb_finger.BMP,Arch,3.63,2025-04-27T14:22:49.536428Z,19__M_Left_thumb_finger.BMP,M
+185,186,1,2025-04-27T14:23:22.126797Z,186,/data/upload/2/84b86c9b-19__M_Right_index_finger.BMP,Left Loop,30.956,2025-04-27T14:23:22.126813Z,19__M_Right_index_finger.BMP,M
+186,187,1,2025-04-27T14:23:30.529170Z,187,/data/upload/2/1b318e5f-19__M_Right_little_finger.BMP,Right Loop,7.199,2025-04-27T14:23:30.529186Z,19__M_Right_little_finger.BMP,M
+187,188,1,2025-04-27T14:23:34.524034Z,188,/data/upload/2/5a670c74-19__M_Right_middle_finger.BMP,Right Loop,3.028,2025-04-27T14:23:34.524049Z,19__M_Right_middle_finger.BMP,M
+188,189,1,2025-04-27T14:23:40.699931Z,189,/data/upload/2/2582b555-19__M_Right_ring_finger.BMP,Right Loop,5.141,2025-04-27T14:23:40.699949Z,19__M_Right_ring_finger.BMP,M
+189,190,1,2025-04-27T14:23:45.343329Z,190,/data/upload/2/41c6091c-19__M_Right_thumb_finger.BMP,Arch,3.455,2025-04-27T14:23:45.343346Z,19__M_Right_thumb_finger.BMP,M
+190,191,1,2025-04-27T14:24:54.568457Z,191,/data/upload/2/197ce3b3-20__M_Left_index_finger.BMP,Left Loop,67.434,2025-04-27T14:24:54.568474Z,20__M_Left_index_finger.BMP,M
+191,192,1,2025-04-27T14:25:02.016374Z,192,/data/upload/2/43923a06-20__M_Left_little_finger.BMP,Left Loop,5.789,2025-04-27T14:25:02.016391Z,20__M_Left_little_finger.BMP,M
+192,193,1,2025-04-27T14:25:07.025883Z,193,/data/upload/2/0cbb2a9d-20__M_Left_middle_finger.BMP,Left Loop,3.773,2025-04-27T14:25:07.025900Z,20__M_Left_middle_finger.BMP,M
+193,194,1,2025-04-27T14:25:11.983486Z,194,/data/upload/2/f884a488-20__M_Left_ring_finger.BMP,Left Loop,2.931,2025-04-27T14:25:11.983503Z,20__M_Left_ring_finger.BMP,M
+194,195,1,2025-04-27T14:25:15.770186Z,195,/data/upload/2/7881c94f-20__M_Left_thumb_finger.BMP,Arch,2.914,2025-04-27T14:25:15.770203Z,20__M_Left_thumb_finger.BMP,M
+195,196,1,2025-04-27T14:25:23.078613Z,196,/data/upload/2/549b5bca-20__M_Right_index_finger.BMP,Right Loop,5.919,2025-04-27T14:25:23.078629Z,20__M_Right_index_finger.BMP,M
+196,197,1,2025-04-27T14:25:30.873958Z,197,/data/upload/2/436a3442-20__M_Right_little_finger.BMP,Left Loop,6.3,2025-04-27T14:25:30.873980Z,20__M_Right_little_finger.BMP,M
+197,198,1,2025-04-27T14:25:37.286232Z,198,/data/upload/2/f23446ad-20__M_Right_middle_finger.BMP,Right Loop,4.624,2025-04-27T14:25:37.286247Z,20__M_Right_middle_finger.BMP,M
+198,199,1,2025-04-27T14:25:43.914912Z,199,/data/upload/2/f91afdea-20__M_Right_ring_finger.BMP,Arch,4.666,2025-04-27T14:25:43.914927Z,20__M_Right_ring_finger.BMP,M
+199,200,1,2025-04-27T14:25:49.748432Z,200,/data/upload/2/07d1d74a-20__M_Right_thumb_finger.BMP,Arch,4.166,2025-04-27T14:25:49.748448Z,20__M_Right_thumb_finger.BMP,M
+200,201,1,2025-04-28T15:16:50.945488Z,201,/data/upload/4/fc2fff51-21__M_Left_index_finger.BMP,Arch,32.948,2025-04-28T15:16:50.945535Z,21__M_Left_index_finger.BMP,M
+201,202,1,2025-04-28T15:17:04.973527Z,202,/data/upload/4/e57942a8-21__M_Left_little_finger.BMP,Right Loop,12.184,2025-04-28T15:17:04.973600Z,21__M_Left_little_finger.BMP,M
+202,203,1,2025-04-28T15:17:09.093331Z,203,/data/upload/4/8e95f27a-21__M_Left_middle_finger.BMP,Arch,2.779,2025-04-28T15:17:09.093379Z,21__M_Left_middle_finger.BMP,M
+203,204,1,2025-04-28T15:17:13.700453Z,204,/data/upload/4/275eb435-21__M_Left_ring_finger.BMP,Arch,3.241,2025-04-28T15:17:13.700534Z,21__M_Left_ring_finger.BMP,M
+204,205,1,2025-04-28T15:17:18.211410Z,205,/data/upload/4/742e4e03-21__M_Left_thumb_finger.BMP,Arch,2.948,2025-04-28T15:17:18.211473Z,21__M_Left_thumb_finger.BMP,M
+205,206,1,2025-04-28T15:17:43.555699Z,206,/data/upload/4/a95ef191-21__M_Right_index_finger.BMP,Right Loop,24.022,2025-04-28T15:17:43.555790Z,21__M_Right_index_finger.BMP,M
+206,207,1,2025-04-28T15:17:48.272725Z,207,/data/upload/4/d124b920-21__M_Right_little_finger.BMP,Arch,3.333,2025-04-28T15:17:48.272787Z,21__M_Right_little_finger.BMP,M
+207,208,1,2025-04-28T15:17:56.032617Z,208,/data/upload/4/fb3bd915-21__M_Right_middle_finger.BMP,Right Loop,13.898,2025-04-28T15:28:16.087516Z,21__M_Right_middle_finger.BMP,M
+208,209,1,2025-04-28T15:18:05.026029Z,209,/data/upload/4/7f79186e-21__M_Right_ring_finger.BMP,Right Loop,6.536,2025-04-28T15:18:05.026156Z,21__M_Right_ring_finger.BMP,M
+209,210,1,2025-04-28T15:18:10.372854Z,210,/data/upload/4/0e4b7561-21__M_Right_thumb_finger.BMP,Left Loop,9.13,2025-04-28T15:28:29.145612Z,21__M_Right_thumb_finger.BMP,M
+210,211,1,2025-04-28T15:18:18.524878Z,211,/data/upload/4/ba9b2104-22__M_Left_index_finger.BMP,Right Loop,11.65,2025-04-28T15:18:27.693694Z,22__M_Left_index_finger.BMP,M
+211,212,1,2025-04-28T15:18:32.482600Z,212,/data/upload/4/8449f402-22__M_Left_little_finger.BMP,Arch,3.41,2025-04-28T15:18:32.482647Z,22__M_Left_little_finger.BMP,M
+212,213,1,2025-04-28T15:18:39.077259Z,213,/data/upload/4/b8e14b41-22__M_Left_middle_finger.BMP,Arch,4.918,2025-04-28T15:18:39.077306Z,22__M_Left_middle_finger.BMP,M
+213,214,1,2025-04-28T15:18:44.072092Z,214,/data/upload/4/f75dfc05-22__M_Left_ring_finger.BMP,Arch,3.065,2025-04-28T15:18:44.072152Z,22__M_Left_ring_finger.BMP,M
+214,215,1,2025-04-28T15:18:48.266745Z,215,/data/upload/4/6e4ebbac-22__M_Left_thumb_finger.BMP,Arch,2.467,2025-04-28T15:18:48.266814Z,22__M_Left_thumb_finger.BMP,M
+215,216,1,2025-04-28T15:19:03.370974Z,216,/data/upload/4/30c632b2-22__M_Right_index_finger.BMP,Arch,13.433,2025-04-28T15:19:03.371091Z,22__M_Right_index_finger.BMP,M
+216,217,1,2025-04-28T15:19:08.234412Z,217,/data/upload/4/60ca23cf-22__M_Right_little_finger.BMP,Arch,2.868,2025-04-28T15:19:08.234482Z,22__M_Right_little_finger.BMP,M
+217,218,1,2025-04-28T15:19:12.997372Z,218,/data/upload/4/202f5d9c-22__M_Right_middle_finger.BMP,Arch,3.2,2025-04-28T15:19:12.997418Z,22__M_Right_middle_finger.BMP,M
+218,219,1,2025-04-28T15:19:17.948672Z,219,/data/upload/4/56e773e5-22__M_Right_ring_finger.BMP,Arch,2.848,2025-04-28T15:19:17.948729Z,22__M_Right_ring_finger.BMP,M
+219,220,1,2025-04-28T15:19:22.187105Z,220,/data/upload/4/6f1432ba-22__M_Right_thumb_finger.BMP,Arch,2.423,2025-04-28T15:19:22.187217Z,22__M_Right_thumb_finger.BMP,M
+220,221,1,2025-04-28T15:19:32.977552Z,221,/data/upload/4/8889581b-23__M_Left_index_finger.BMP,Left Loop,9.442,2025-04-28T15:19:32.977631Z,23__M_Left_index_finger.BMP,M
+221,222,1,2025-04-28T15:19:37.973412Z,222,/data/upload/4/5588fd20-23__M_Left_little_finger.BMP,Right Loop,3.646,2025-04-28T15:19:37.973508Z,23__M_Left_little_finger.BMP,M
+222,223,1,2025-04-28T15:19:43.178637Z,223,/data/upload/4/d716bed4-23__M_Left_middle_finger.BMP,Left Loop,3.421,2025-04-28T15:19:43.178684Z,23__M_Left_middle_finger.BMP,M
+223,224,1,2025-04-28T15:19:47.494561Z,224,/data/upload/4/e26299c7-23__M_Left_ring_finger.BMP,Arch,2.691,2025-04-28T15:19:47.494613Z,23__M_Left_ring_finger.BMP,M
+224,225,1,2025-04-28T15:19:51.276472Z,225,/data/upload/4/cea17f82-23__M_Left_thumb_finger.BMP,Arch,2.416,2025-04-28T15:19:51.276524Z,23__M_Left_thumb_finger.BMP,M
+225,226,1,2025-04-28T15:19:57.304321Z,226,/data/upload/4/756367fb-23__M_Right_index_finger.BMP,Whorl,4.237,2025-04-28T15:19:57.304432Z,23__M_Right_index_finger.BMP,M
+226,227,1,2025-04-28T15:20:02.062467Z,227,/data/upload/4/32bcecd9-23__M_Right_little_finger.BMP,Right Loop,3.028,2025-04-28T15:20:02.062518Z,23__M_Right_little_finger.BMP,M
+227,228,1,2025-04-28T15:20:08.739282Z,228,/data/upload/4/f0b29775-23__M_Right_middle_finger.BMP,Right Loop,5.345,2025-04-28T15:20:08.739348Z,23__M_Right_middle_finger.BMP,M
+228,229,1,2025-04-28T15:20:13.994702Z,229,/data/upload/4/003e1eb0-23__M_Right_ring_finger.BMP,Right Loop,3.663,2025-04-28T15:20:13.994754Z,23__M_Right_ring_finger.BMP,M
+229,230,1,2025-04-28T15:20:18.548837Z,230,/data/upload/4/3cdd8828-23__M_Right_thumb_finger.BMP,Arch,2.445,2025-04-28T15:20:18.548955Z,23__M_Right_thumb_finger.BMP,M
+230,231,1,2025-04-28T15:20:27.420888Z,231,/data/upload/4/db190850-24__F_Left_index_finger.BMP,Left Loop,7.144,2025-04-28T15:20:27.420936Z,24__F_Left_index_finger.BMP,F
+231,232,1,2025-04-28T15:20:38.946625Z,232,/data/upload/4/6db7938b-24__F_Left_little_finger.BMP,Left Loop,9.841,2025-04-28T15:20:38.946723Z,24__F_Left_little_finger.BMP,F
+232,233,1,2025-04-28T15:20:50.555993Z,233,/data/upload/4/6967b207-24__F_Left_middle_finger.BMP,Arch,9.839,2025-04-28T15:20:50.556082Z,24__F_Left_middle_finger.BMP,F
+233,234,1,2025-04-28T15:20:58.375258Z,234,/data/upload/4/9acc4ada-24__F_Left_ring_finger.BMP,Left Loop,5.574,2025-04-28T15:20:58.375307Z,24__F_Left_ring_finger.BMP,F
+234,235,1,2025-04-28T15:21:03.071482Z,235,/data/upload/4/0bc4f9b4-24__F_Left_thumb_finger.BMP,Arch,2.924,2025-04-28T15:21:03.071531Z,24__F_Left_thumb_finger.BMP,F
+235,236,1,2025-04-28T15:21:08.500778Z,236,/data/upload/4/26e0331e-24__F_Right_index_finger.BMP,Arch,3.704,2025-04-28T15:21:08.500847Z,24__F_Right_index_finger.BMP,F
+236,237,1,2025-04-28T15:21:14.958385Z,237,/data/upload/4/d4a4cb2f-24__F_Right_little_finger.BMP,Right Loop,4.058,2025-04-28T15:21:14.958461Z,24__F_Right_little_finger.BMP,F
+237,238,1,2025-04-28T15:21:20.019448Z,238,/data/upload/4/99c96adb-24__F_Right_middle_finger.BMP,Right Loop,3.146,2025-04-28T15:21:20.019495Z,24__F_Right_middle_finger.BMP,F
+238,239,1,2025-04-28T15:21:28.511497Z,239,/data/upload/4/9eac03c5-24__F_Right_ring_finger.BMP,Left Loop,6.801,2025-04-28T15:21:28.511547Z,24__F_Right_ring_finger.BMP,F
+239,240,1,2025-04-28T15:21:32.678281Z,240,/data/upload/4/6ca65868-24__F_Right_thumb_finger.BMP,Arch,2.761,2025-04-28T15:21:32.678330Z,24__F_Right_thumb_finger.BMP,F
+240,241,1,2025-04-28T15:21:37.360357Z,241,/data/upload/4/f3f7fc7e-25__F_Left_index_finger.BMP,Right Loop,3.235,2025-04-28T15:21:37.360407Z,25__F_Left_index_finger.BMP,F
+241,242,1,2025-04-28T15:21:41.546929Z,242,/data/upload/4/02ab44ed-25__F_Left_little_finger.BMP,Right Loop,2.718,2025-04-28T15:21:41.547014Z,25__F_Left_little_finger.BMP,F
+242,243,1,2025-04-28T15:21:46.360177Z,243,/data/upload/4/4587a510-25__F_Left_middle_finger.BMP,Arch,2.697,2025-04-28T15:21:46.360223Z,25__F_Left_middle_finger.BMP,F
+243,244,1,2025-04-28T15:22:06.116934Z,244,/data/upload/4/12458e99-25__F_Left_ring_finger.BMP,Arch,18.39,2025-04-28T15:22:06.116987Z,25__F_Left_ring_finger.BMP,F
+244,245,1,2025-04-28T15:22:19.517224Z,245,/data/upload/4/6b52546d-25__F_Left_thumb_finger.BMP,Left Loop,11.522,2025-04-28T15:22:19.517280Z,25__F_Left_thumb_finger.BMP,F
+245,246,1,2025-04-28T15:22:24.091976Z,246,/data/upload/4/0c5e546b-25__F_Right_index_finger.BMP,Arch,2.951,2025-04-28T15:22:24.092025Z,25__F_Right_index_finger.BMP,F
+246,247,1,2025-04-28T15:22:31.292403Z,247,/data/upload/4/d1cba6a2-25__F_Right_little_finger.BMP,Right Loop,5.808,2025-04-28T15:22:31.292504Z,25__F_Right_little_finger.BMP,F
+247,248,1,2025-04-28T15:22:38.624807Z,248,/data/upload/4/62ef9b5c-25__F_Right_middle_finger.BMP,Left Loop,5.611,2025-04-28T15:22:38.624919Z,25__F_Right_middle_finger.BMP,F
+248,249,1,2025-04-28T15:22:43.669673Z,249,/data/upload/4/3560aaa4-25__F_Right_ring_finger.BMP,Right Loop,3.021,2025-04-28T15:22:43.669723Z,25__F_Right_ring_finger.BMP,F
+249,250,1,2025-04-28T15:22:52.346581Z,250,/data/upload/4/cf65ab1a-25__F_Right_thumb_finger.BMP,Left Loop,7.336,2025-04-28T15:22:52.346635Z,25__F_Right_thumb_finger.BMP,F
+250,251,1,2025-04-28T15:22:59.840757Z,251,/data/upload/4/74dd68e1-26__M_Left_index_finger.BMP,Right Loop,5.719,2025-04-28T15:22:59.840807Z,26__M_Left_index_finger.BMP,M
+251,252,1,2025-04-28T15:23:04.123482Z,252,/data/upload/4/564e1246-26__M_Left_little_finger.BMP,Left Loop,2.61,2025-04-28T15:23:04.123549Z,26__M_Left_little_finger.BMP,M
+252,253,1,2025-04-28T15:23:07.997212Z,253,/data/upload/4/42a64fe0-26__M_Left_middle_finger.BMP,Arch,2.525,2025-04-28T15:23:07.997339Z,26__M_Left_middle_finger.BMP,M
+253,254,1,2025-04-28T15:23:12.112511Z,254,/data/upload/4/9525f4a4-26__M_Left_ring_finger.BMP,Arch,2.727,2025-04-28T15:23:12.112558Z,26__M_Left_ring_finger.BMP,M
+254,255,1,2025-04-28T15:23:16.708198Z,255,/data/upload/4/65b31335-26__M_Left_thumb_finger.BMP,Arch,2.649,2025-04-28T15:23:16.708249Z,26__M_Left_thumb_finger.BMP,M
+255,256,1,2025-04-28T15:23:22.175879Z,256,/data/upload/4/e90cdd3c-26__M_Right_index_finger.BMP,Arch,3.503,2025-04-28T15:23:22.175968Z,26__M_Right_index_finger.BMP,M
+256,257,1,2025-04-28T15:23:26.708153Z,257,/data/upload/4/02313a7d-26__M_Right_little_finger.BMP,Arch,2.623,2025-04-28T15:23:26.708209Z,26__M_Right_little_finger.BMP,M
+257,258,1,2025-04-28T15:23:38.329160Z,258,/data/upload/4/64363792-26__M_Right_middle_finger.BMP,Left Loop,9.146,2025-04-28T15:23:38.329220Z,26__M_Right_middle_finger.BMP,M
+258,259,1,2025-04-28T15:23:42.429710Z,259,/data/upload/4/9d7fef92-26__M_Right_ring_finger.BMP,Right Loop,2.388,2025-04-28T15:23:42.429756Z,26__M_Right_ring_finger.BMP,M
+259,260,1,2025-04-28T15:23:48.777003Z,260,/data/upload/4/1a445ab8-26__M_Right_thumb_finger.BMP,Arch,4.577,2025-04-28T15:23:48.777051Z,26__M_Right_thumb_finger.BMP,M
+260,261,1,2025-04-28T15:23:55.647805Z,261,/data/upload/4/8ed3cfbf-27__M_Left_index_finger.BMP,Left Loop,3.982,2025-04-28T15:23:55.647857Z,27__M_Left_index_finger.BMP,M
+261,262,1,2025-04-28T15:24:00.604325Z,262,/data/upload/4/8b72ddb1-27__M_Left_little_finger.BMP,Left Loop,3.164,2025-04-28T15:24:00.604371Z,27__M_Left_little_finger.BMP,M
+262,263,1,2025-04-28T15:24:08.321608Z,263,/data/upload/4/0c2d64f9-27__M_Left_middle_finger.BMP,Right Loop,5.475,2025-04-28T15:24:08.321699Z,27__M_Left_middle_finger.BMP,M
+263,264,1,2025-04-28T15:24:14.115369Z,264,/data/upload/4/d5689d40-27__M_Left_ring_finger.BMP,Right Loop,4.242,2025-04-28T15:24:14.115434Z,27__M_Left_ring_finger.BMP,M
+264,265,1,2025-04-28T15:24:20.939529Z,265,/data/upload/4/8ca6c5d0-27__M_Left_thumb_finger.BMP,Left Loop,5.165,2025-04-28T15:24:20.939591Z,27__M_Left_thumb_finger.BMP,M
+265,266,1,2025-04-28T15:24:30.880027Z,266,/data/upload/4/a5a70020-27__M_Right_index_finger.BMP,Right Loop,8.223,2025-04-28T15:24:30.880094Z,27__M_Right_index_finger.BMP,M
+266,267,1,2025-04-28T15:24:37.560380Z,267,/data/upload/4/904fd174-27__M_Right_little_finger.BMP,Right Loop,5.261,2025-04-28T15:24:37.560429Z,27__M_Right_little_finger.BMP,M
+267,268,1,2025-04-28T15:24:42.468512Z,268,/data/upload/4/7e604483-27__M_Right_middle_finger.BMP,Right Loop,3.451,2025-04-28T15:24:42.468618Z,27__M_Right_middle_finger.BMP,M
+268,269,1,2025-04-28T15:24:52.927030Z,269,/data/upload/4/bc785513-27__M_Right_ring_finger.BMP,Right Loop,7.264,2025-04-28T15:24:52.927092Z,27__M_Right_ring_finger.BMP,M
+269,270,1,2025-04-28T15:24:58.388343Z,270,/data/upload/4/13269da6-27__M_Right_thumb_finger.BMP,Arch,3.496,2025-04-28T15:24:58.388389Z,27__M_Right_thumb_finger.BMP,M
+270,271,1,2025-04-28T15:25:08.724762Z,271,/data/upload/4/1fbc5163-28__M_Left_index_finger.BMP,Left Loop,8.964,2025-04-28T15:25:08.724821Z,28__M_Left_index_finger.BMP,M
+271,272,1,2025-04-28T15:25:15.302137Z,272,/data/upload/4/d21f2bf9-28__M_Left_little_finger.BMP,Right Loop,4.79,2025-04-28T15:25:15.302190Z,28__M_Left_little_finger.BMP,M
+272,273,1,2025-04-28T15:25:19.766751Z,273,/data/upload/4/3e842b97-28__M_Left_middle_finger.BMP,Left Loop,3.084,2025-04-28T15:25:19.766799Z,28__M_Left_middle_finger.BMP,M
+273,274,1,2025-04-28T15:25:25.144722Z,274,/data/upload/4/cf022f6b-28__M_Left_ring_finger.BMP,Left Loop,3.94,2025-04-28T15:25:25.144773Z,28__M_Left_ring_finger.BMP,M
+274,275,1,2025-04-28T15:25:29.695307Z,275,/data/upload/4/59a66d24-28__M_Left_thumb_finger.BMP,Arch,3.18,2025-04-28T15:25:29.695351Z,28__M_Left_thumb_finger.BMP,M
+275,276,1,2025-04-28T15:25:33.744071Z,276,/data/upload/4/bca46d3f-28__M_Right_index_finger.BMP,Right Loop,2.465,2025-04-28T15:25:33.744134Z,28__M_Right_index_finger.BMP,M
+276,277,1,2025-04-28T15:25:40.441748Z,277,/data/upload/4/00720090-28__M_Right_little_finger.BMP,Right Loop,4.922,2025-04-28T15:25:40.441821Z,28__M_Right_little_finger.BMP,M
+277,278,1,2025-04-28T15:25:46.566107Z,278,/data/upload/4/c18d21af-28__M_Right_middle_finger.BMP,Right Loop,4.416,2025-04-28T15:25:46.566180Z,28__M_Right_middle_finger.BMP,M
+278,279,1,2025-04-28T15:25:50.729876Z,279,/data/upload/4/8ac2b1df-28__M_Right_ring_finger.BMP,Right Loop,2.491,2025-04-28T15:25:50.729958Z,28__M_Right_ring_finger.BMP,M
+279,280,1,2025-04-28T15:25:55.128096Z,280,/data/upload/4/fdc29827-28__M_Right_thumb_finger.BMP,Arch,2.235,2025-04-28T15:25:55.128160Z,28__M_Right_thumb_finger.BMP,M
+280,281,1,2025-04-28T15:26:00.674308Z,281,/data/upload/4/2f92add7-29__F_Left_index_finger.BMP,Right Loop,4.151,2025-04-28T15:26:00.674358Z,29__F_Left_index_finger.BMP,F
+281,282,1,2025-04-28T15:26:05.817572Z,282,/data/upload/4/5689db27-29__F_Left_little_finger.BMP,Left Loop,2.808,2025-04-28T15:26:05.817618Z,29__F_Left_little_finger.BMP,F
+282,283,1,2025-04-28T15:26:10.656457Z,283,/data/upload/4/61c3feb8-29__F_Left_middle_finger.BMP,Left Loop,3.165,2025-04-28T15:26:10.656505Z,29__F_Left_middle_finger.BMP,F
+283,284,1,2025-04-28T15:26:15.027988Z,284,/data/upload/4/259450b7-29__F_Left_ring_finger.BMP,Left Loop,2.998,2025-04-28T15:26:15.028035Z,29__F_Left_ring_finger.BMP,F
+284,285,1,2025-04-28T15:26:20.983472Z,285,/data/upload/4/43bde5fc-29__F_Left_thumb_finger.BMP,Right Loop,3.626,2025-04-28T15:26:20.983548Z,29__F_Left_thumb_finger.BMP,F
+285,286,1,2025-04-28T15:26:26.671954Z,286,/data/upload/4/7fbb4b1a-29__F_Right_index_finger.BMP,Right Loop,4.257,2025-04-28T15:26:26.672010Z,29__F_Right_index_finger.BMP,F
+286,287,1,2025-04-28T15:26:30.831515Z,287,/data/upload/4/583ec0c5-29__F_Right_little_finger.BMP,Right Loop,2.764,2025-04-28T15:26:30.831564Z,29__F_Right_little_finger.BMP,F
+287,288,1,2025-04-28T15:26:36.064004Z,288,/data/upload/4/c1f07364-29__F_Right_middle_finger.BMP,Right Loop,3.022,2025-04-28T15:26:36.064049Z,29__F_Right_middle_finger.BMP,F
+288,289,1,2025-04-28T15:26:40.645600Z,289,/data/upload/4/5aea2b57-29__F_Right_ring_finger.BMP,Right Loop,2.809,2025-04-28T15:26:40.645678Z,29__F_Right_ring_finger.BMP,F
+289,290,1,2025-04-28T15:26:47.199880Z,290,/data/upload/4/2340fa22-29__F_Right_thumb_finger.BMP,Right Loop,4.98,2025-04-28T15:26:47.199950Z,29__F_Right_thumb_finger.BMP,F
+290,291,1,2025-04-28T15:26:58.139503Z,291,/data/upload/4/22182de8-30__F_Left_index_finger.BMP,Arch,9.086,2025-04-28T15:26:58.139567Z,30__F_Left_index_finger.BMP,F
+291,292,1,2025-04-28T15:27:02.313178Z,292,/data/upload/4/e32be24a-30__F_Left_little_finger.BMP,Arch,2.81,2025-04-28T15:27:02.313242Z,30__F_Left_little_finger.BMP,F
+292,293,1,2025-04-28T15:27:12.108748Z,293,/data/upload/4/3f328927-30__F_Left_middle_finger.BMP,Left Loop,8.518,2025-04-28T15:27:12.108797Z,30__F_Left_middle_finger.BMP,F
+293,294,1,2025-04-28T15:27:16.360109Z,294,/data/upload/4/23e6b1c4-30__F_Left_ring_finger.BMP,Left Loop,2.866,2025-04-28T15:27:16.360188Z,30__F_Left_ring_finger.BMP,F
+294,295,1,2025-04-28T15:27:21.388317Z,295,/data/upload/4/3f8e0a41-30__F_Left_thumb_finger.BMP,Arch,2.912,2025-04-28T15:27:21.388366Z,30__F_Left_thumb_finger.BMP,F
+295,296,1,2025-04-28T15:27:26.319581Z,296,/data/upload/4/cbd55bed-30__F_Right_index_finger.BMP,Left Loop,3.659,2025-04-28T15:27:26.319633Z,30__F_Right_index_finger.BMP,F
+296,297,1,2025-04-28T15:27:30.022773Z,297,/data/upload/4/7454acfb-30__F_Right_little_finger.BMP,Right Loop,2.411,2025-04-28T15:27:30.022841Z,30__F_Right_little_finger.BMP,F
+297,298,1,2025-04-28T15:27:34.082966Z,298,/data/upload/4/bef4a49b-30__F_Right_middle_finger.BMP,Right Loop,2.358,2025-04-28T15:27:34.083037Z,30__F_Right_middle_finger.BMP,F
+298,299,1,2025-04-28T15:27:38.183022Z,299,/data/upload/4/782eec4e-30__F_Right_ring_finger.BMP,Right Loop,2.371,2025-04-28T15:27:38.183102Z,30__F_Right_ring_finger.BMP,F
+299,300,1,2025-04-28T15:27:43.616643Z,300,/data/upload/4/78feb412-30__F_Right_thumb_finger.BMP,Right Loop,3.733,2025-04-28T15:27:43.616696Z,30__F_Right_thumb_finger.BMP,F
+300,301,1,2025-04-29T13:38:18.882397Z,301,/data/upload/5/37f47115-31__F_Left_index_finger.BMP,Left Loop,14.195,2025-04-29T13:38:18.882458Z,31__F_Left_index_finger.BMP,F
+301,302,1,2025-04-29T13:38:25.629895Z,302,/data/upload/5/255c0575-31__F_Left_little_finger.BMP,Left Loop,4.758,2025-04-29T13:38:25.629961Z,31__F_Left_little_finger.BMP,F
+302,303,1,2025-04-29T13:38:30.705476Z,303,/data/upload/5/2cee07ce-31__F_Left_middle_finger.BMP,Left Loop,3.267,2025-04-29T13:38:30.705559Z,31__F_Left_middle_finger.BMP,F
+303,304,1,2025-04-29T13:38:35.998198Z,304,/data/upload/5/9c18bd1b-31__F_Left_ring_finger.BMP,Left Loop,3.737,2025-04-29T13:38:35.998253Z,31__F_Left_ring_finger.BMP,F
+304,305,1,2025-04-29T13:38:47.982372Z,305,/data/upload/5/5cdcb98a-31__F_Left_thumb_finger.BMP,Left Loop,10.23,2025-04-29T13:38:47.982420Z,31__F_Left_thumb_finger.BMP,F
+305,306,1,2025-04-29T13:38:53.565226Z,306,/data/upload/5/fba94dc1-31__F_Right_index_finger.BMP,Right Loop,3.97,2025-04-29T13:38:53.565325Z,31__F_Right_index_finger.BMP,F
+306,307,1,2025-04-29T13:38:58.430701Z,307,/data/upload/5/35eba2e5-31__F_Right_little_finger.BMP,Right Loop,2.877,2025-04-29T13:38:58.430748Z,31__F_Right_little_finger.BMP,F
+307,308,1,2025-04-29T13:39:02.883423Z,308,/data/upload/5/4461d36f-31__F_Right_middle_finger.BMP,Right Loop,2.675,2025-04-29T13:39:02.883473Z,31__F_Right_middle_finger.BMP,F
+308,309,1,2025-04-29T13:39:07.778864Z,309,/data/upload/5/f98dc973-31__F_Right_ring_finger.BMP,Arch,3.007,2025-04-29T13:39:07.779010Z,31__F_Right_ring_finger.BMP,F
+309,310,1,2025-04-29T13:39:12.831127Z,310,/data/upload/5/440615d7-31__F_Right_thumb_finger.BMP,Arch,3.488,2025-04-29T13:39:12.831179Z,31__F_Right_thumb_finger.BMP,F
+310,311,1,2025-04-29T13:39:19.192626Z,311,/data/upload/5/f2949b59-32__M_Left_index_finger.BMP,Left Loop,4.548,2025-04-29T13:39:19.192693Z,32__M_Left_index_finger.BMP,M
+311,312,1,2025-04-29T13:39:29.167341Z,312,/data/upload/5/52da4fa7-32__M_Left_little_finger.BMP,Arch,8.261,2025-04-29T13:39:29.167419Z,32__M_Left_little_finger.BMP,M
+312,313,1,2025-04-29T13:39:33.549737Z,313,/data/upload/5/b15f9ff5-32__M_Left_middle_finger.BMP,Arch,2.901,2025-04-29T13:39:33.549783Z,32__M_Left_middle_finger.BMP,M
+313,314,1,2025-04-29T13:39:44.011782Z,314,/data/upload/5/72c4e866-32__M_Left_ring_finger.BMP,Arch,3.447,2025-04-29T13:39:44.011876Z,32__M_Left_ring_finger.BMP,M
+314,315,1,2025-04-29T13:39:49.732426Z,315,/data/upload/5/4d22347b-32__M_Left_thumb_finger.BMP,Arch,3.551,2025-04-29T13:39:49.732478Z,32__M_Left_thumb_finger.BMP,M
+315,316,1,2025-04-29T13:39:59.389006Z,316,/data/upload/5/6a52755f-32__M_Right_index_finger.BMP,Arch,7.988,2025-04-29T13:39:59.389085Z,32__M_Right_index_finger.BMP,M
+316,317,1,2025-04-29T13:40:07.048927Z,317,/data/upload/5/31fc97d8-32__M_Right_little_finger.BMP,Arch,5.903,2025-04-29T13:40:07.049004Z,32__M_Right_little_finger.BMP,M
+317,318,1,2025-04-29T13:40:12.735608Z,318,/data/upload/5/ac45faf3-32__M_Right_middle_finger.BMP,Right Loop,4.318,2025-04-29T13:40:12.735658Z,32__M_Right_middle_finger.BMP,M
+318,319,1,2025-04-29T13:40:20.259953Z,319,/data/upload/5/c7b47de7-32__M_Right_ring_finger.BMP,Left Loop,5.873,2025-04-29T13:40:20.260016Z,32__M_Right_ring_finger.BMP,M
+319,320,1,2025-04-29T13:40:29.003556Z,320,/data/upload/5/6492b559-32__M_Right_thumb_finger.BMP,Arch,6.285,2025-04-29T13:40:29.003604Z,32__M_Right_thumb_finger.BMP,M
+320,321,1,2025-04-29T13:40:37.746800Z,321,/data/upload/5/1c3ccde9-33__M_Left_index_finger.BMP,Arch,6.886,2025-04-29T13:40:37.746873Z,33__M_Left_index_finger.BMP,M
+321,322,1,2025-04-29T13:40:46.666402Z,322,/data/upload/5/0f63a4e6-33__M_Left_little_finger.BMP,Right Loop,7.306,2025-04-29T13:40:46.666447Z,33__M_Left_little_finger.BMP,M
+322,323,1,2025-04-29T13:40:54.100866Z,323,/data/upload/5/627806fa-33__M_Left_middle_finger.BMP,Left Loop,5.788,2025-04-29T13:40:54.100911Z,33__M_Left_middle_finger.BMP,M
+323,324,1,2025-04-29T13:41:04.073046Z,324,/data/upload/5/1e72ab58-33__M_Left_ring_finger.BMP,Arch,7.124,2025-04-29T13:41:04.073122Z,33__M_Left_ring_finger.BMP,M
+324,325,1,2025-04-29T13:41:09.245834Z,325,/data/upload/5/6f653c8d-33__M_Left_thumb_finger.BMP,Arch,3.085,2025-04-29T13:41:09.245882Z,33__M_Left_thumb_finger.BMP,M
+325,326,1,2025-04-29T13:41:23.377589Z,326,/data/upload/5/cb181f25-33__M_Right_index_finger.BMP,Right Loop,12.194,2025-04-29T13:41:23.377663Z,33__M_Right_index_finger.BMP,M
+326,327,1,2025-04-29T13:41:30.447313Z,327,/data/upload/5/3ceed878-33__M_Right_little_finger.BMP,Right Loop,4.864,2025-04-29T13:41:30.447396Z,33__M_Right_little_finger.BMP,M
+327,328,1,2025-04-29T13:41:36.666871Z,328,/data/upload/5/165d5d36-33__M_Right_middle_finger.BMP,Right Loop,3.756,2025-04-29T13:41:36.666958Z,33__M_Right_middle_finger.BMP,M
+328,329,1,2025-04-29T13:41:41.578137Z,329,/data/upload/5/86209ef6-33__M_Right_ring_finger.BMP,Arch,3.051,2025-04-29T13:41:41.578198Z,33__M_Right_ring_finger.BMP,M
+329,330,1,2025-04-29T13:41:46.341256Z,330,/data/upload/5/1deccb98-33__M_Right_thumb_finger.BMP,Arch,3.1,2025-04-29T13:41:46.341304Z,33__M_Right_thumb_finger.BMP,M
+330,331,1,2025-04-29T13:41:53.671772Z,331,/data/upload/5/106bd34b-34__M_Left_index_finger.BMP,Right Loop,5.599,2025-04-29T13:41:53.671822Z,34__M_Left_index_finger.BMP,M
+331,332,1,2025-04-29T13:42:00.003293Z,332,/data/upload/5/3ccd7ba7-34__M_Left_little_finger.BMP,Right Loop,4.195,2025-04-29T13:42:00.003344Z,34__M_Left_little_finger.BMP,M
+332,333,1,2025-04-29T13:42:11.093159Z,333,/data/upload/5/bda9fdfe-34__M_Left_middle_finger.BMP,Right Loop,8.948,2025-04-29T13:42:11.093269Z,34__M_Left_middle_finger.BMP,M
+333,334,1,2025-04-29T13:42:16.812879Z,334,/data/upload/5/56ad6628-34__M_Left_ring_finger.BMP,Left Loop,4.024,2025-04-29T13:42:16.812952Z,34__M_Left_ring_finger.BMP,M
+334,335,1,2025-04-29T13:42:25.237159Z,335,/data/upload/5/2358c98a-34__M_Left_thumb_finger.BMP,Arch,6.627,2025-04-29T13:42:25.237258Z,34__M_Left_thumb_finger.BMP,M
+335,336,1,2025-04-29T13:42:33.665059Z,336,/data/upload/5/c151b258-34__M_Right_index_finger.BMP,Left Loop,6.631,2025-04-29T13:42:33.665155Z,34__M_Right_index_finger.BMP,M
+336,337,1,2025-04-29T13:43:18.778118Z,337,/data/upload/5/601ca19a-34__M_Right_little_finger.BMP,Right Loop,43.378,2025-04-29T13:43:18.778240Z,34__M_Right_little_finger.BMP,M
+337,338,1,2025-04-29T13:43:30.808496Z,338,/data/upload/5/21398087-34__M_Right_middle_finger.BMP,Right Loop,9.612,2025-04-29T13:43:30.808621Z,34__M_Right_middle_finger.BMP,M
+338,339,1,2025-04-29T13:43:37.065943Z,339,/data/upload/5/a0e9f4b7-34__M_Right_ring_finger.BMP,Right Loop,4.058,2025-04-29T13:43:37.066014Z,34__M_Right_ring_finger.BMP,M
+339,340,1,2025-04-29T13:43:41.867819Z,340,/data/upload/5/15bd2523-34__M_Right_thumb_finger.BMP,Arch,3.065,2025-04-29T13:43:41.867899Z,34__M_Right_thumb_finger.BMP,M
+340,341,1,2025-04-29T13:43:47.621224Z,341,/data/upload/5/cab959d4-35__M_Left_index_finger.BMP,Arch,3.711,2025-04-29T13:43:47.621273Z,35__M_Left_index_finger.BMP,M
+341,342,1,2025-04-29T13:43:55.365610Z,342,/data/upload/5/4f767054-35__M_Left_little_finger.BMP,Left Loop,6.445,2025-04-29T13:43:55.365659Z,35__M_Left_little_finger.BMP,M
+342,343,1,2025-04-29T13:44:08.133320Z,343,/data/upload/5/652e5a1a-35__M_Left_middle_finger.BMP,Left Loop,6.958,2025-04-29T13:44:08.133411Z,35__M_Left_middle_finger.BMP,M
+343,344,1,2025-04-29T13:44:20.748056Z,344,/data/upload/5/6cd912b5-35__M_Left_ring_finger.BMP,Right Loop,10.161,2025-04-29T13:44:20.748144Z,35__M_Left_ring_finger.BMP,M
+344,345,1,2025-04-29T13:44:29.951315Z,345,/data/upload/5/f575fec4-35__M_Left_thumb_finger.BMP,Right Loop,7.543,2025-04-29T13:44:29.951414Z,35__M_Left_thumb_finger.BMP,M
+345,346,1,2025-04-29T13:44:53.548996Z,346,/data/upload/5/c3b24b81-35__M_Right_index_finger.BMP,Right Loop,21.835,2025-04-29T13:44:53.549051Z,35__M_Right_index_finger.BMP,M
+346,347,1,2025-04-29T13:45:01.524803Z,347,/data/upload/5/e5d7e7a5-35__M_Right_little_finger.BMP,Right Loop,5.858,2025-04-29T13:45:01.524850Z,35__M_Right_little_finger.BMP,M
+347,348,1,2025-04-29T13:45:14.431250Z,348,/data/upload/5/653c1b73-35__M_Right_middle_finger.BMP,Right Loop,10.902,2025-04-29T13:45:14.431299Z,35__M_Right_middle_finger.BMP,M
+348,349,1,2025-04-29T13:45:19.888425Z,349,/data/upload/5/dc0b79e7-35__M_Right_ring_finger.BMP,Right Loop,3.306,2025-04-29T13:45:19.888524Z,35__M_Right_ring_finger.BMP,M
+349,350,1,2025-04-29T13:45:27.587470Z,350,/data/upload/5/e5f9e2ea-35__M_Right_thumb_finger.BMP,Left Loop,5.886,2025-04-29T13:45:27.587518Z,35__M_Right_thumb_finger.BMP,M
+350,351,1,2025-04-29T13:45:50.854027Z,351,/data/upload/5/df282187-36__M_Left_index_finger.BMP,Right Loop,21.056,2025-04-29T13:45:50.854076Z,36__M_Left_index_finger.BMP,M
+351,352,1,2025-04-29T13:45:55.994551Z,352,/data/upload/5/a083192d-36__M_Left_little_finger.BMP,Left Loop,3.591,2025-04-29T13:45:55.994599Z,36__M_Left_little_finger.BMP,M
+352,353,1,2025-04-29T13:46:03.422731Z,353,/data/upload/5/4de77a05-36__M_Left_middle_finger.BMP,Left Loop,5.598,2025-04-29T13:46:03.422779Z,36__M_Left_middle_finger.BMP,M
+353,354,1,2025-04-29T13:47:24.457811Z,354,/data/upload/5/0af7858b-36__M_Left_ring_finger.BMP,Arch,4.821,2025-04-29T13:47:24.457861Z,36__M_Left_ring_finger.BMP,M
+354,355,1,2025-04-29T13:47:32.939365Z,355,/data/upload/5/c6703715-36__M_Left_thumb_finger.BMP,Arch,5.428,2025-04-29T13:47:32.939415Z,36__M_Left_thumb_finger.BMP,M
+355,356,1,2025-04-29T13:47:42.870039Z,356,/data/upload/5/ed41561f-36__M_Right_index_finger.BMP,Arch,8.512,2025-04-29T13:47:42.870085Z,36__M_Right_index_finger.BMP,M
+356,357,1,2025-04-29T13:47:52.749951Z,357,/data/upload/5/4aff1680-36__M_Right_little_finger.BMP,Right Loop,8.277,2025-04-29T13:47:52.750017Z,36__M_Right_little_finger.BMP,M
+357,358,1,2025-04-29T13:48:26.797802Z,358,/data/upload/5/956bf09a-36__M_Right_middle_finger.BMP,Arch,32.346,2025-04-29T13:48:26.797851Z,36__M_Right_middle_finger.BMP,M
+358,359,1,2025-04-29T13:48:36.624515Z,359,/data/upload/5/0e12943c-36__M_Right_ring_finger.BMP,Right Loop,7.385,2025-04-29T13:48:36.624563Z,36__M_Right_ring_finger.BMP,M
+359,360,1,2025-04-29T13:48:43.060426Z,360,/data/upload/5/94c764aa-36__M_Right_thumb_finger.BMP,Left Loop,4.87,2025-04-29T13:48:43.060496Z,36__M_Right_thumb_finger.BMP,M
+360,361,1,2025-04-29T13:48:51.157082Z,361,/data/upload/5/e74fc610-37__M_Left_index_finger.BMP,Arch,5.287,2025-04-29T13:48:51.157175Z,37__M_Left_index_finger.BMP,M
+361,362,1,2025-04-29T13:48:58.799759Z,362,/data/upload/5/9b36c9e4-37__M_Left_little_finger.BMP,Arch,5.018,2025-04-29T13:48:58.799806Z,37__M_Left_little_finger.BMP,M
+362,363,1,2025-04-29T13:49:03.634113Z,363,/data/upload/5/5280b9ed-37__M_Left_middle_finger.BMP,Arch,2.86,2025-04-29T13:49:03.634221Z,37__M_Left_middle_finger.BMP,M
+363,364,1,2025-04-29T13:49:08.570917Z,364,/data/upload/5/6e08eef4-37__M_Left_ring_finger.BMP,Arch,2.79,2025-04-29T13:49:08.571016Z,37__M_Left_ring_finger.BMP,M
+364,365,1,2025-04-29T13:49:13.733799Z,365,/data/upload/5/5e3393be-37__M_Left_thumb_finger.BMP,Arch,2.925,2025-04-29T13:49:13.733869Z,37__M_Left_thumb_finger.BMP,M
+365,366,1,2025-04-29T13:49:19.737694Z,366,/data/upload/5/144aabb3-37__M_Right_index_finger.BMP,Arch,4.242,2025-04-29T13:49:19.737742Z,37__M_Right_index_finger.BMP,M
+366,367,1,2025-04-29T13:49:27.141135Z,367,/data/upload/5/0c03079f-37__M_Right_little_finger.BMP,Right Loop,4.214,2025-04-29T13:49:27.141205Z,37__M_Right_little_finger.BMP,M
+367,368,1,2025-04-29T13:49:33.059215Z,368,/data/upload/5/e0466c98-37__M_Right_middle_finger.BMP,Right Loop,4.214,2025-04-29T13:49:33.059304Z,37__M_Right_middle_finger.BMP,M
+368,369,1,2025-04-29T13:49:41.204526Z,369,/data/upload/5/9751483b-37__M_Right_ring_finger.BMP,Right Loop,5.84,2025-04-29T13:49:41.204598Z,37__M_Right_ring_finger.BMP,M
+369,370,1,2025-04-29T13:49:51.762426Z,370,/data/upload/5/595cb892-37__M_Right_thumb_finger.BMP,Left Loop,7.332,2025-04-29T13:49:51.762478Z,37__M_Right_thumb_finger.BMP,M
+370,371,1,2025-04-29T13:49:56.718980Z,371,/data/upload/5/46be1b06-38__M_Left_index_finger.BMP,Right Loop,3.291,2025-04-29T13:49:56.719090Z,38__M_Left_index_finger.BMP,M
+371,372,1,2025-04-29T13:50:02.273543Z,372,/data/upload/5/daa435d9-38__M_Left_little_finger.BMP,Arch,3.995,2025-04-29T13:50:02.273594Z,38__M_Left_little_finger.BMP,M
+372,373,1,2025-04-29T13:50:07.318952Z,373,/data/upload/5/f5b18af4-38__M_Left_middle_finger.BMP,Arch,3.74,2025-04-29T13:50:07.319013Z,38__M_Left_middle_finger.BMP,M
+373,374,1,2025-04-29T13:50:11.908495Z,374,/data/upload/5/d07152b0-38__M_Left_ring_finger.BMP,Arch,3.25,2025-04-29T13:50:11.908544Z,38__M_Left_ring_finger.BMP,M
+374,375,1,2025-04-29T13:50:18.512818Z,375,/data/upload/5/af81b7a2-38__M_Left_thumb_finger.BMP,Arch,4.995,2025-04-29T13:50:18.512890Z,38__M_Left_thumb_finger.BMP,M
+375,376,1,2025-04-29T13:50:23.568979Z,376,/data/upload/5/07f5a7cc-38__M_Right_index_finger.BMP,Arch,3.644,2025-04-29T13:50:23.569029Z,38__M_Right_index_finger.BMP,M
+376,377,1,2025-04-29T13:50:27.955049Z,377,/data/upload/5/441d0727-38__M_Right_little_finger.BMP,Arch,2.679,2025-04-29T13:50:27.955120Z,38__M_Right_little_finger.BMP,M
+377,378,1,2025-04-29T13:50:33.777880Z,378,/data/upload/5/18a1dba0-38__M_Right_middle_finger.BMP,Arch,3.007,2025-04-29T13:50:33.777952Z,38__M_Right_middle_finger.BMP,M
+378,379,1,2025-04-29T13:50:42.212896Z,379,/data/upload/5/5871ee7b-38__M_Right_ring_finger.BMP,Arch,6.084,2025-04-29T13:50:42.212943Z,38__M_Right_ring_finger.BMP,M
+379,380,1,2025-04-29T13:50:48.193266Z,380,/data/upload/5/a8789259-38__M_Right_thumb_finger.BMP,Arch,3.08,2025-04-29T13:50:48.193318Z,38__M_Right_thumb_finger.BMP,M
+380,381,1,2025-04-29T13:51:01.733368Z,381,/data/upload/5/381d5e41-39__M_Left_index_finger.BMP,Right Loop,11.634,2025-04-29T13:51:01.733413Z,39__M_Left_index_finger.BMP,M
+381,382,1,2025-04-29T13:51:08.974897Z,382,/data/upload/5/765b6dfe-39__M_Left_little_finger.BMP,Left Loop,5.613,2025-04-29T13:51:08.974945Z,39__M_Left_little_finger.BMP,M
+382,383,1,2025-04-29T13:51:25.525709Z,383,/data/upload/5/613a9218-39__M_Left_middle_finger.BMP,Left Loop,15.07,2025-04-29T13:51:25.525776Z,39__M_Left_middle_finger.BMP,M
+383,384,1,2025-04-29T13:51:32.837876Z,384,/data/upload/5/3974888b-39__M_Left_ring_finger.BMP,Left Loop,5.066,2025-04-29T13:51:32.837922Z,39__M_Left_ring_finger.BMP,M
+384,385,1,2025-04-29T13:51:38.547190Z,385,/data/upload/5/9fbff231-39__M_Left_thumb_finger.BMP,Arch,4.109,2025-04-29T13:51:38.547271Z,39__M_Left_thumb_finger.BMP,M
+385,386,1,2025-04-29T13:51:44.680632Z,386,/data/upload/5/ce2fcc5d-39__M_Right_index_finger.BMP,Right Loop,3.958,2025-04-29T13:51:44.680702Z,39__M_Right_index_finger.BMP,M
+386,387,1,2025-04-29T13:51:51.823183Z,387,/data/upload/5/63135f25-39__M_Right_little_finger.BMP,Right Loop,5.562,2025-04-29T13:51:51.823281Z,39__M_Right_little_finger.BMP,M
+387,388,1,2025-04-29T13:51:56.764714Z,388,/data/upload/5/f5489247-39__M_Right_middle_finger.BMP,Right Loop,3.365,2025-04-29T13:51:56.764765Z,39__M_Right_middle_finger.BMP,M
+388,389,1,2025-04-29T13:52:02.239847Z,389,/data/upload/5/51e19032-39__M_Right_ring_finger.BMP,Right Loop,3.9,2025-04-29T13:52:02.239894Z,39__M_Right_ring_finger.BMP,M
+389,390,1,2025-04-29T13:52:11.622715Z,390,/data/upload/5/3b5356c9-39__M_Right_thumb_finger.BMP,Left Loop,7.2,2025-04-29T13:52:11.622762Z,39__M_Right_thumb_finger.BMP,M
+390,391,1,2025-04-29T13:52:26.603417Z,391,/data/upload/5/c7c483e6-40__F_Left_index_finger.BMP,Tented Arch,7.14,2025-04-29T13:52:26.603469Z,40__F_Left_index_finger.BMP,F
+391,392,1,2025-04-29T13:52:33.799131Z,392,/data/upload/5/8b5ea97c-40__F_Left_little_finger.BMP,Left Loop,5.464,2025-04-29T13:52:33.799240Z,40__F_Left_little_finger.BMP,F
+392,393,1,2025-04-29T13:52:40.932059Z,393,/data/upload/5/9ce87ea6-40__F_Left_middle_finger.BMP,Tented Arch,5.825,2025-04-29T13:52:40.932132Z,40__F_Left_middle_finger.BMP,F
+393,394,1,2025-04-29T13:52:47.209286Z,394,/data/upload/5/2edd5f44-40__F_Left_ring_finger.BMP,Arch,4.354,2025-04-29T13:52:47.209333Z,40__F_Left_ring_finger.BMP,F
+394,395,1,2025-04-29T13:52:54.948822Z,395,/data/upload/5/d94a9087-40__F_Left_thumb_finger.BMP,Arch,6.422,2025-04-29T13:52:54.948901Z,40__F_Left_thumb_finger.BMP,F
+395,396,1,2025-04-29T13:53:05.982223Z,396,/data/upload/5/e989b2f6-40__F_Right_index_finger.BMP,Left Loop,9.697,2025-04-29T13:53:05.982293Z,40__F_Right_index_finger.BMP,F
+396,397,1,2025-04-29T13:53:17.964450Z,397,/data/upload/5/d8a802fb-40__F_Right_little_finger.BMP,Left Loop,6.421,2025-04-29T13:53:17.964498Z,40__F_Right_little_finger.BMP,F
+397,398,1,2025-04-29T13:53:22.037404Z,398,/data/upload/5/ca57c10a-40__F_Right_middle_finger.BMP,Arch,2.689,2025-04-29T13:53:22.037502Z,40__F_Right_middle_finger.BMP,F
+398,399,1,2025-04-29T13:53:25.951072Z,399,/data/upload/5/000a8ddc-40__F_Right_ring_finger.BMP,Arch,2.607,2025-04-29T13:53:25.951137Z,40__F_Right_ring_finger.BMP,F
+399,400,1,2025-04-29T13:53:30.005172Z,400,/data/upload/5/7d2f7212-40__F_Right_thumb_finger.BMP,Arch,2.461,2025-04-29T13:53:30.005274Z,40__F_Right_thumb_finger.BMP,F
+400,401,1,2025-04-30T06:19:26.015708Z,401,/data/upload/6/2e2339fb-41__M_Left_index_finger.BMP,Left Loop,159.512,2025-04-30T06:19:26.015725Z,41__M_Left_index_finger.BMP,M
+401,402,1,2025-04-30T06:19:30.375202Z,402,/data/upload/6/2a838d28-41__M_Left_little_finger.BMP,Left Loop,3.253,2025-04-30T06:19:30.375218Z,41__M_Left_little_finger.BMP,M
+402,403,1,2025-04-30T06:19:35.559581Z,403,/data/upload/6/4da28b26-41__M_Left_middle_finger.BMP,Arch,4.098,2025-04-30T06:19:35.559605Z,41__M_Left_middle_finger.BMP,M
+403,404,1,2025-04-30T06:19:41.777085Z,404,/data/upload/6/4ba45675-41__M_Left_ring_finger.BMP,Left Loop,4.802,2025-04-30T06:19:41.777101Z,41__M_Left_ring_finger.BMP,M
+404,405,1,2025-04-30T06:19:45.330070Z,405,/data/upload/6/8375bb01-41__M_Left_thumb_finger.BMP,Arch,2.413,2025-04-30T06:19:45.330085Z,41__M_Left_thumb_finger.BMP,M
+405,406,1,2025-04-30T06:20:13.692819Z,406,/data/upload/6/81693647-41__M_Right_index_finger.BMP,Right Loop,27.275,2025-04-30T06:20:13.692836Z,41__M_Right_index_finger.BMP,M
+406,407,1,2025-04-30T06:20:18.007366Z,407,/data/upload/6/618be317-41__M_Right_little_finger.BMP,Right Loop,3.241,2025-04-30T06:20:18.007384Z,41__M_Right_little_finger.BMP,M
+407,408,1,2025-04-30T06:20:30.270875Z,408,/data/upload/6/c779290b-41__M_Right_middle_finger.BMP,Whorl,11.28,2025-04-30T06:20:30.270890Z,41__M_Right_middle_finger.BMP,M
+408,409,1,2025-04-30T06:20:39.098852Z,409,/data/upload/6/0cfa69c0-41__M_Right_ring_finger.BMP,Right Loop,7.207,2025-04-30T06:20:39.098867Z,41__M_Right_ring_finger.BMP,M
+409,410,1,2025-04-30T06:20:43.160591Z,410,/data/upload/6/eec4b9e0-41__M_Right_thumb_finger.BMP,Arch,3.092,2025-04-30T06:20:43.160607Z,41__M_Right_thumb_finger.BMP,M
+410,411,1,2025-04-30T06:20:51.547234Z,411,/data/upload/6/812624b4-42__F_Left_index_finger.BMP,Whorl,7.549,2025-04-30T06:20:51.547249Z,42__F_Left_index_finger.BMP,F
+411,412,1,2025-04-30T06:20:56.868616Z,412,/data/upload/6/a854dd79-42__F_Left_little_finger.BMP,Left Loop,3.716,2025-04-30T06:20:56.868631Z,42__F_Left_little_finger.BMP,F
+412,413,1,2025-04-30T06:21:01.878771Z,413,/data/upload/6/51f99dc1-42__F_Left_middle_finger.BMP,Left Loop,3.751,2025-04-30T06:21:01.878788Z,42__F_Left_middle_finger.BMP,F
+413,414,1,2025-04-30T06:21:07.908331Z,414,/data/upload/6/29556fcc-42__F_Left_ring_finger.BMP,Left Loop,4.909,2025-04-30T06:21:07.908358Z,42__F_Left_ring_finger.BMP,F
+414,415,1,2025-04-30T06:21:19.742128Z,415,/data/upload/6/1f1bf1aa-42__F_Left_thumb_finger.BMP,Arch,9.461,2025-04-30T06:21:19.742150Z,42__F_Left_thumb_finger.BMP,F
+415,416,1,2025-04-30T06:21:27.809893Z,416,/data/upload/6/681d3030-42__F_Right_index_finger.BMP,Right Loop,6.139,2025-04-30T06:21:27.809910Z,42__F_Right_index_finger.BMP,F
+416,417,1,2025-04-30T06:21:42.140693Z,417,/data/upload/6/688f3d60-42__F_Right_little_finger.BMP,Right Loop,13.3,2025-04-30T06:21:42.140708Z,42__F_Right_little_finger.BMP,F
+417,418,1,2025-04-30T06:21:45.795979Z,418,/data/upload/6/223dd2ab-42__F_Right_middle_finger.BMP,Right Loop,2.698,2025-04-30T06:21:45.795995Z,42__F_Right_middle_finger.BMP,F
+418,419,1,2025-04-30T06:21:52.703365Z,419,/data/upload/6/15c14617-42__F_Right_ring_finger.BMP,Right Loop,5.721,2025-04-30T06:21:52.703382Z,42__F_Right_ring_finger.BMP,F
+419,420,1,2025-04-30T06:22:05.925977Z,420,/data/upload/6/552d4e39-42__F_Right_thumb_finger.BMP,Left Loop,12.021,2025-04-30T06:22:05.925992Z,42__F_Right_thumb_finger.BMP,F
+420,421,1,2025-04-30T06:22:13.371101Z,421,/data/upload/6/fa41320e-43__F_Left_index_finger.BMP,Tented Arch,5.102,2025-04-30T06:22:13.371117Z,43__F_Left_index_finger.BMP,F
+421,422,1,2025-04-30T06:22:25.464126Z,422,/data/upload/6/8a51ccd8-43__F_Left_little_finger.BMP,Left Loop,10.966,2025-04-30T06:22:25.464141Z,43__F_Left_little_finger.BMP,F
+422,423,1,2025-04-30T06:22:32.097448Z,423,/data/upload/6/12035149-43__F_Left_middle_finger.BMP,Left Loop,5.015,2025-04-30T06:22:32.097474Z,43__F_Left_middle_finger.BMP,F
+423,424,1,2025-04-30T06:22:54.905201Z,424,/data/upload/6/429ea69a-43__F_Left_ring_finger.BMP,Left Loop,21.702,2025-04-30T06:22:54.905220Z,43__F_Left_ring_finger.BMP,F
+424,425,1,2025-04-30T06:23:06.540018Z,425,/data/upload/6/59a71d2f-43__F_Left_thumb_finger.BMP,Arch,26.682,2025-04-30T06:23:26.356102Z,43__F_Left_thumb_finger.BMP,F
+425,426,1,2025-04-30T06:23:30.408643Z,426,/data/upload/6/914fe6ee-43__F_Right_index_finger.BMP,Right Loop,2.678,2025-04-30T06:23:30.408658Z,43__F_Right_index_finger.BMP,F
+426,427,1,2025-04-30T06:23:33.886928Z,427,/data/upload/6/c5db2dc8-43__F_Right_little_finger.BMP,Right Loop,2.374,2025-04-30T06:23:33.886943Z,43__F_Right_little_finger.BMP,F
+427,428,1,2025-04-30T06:23:37.613487Z,428,/data/upload/6/c04b5733-43__F_Right_middle_finger.BMP,Right Loop,2.634,2025-04-30T06:23:37.613504Z,43__F_Right_middle_finger.BMP,F
+428,429,1,2025-04-30T06:23:44.728241Z,429,/data/upload/6/ae274e8c-43__F_Right_ring_finger.BMP,Arch,6.214,2025-04-30T06:23:44.728256Z,43__F_Right_ring_finger.BMP,F
+429,430,1,2025-04-30T06:23:59.383667Z,430,/data/upload/6/ee459098-43__F_Right_thumb_finger.BMP,Right Loop,22.611,2025-04-30T06:24:16.012114Z,43__F_Right_thumb_finger.BMP,F
+430,431,1,2025-04-30T06:24:21.631154Z,431,/data/upload/6/86b588da-44__M_Left_index_finger.BMP,Right Loop,4.516,2025-04-30T06:24:21.631169Z,44__M_Left_index_finger.BMP,M
+431,432,1,2025-04-30T06:24:31.896856Z,432,/data/upload/6/89a11a63-44__M_Left_little_finger.BMP,Left Loop,8.627,2025-04-30T06:24:31.896885Z,44__M_Left_little_finger.BMP,M
+432,433,1,2025-04-30T06:24:42.672623Z,433,/data/upload/6/e29e0207-44__M_Left_middle_finger.BMP,Whorl,9.717,2025-04-30T06:24:42.672638Z,44__M_Left_middle_finger.BMP,M
+433,434,1,2025-04-30T06:25:06.452511Z,434,/data/upload/6/769f758c-44__M_Left_ring_finger.BMP,Left Loop,22.077,2025-04-30T06:25:06.452527Z,44__M_Left_ring_finger.BMP,M
+434,435,1,2025-04-30T06:25:17.606202Z,435,/data/upload/6/bc288c52-44__M_Left_thumb_finger.BMP,Arch,18.931,2025-04-30T06:25:33.100923Z,44__M_Left_thumb_finger.BMP,M
+435,436,1,2025-04-30T06:25:42.102524Z,436,/data/upload/6/df53a16b-44__M_Right_index_finger.BMP,Right Loop,7.944,2025-04-30T06:25:42.102541Z,44__M_Right_index_finger.BMP,M
+436,437,1,2025-04-30T06:25:45.820057Z,437,/data/upload/6/85764554-44__M_Right_little_finger.BMP,Arch,2.63,2025-04-30T06:25:45.820075Z,44__M_Right_little_finger.BMP,M
+437,438,1,2025-04-30T06:25:51.104701Z,438,/data/upload/6/6183f940-44__M_Right_middle_finger.BMP,Left Loop,4.21,2025-04-30T06:25:51.104716Z,44__M_Right_middle_finger.BMP,M
+438,439,1,2025-04-30T06:25:56.612630Z,439,/data/upload/6/ea4f6fbd-44__M_Right_ring_finger.BMP,Right Loop,3.903,2025-04-30T06:25:56.612646Z,44__M_Right_ring_finger.BMP,M
+439,440,1,2025-04-30T06:26:04.955880Z,440,/data/upload/6/720357d9-44__M_Right_thumb_finger.BMP,Right Loop,6.822,2025-04-30T06:26:04.955896Z,44__M_Right_thumb_finger.BMP,M
+440,441,1,2025-04-30T06:26:09.518220Z,441,/data/upload/6/3d382a62-45__M_Left_index_finger.BMP,Arch,3.126,2025-04-30T06:26:09.518237Z,45__M_Left_index_finger.BMP,M
+441,442,1,2025-04-30T06:26:17.039620Z,442,/data/upload/6/36f222b7-45__M_Left_little_finger.BMP,Right Loop,5.771,2025-04-30T06:26:17.039635Z,45__M_Left_little_finger.BMP,M
+442,443,1,2025-04-30T06:26:22.230005Z,443,/data/upload/6/c13cc28c-45__M_Left_middle_finger.BMP,Arch,4.152,2025-04-30T06:26:22.230021Z,45__M_Left_middle_finger.BMP,M
+443,444,1,2025-04-30T06:26:30.377271Z,444,/data/upload/6/5a7268d6-45__M_Left_ring_finger.BMP,Arch,6.952,2025-04-30T06:26:30.377288Z,45__M_Left_ring_finger.BMP,M
+444,445,1,2025-04-30T06:26:35.103025Z,445,/data/upload/6/77de1e49-45__M_Left_thumb_finger.BMP,Arch,3.465,2025-04-30T06:26:35.103040Z,45__M_Left_thumb_finger.BMP,M
+445,446,1,2025-04-30T06:26:40.360542Z,446,/data/upload/6/042d41b9-45__M_Right_index_finger.BMP,Arch,3.664,2025-04-30T06:26:40.360558Z,45__M_Right_index_finger.BMP,M
+446,447,1,2025-04-30T06:26:46.532234Z,447,/data/upload/6/f48f7bb6-45__M_Right_little_finger.BMP,Arch,4.328,2025-04-30T06:26:46.532249Z,45__M_Right_little_finger.BMP,M
+447,448,1,2025-04-30T06:26:56.595402Z,448,/data/upload/6/3cc5842a-45__M_Right_middle_finger.BMP,Arch,8.869,2025-04-30T06:26:56.595419Z,45__M_Right_middle_finger.BMP,M
+448,449,1,2025-04-30T06:27:03.839473Z,449,/data/upload/6/92f09f08-45__M_Right_ring_finger.BMP,Arch,5.116,2025-04-30T06:27:03.839489Z,45__M_Right_ring_finger.BMP,M
+449,450,1,2025-04-30T06:27:08.596088Z,450,/data/upload/6/26a92ee3-45__M_Right_thumb_finger.BMP,Arch,3.527,2025-04-30T06:27:08.596104Z,45__M_Right_thumb_finger.BMP,M
+450,451,1,2025-04-30T06:27:15.022645Z,451,/data/upload/6/52b68905-46__M_Left_index_finger.BMP,Whorl,5.198,2025-04-30T06:27:15.022660Z,46__M_Left_index_finger.BMP,M
+451,452,1,2025-04-30T06:27:43.685783Z,452,/data/upload/6/23ad0b8f-46__M_Left_little_finger.BMP,Left Loop,27.117,2025-04-30T06:27:43.685799Z,46__M_Left_little_finger.BMP,M
+452,453,1,2025-04-30T06:27:47.932654Z,453,/data/upload/6/2003f0e5-46__M_Left_middle_finger.BMP,Left Loop,3.002,2025-04-30T06:27:47.932670Z,46__M_Left_middle_finger.BMP,M
+453,454,1,2025-04-30T06:28:05.759368Z,454,/data/upload/6/7e651cd7-46__M_Left_ring_finger.BMP,Left Loop,16.195,2025-04-30T06:28:05.759384Z,46__M_Left_ring_finger.BMP,M
+454,455,1,2025-04-30T06:28:11.118193Z,455,/data/upload/6/4ce93f75-46__M_Left_thumb_finger.BMP,Arch,3.827,2025-04-30T06:28:11.118211Z,46__M_Left_thumb_finger.BMP,M
+455,456,1,2025-04-30T06:28:40.744469Z,456,/data/upload/6/7a3c4b80-46__M_Right_index_finger.BMP,Whorl,28.052,2025-04-30T06:28:40.744492Z,46__M_Right_index_finger.BMP,M
+456,457,1,2025-04-30T06:28:45.923472Z,457,/data/upload/6/6c4c4d15-46__M_Right_little_finger.BMP,Right Loop,3.505,2025-04-30T06:28:45.923489Z,46__M_Right_little_finger.BMP,M
+457,458,1,2025-04-30T06:28:51.363576Z,458,/data/upload/6/0ea9f7a5-46__M_Right_middle_finger.BMP,Right Loop,4.235,2025-04-30T06:28:51.363592Z,46__M_Right_middle_finger.BMP,M
+458,459,1,2025-04-30T06:28:57.358432Z,459,/data/upload/6/a2c87015-46__M_Right_ring_finger.BMP,Arch,3.828,2025-04-30T06:28:57.358448Z,46__M_Right_ring_finger.BMP,M
+459,460,1,2025-04-30T06:29:01.732741Z,460,/data/upload/6/e31c2409-46__M_Right_thumb_finger.BMP,Arch,3.211,2025-04-30T06:29:01.732761Z,46__M_Right_thumb_finger.BMP,M
+460,461,1,2025-04-30T06:29:23.645025Z,461,/data/upload/6/e3bb1f44-47__F_Left_index_finger.BMP,Right Loop,20.252,2025-04-30T06:29:23.645040Z,47__F_Left_index_finger.BMP,F
+461,462,1,2025-04-30T06:29:28.000398Z,462,/data/upload/6/812e2981-47__F_Left_little_finger.BMP,Left Loop,3.248,2025-04-30T06:29:28.000414Z,47__F_Left_little_finger.BMP,F
+462,463,1,2025-04-30T06:29:31.709331Z,463,/data/upload/6/3a8f7b4c-47__F_Left_middle_finger.BMP,Left Loop,2.642,2025-04-30T06:29:31.709358Z,47__F_Left_middle_finger.BMP,F
+463,464,1,2025-04-30T06:29:39.311965Z,464,/data/upload/6/2c5f48fe-47__F_Left_ring_finger.BMP,Whorl,6.316,2025-04-30T06:29:39.311981Z,47__F_Left_ring_finger.BMP,F
+464,465,1,2025-04-30T06:29:54.457250Z,465,/data/upload/6/f686bf69-47__F_Left_thumb_finger.BMP,Left Loop,13.309,2025-04-30T06:29:54.457299Z,47__F_Left_thumb_finger.BMP,F
+465,466,1,2025-04-30T06:29:59.696781Z,466,/data/upload/6/b4d9268d-47__F_Right_index_finger.BMP,Left Loop,4.046,2025-04-30T06:29:59.696797Z,47__F_Right_index_finger.BMP,F
+466,467,1,2025-04-30T06:30:03.851437Z,467,/data/upload/6/94c21d4b-47__F_Right_little_finger.BMP,Right Loop,2.659,2025-04-30T06:30:03.851453Z,47__F_Right_little_finger.BMP,F
+467,468,1,2025-04-30T06:30:08.738831Z,468,/data/upload/6/473216b7-47__F_Right_middle_finger.BMP,Right Loop,3.781,2025-04-30T06:30:08.738846Z,47__F_Right_middle_finger.BMP,F
+468,469,1,2025-04-30T06:30:17.225337Z,469,/data/upload/6/3e83320d-47__F_Right_ring_finger.BMP,Whorl,6.405,2025-04-30T06:30:17.225353Z,47__F_Right_ring_finger.BMP,F
+469,470,1,2025-04-30T06:30:22.190754Z,470,/data/upload/6/dad71c6d-47__F_Right_thumb_finger.BMP,Arch,3.644,2025-04-30T06:30:22.190773Z,47__F_Right_thumb_finger.BMP,F
+470,471,1,2025-04-30T06:30:29.773229Z,471,/data/upload/6/9ac48f1a-48__F_Left_index_finger.BMP,Left Loop,6.153,2025-04-30T06:30:29.773247Z,48__F_Left_index_finger.BMP,F
+471,472,1,2025-04-30T06:30:36.378910Z,472,/data/upload/6/4647a75d-48__F_Left_little_finger.BMP,Left Loop,5.319,2025-04-30T06:30:36.378927Z,48__F_Left_little_finger.BMP,F
+472,473,1,2025-04-30T06:30:43.775994Z,473,/data/upload/6/30becb45-48__F_Left_middle_finger.BMP,Left Loop,6.098,2025-04-30T06:30:43.776015Z,48__F_Left_middle_finger.BMP,F
+473,474,1,2025-04-30T06:30:49.926778Z,474,/data/upload/6/2a6e7c52-48__F_Left_ring_finger.BMP,Left Loop,4.262,2025-04-30T06:30:49.926794Z,48__F_Left_ring_finger.BMP,F
+474,475,1,2025-04-30T06:31:13.526949Z,475,/data/upload/6/ba474a88-48__F_Left_thumb_finger.BMP,Arch,22.025,2025-04-30T06:31:13.526965Z,48__F_Left_thumb_finger.BMP,F
+475,476,1,2025-04-30T06:31:19.726672Z,476,/data/upload/6/8884e5e1-48__F_Right_index_finger.BMP,Right Loop,5.192,2025-04-30T06:31:19.726687Z,48__F_Right_index_finger.BMP,F
+476,477,1,2025-04-30T06:31:24.182637Z,477,/data/upload/6/ce90fd0f-48__F_Right_little_finger.BMP,Right Loop,2.825,2025-04-30T06:31:24.182653Z,48__F_Right_little_finger.BMP,F
+477,478,1,2025-04-30T06:31:28.654819Z,478,/data/upload/6/aba31563-48__F_Right_middle_finger.BMP,Right Loop,3.225,2025-04-30T06:31:28.654841Z,48__F_Right_middle_finger.BMP,F
+478,479,1,2025-04-30T06:31:34.198097Z,479,/data/upload/6/61dbaa57-48__F_Right_ring_finger.BMP,Right Loop,4.205,2025-04-30T06:31:34.198111Z,48__F_Right_ring_finger.BMP,F
+479,480,1,2025-04-30T06:31:50.652382Z,480,/data/upload/6/2d7e1185-48__F_Right_thumb_finger.BMP,Whorl,15.005,2025-04-30T06:31:50.652399Z,48__F_Right_thumb_finger.BMP,F
+480,481,1,2025-04-30T06:32:01.340344Z,481,/data/upload/6/9f47f8c5-49__M_Left_index_finger.BMP,Right Loop,8.384,2025-04-30T06:32:01.340359Z,49__M_Left_index_finger.BMP,M
+481,482,1,2025-04-30T06:32:05.579583Z,482,/data/upload/6/363fcece-49__M_Left_little_finger.BMP,Left Loop,3.11,2025-04-30T06:32:05.579599Z,49__M_Left_little_finger.BMP,M
+482,483,1,2025-04-30T06:32:11.316570Z,483,/data/upload/6/3986f687-49__M_Left_middle_finger.BMP,Left Loop,4.709,2025-04-30T06:32:11.316586Z,49__M_Left_middle_finger.BMP,M
+483,484,1,2025-04-30T06:32:43.035240Z,484,/data/upload/6/af92c43b-49__M_Left_ring_finger.BMP,Left Loop,30.347,2025-04-30T06:32:43.035268Z,49__M_Left_ring_finger.BMP,M
+484,485,1,2025-04-30T06:32:47.277456Z,485,/data/upload/6/a6fa0cfc-49__M_Left_thumb_finger.BMP,Arch,3.021,2025-04-30T06:32:47.277475Z,49__M_Left_thumb_finger.BMP,M
+485,486,1,2025-04-30T06:32:57.667886Z,486,/data/upload/6/7b439d10-49__M_Right_index_finger.BMP,Arch,8.707,2025-04-30T06:32:57.667901Z,49__M_Right_index_finger.BMP,M
+486,487,1,2025-04-30T06:33:05.430407Z,487,/data/upload/6/4839a38b-49__M_Right_little_finger.BMP,Right Loop,6.718,2025-04-30T06:33:05.430423Z,49__M_Right_little_finger.BMP,M
+487,488,1,2025-04-30T06:33:09.840283Z,488,/data/upload/6/98b5615a-49__M_Right_middle_finger.BMP,Arch,3.369,2025-04-30T06:33:09.840299Z,49__M_Right_middle_finger.BMP,M
+488,489,1,2025-04-30T06:33:19.288440Z,489,/data/upload/6/a74df892-49__M_Right_ring_finger.BMP,Right Loop,8.073,2025-04-30T06:33:19.288456Z,49__M_Right_ring_finger.BMP,M
+489,490,1,2025-04-30T06:33:24.974818Z,490,/data/upload/6/7ce85874-49__M_Right_thumb_finger.BMP,Arch,3.938,2025-04-30T06:33:24.974834Z,49__M_Right_thumb_finger.BMP,M
+490,491,1,2025-04-30T06:33:29.075213Z,491,/data/upload/6/7dc37c02-50__M_Left_index_finger.BMP,Arch,2.834,2025-04-30T06:33:29.075228Z,50__M_Left_index_finger.BMP,M
+491,492,1,2025-04-30T06:33:34.988570Z,492,/data/upload/6/190abae1-50__M_Left_little_finger.BMP,Arch,4.595,2025-04-30T06:33:34.988587Z,50__M_Left_little_finger.BMP,M
+492,493,1,2025-04-30T06:33:39.452308Z,493,/data/upload/6/6be58cdd-50__M_Left_middle_finger.BMP,Arch,3.324,2025-04-30T06:33:39.452323Z,50__M_Left_middle_finger.BMP,M
+493,494,1,2025-04-30T06:33:43.810243Z,494,/data/upload/6/3f04a9a2-50__M_Left_ring_finger.BMP,Arch,2.719,2025-04-30T06:33:43.810259Z,50__M_Left_ring_finger.BMP,M
+494,495,1,2025-04-30T06:33:47.526396Z,495,/data/upload/6/5e6753e1-50__M_Left_thumb_finger.BMP,Arch,2.799,2025-04-30T06:33:47.526414Z,50__M_Left_thumb_finger.BMP,M
+495,496,1,2025-04-30T06:33:51.705684Z,496,/data/upload/6/5340762f-50__M_Right_index_finger.BMP,Arch,2.923,2025-04-30T06:33:51.705699Z,50__M_Right_index_finger.BMP,M
+496,497,1,2025-04-30T06:34:09.807192Z,497,/data/upload/6/d5b8590c-50__M_Right_little_finger.BMP,Arch,17.038,2025-04-30T06:34:09.807208Z,50__M_Right_little_finger.BMP,M
+497,498,1,2025-04-30T06:34:13.775264Z,498,/data/upload/6/b39f4697-50__M_Right_middle_finger.BMP,Arch,2.354,2025-04-30T06:34:13.775279Z,50__M_Right_middle_finger.BMP,M
+498,499,1,2025-04-30T06:34:19.908109Z,499,/data/upload/6/c230fa2d-50__M_Right_ring_finger.BMP,Arch,5.104,2025-04-30T06:34:19.908125Z,50__M_Right_ring_finger.BMP,M
+499,500,1,2025-04-30T06:34:24.225973Z,500,/data/upload/6/691003b4-50__M_Right_thumb_finger.BMP,Arch,2.734,2025-04-30T06:34:24.225989Z,50__M_Right_thumb_finger.BMP,M
+500,501,1,2025-05-01T06:13:47.548850Z,501,/data/upload/7/d3facc91-51__M_Left_index_finger.BMP,Arch,14.911,2025-05-01T06:13:47.548918Z,51__M_Left_index_finger.BMP,M
+501,502,1,2025-05-01T06:13:58.566146Z,502,/data/upload/7/db2e89cb-51__M_Left_little_finger.BMP,Arch,9.19,2025-05-01T06:13:58.566223Z,51__M_Left_little_finger.BMP,M
+502,503,1,2025-05-01T06:14:05.176925Z,503,/data/upload/7/7ea07564-51__M_Left_middle_finger.BMP,Arch,5.253,2025-05-01T06:14:05.176993Z,51__M_Left_middle_finger.BMP,M
+503,504,1,2025-05-01T06:14:09.044004Z,504,/data/upload/7/821d5044-51__M_Left_ring_finger.BMP,Arch,2.583,2025-05-01T06:14:09.044079Z,51__M_Left_ring_finger.BMP,M
+504,505,1,2025-05-01T06:14:14.337995Z,505,/data/upload/7/5ccd56e8-51__M_Left_thumb_finger.BMP,Arch,3.761,2025-05-01T06:14:14.338101Z,51__M_Left_thumb_finger.BMP,M
+505,506,1,2025-05-01T06:14:21.614451Z,506,/data/upload/7/c634fa58-51__M_Right_index_finger.BMP,Arch,5.67,2025-05-01T06:14:21.614500Z,51__M_Right_index_finger.BMP,M
+506,507,1,2025-05-01T06:14:26.225314Z,507,/data/upload/7/82c7708b-51__M_Right_little_finger.BMP,Arch,3.36,2025-05-01T06:14:26.225400Z,51__M_Right_little_finger.BMP,M
+507,508,1,2025-05-01T06:14:31.549415Z,508,/data/upload/7/cc1a2603-51__M_Right_middle_finger.BMP,Arch,3.596,2025-05-01T06:14:31.549461Z,51__M_Right_middle_finger.BMP,M
+508,509,1,2025-05-01T06:14:35.293648Z,509,/data/upload/7/7bcf193b-51__M_Right_ring_finger.BMP,Arch,2.161,2025-05-01T06:14:35.293721Z,51__M_Right_ring_finger.BMP,M
+509,510,1,2025-05-01T06:14:39.771763Z,510,/data/upload/7/c3db767e-51__M_Right_thumb_finger.BMP,Arch,2.498,2025-05-01T06:14:39.771809Z,51__M_Right_thumb_finger.BMP,M
+510,511,1,2025-05-01T06:14:45.710694Z,511,/data/upload/7/2f285453-52__M_Left_index_finger.BMP,Whorl,4.376,2025-05-01T06:14:45.710739Z,52__M_Left_index_finger.BMP,M
+511,512,1,2025-05-01T06:14:50.939743Z,512,/data/upload/7/c5847b57-52__M_Left_little_finger.BMP,Whorl,3.578,2025-05-01T06:14:50.939788Z,52__M_Left_little_finger.BMP,M
+512,513,1,2025-05-01T06:14:54.877696Z,513,/data/upload/7/99b0ddb7-52__M_Left_middle_finger.BMP,Whorl,2.267,2025-05-01T06:14:54.877765Z,52__M_Left_middle_finger.BMP,M
+513,514,1,2025-05-01T06:15:00.112565Z,514,/data/upload/7/5881f17d-52__M_Left_ring_finger.BMP,Whorl,2.757,2025-05-01T06:15:00.112611Z,52__M_Left_ring_finger.BMP,M
+514,515,1,2025-05-01T06:15:09.235732Z,515,/data/upload/7/b570eee6-52__M_Left_thumb_finger.BMP,Whorl,7.514,2025-05-01T06:15:09.235787Z,52__M_Left_thumb_finger.BMP,M
+515,516,1,2025-05-01T06:15:15.158745Z,516,/data/upload/7/56ed7c2e-52__M_Right_index_finger.BMP,Right Loop,4.414,2025-05-01T06:15:15.158792Z,52__M_Right_index_finger.BMP,M
+516,517,1,2025-05-01T06:15:21.764644Z,517,/data/upload/7/8eb50b2b-52__M_Right_little_finger.BMP,Whorl,4.152,2025-05-01T06:15:21.764727Z,52__M_Right_little_finger.BMP,M
+517,518,1,2025-05-01T06:15:26.164583Z,518,/data/upload/7/980b5503-52__M_Right_middle_finger.BMP,Whorl,2.705,2025-05-01T06:15:26.164655Z,52__M_Right_middle_finger.BMP,M
+518,519,1,2025-05-01T06:15:30.023235Z,519,/data/upload/7/0f7e838a-52__M_Right_ring_finger.BMP,Whorl,2.239,2025-05-01T06:15:30.023283Z,52__M_Right_ring_finger.BMP,M
+519,520,1,2025-05-01T06:15:51.932411Z,520,/data/upload/7/b6026cf9-52__M_Right_thumb_finger.BMP,Left Loop,19.778,2025-05-01T06:15:51.932459Z,52__M_Right_thumb_finger.BMP,M
+520,521,1,2025-05-01T06:15:58.821110Z,521,/data/upload/7/769ab206-53__M_Left_index_finger.BMP,Whorl,5.478,2025-05-01T06:15:58.821183Z,53__M_Left_index_finger.BMP,M
+521,522,1,2025-05-01T06:16:22.119464Z,522,/data/upload/7/70c1ee74-53__M_Left_little_finger.BMP,Left Loop,21.642,2025-05-01T06:16:22.119562Z,53__M_Left_little_finger.BMP,M
+522,523,1,2025-05-01T06:16:27.821729Z,523,/data/upload/7/4bbe3b91-53__M_Left_middle_finger.BMP,Left Loop,3.77,2025-05-01T06:16:27.821838Z,53__M_Left_middle_finger.BMP,M
+523,524,1,2025-05-01T06:16:34.777188Z,524,/data/upload/7/a71492f6-53__M_Left_ring_finger.BMP,Left Loop,4.864,2025-05-01T06:16:34.777238Z,53__M_Left_ring_finger.BMP,M
+524,525,1,2025-05-01T06:16:40.867654Z,525,/data/upload/7/868d18c8-53__M_Left_thumb_finger.BMP,Arch,4.643,2025-05-01T06:16:40.867737Z,53__M_Left_thumb_finger.BMP,M
+525,526,1,2025-05-01T06:16:51.356791Z,526,/data/upload/7/d605a101-53__M_Right_index_finger.BMP,Right Loop,8.81,2025-05-01T06:16:51.356962Z,53__M_Right_index_finger.BMP,M
+526,527,1,2025-05-01T06:16:56.881257Z,527,/data/upload/7/739ffa9f-53__M_Right_little_finger.BMP,Arch,3.135,2025-05-01T06:16:56.881368Z,53__M_Right_little_finger.BMP,M
+527,528,1,2025-05-01T06:17:01.790476Z,528,/data/upload/7/5f03d809-53__M_Right_middle_finger.BMP,Right Loop,3.401,2025-05-01T06:17:01.790528Z,53__M_Right_middle_finger.BMP,M
+528,529,1,2025-05-01T06:17:05.949981Z,529,/data/upload/7/f870eaf5-53__M_Right_ring_finger.BMP,Right Loop,2.755,2025-05-01T06:17:05.950072Z,53__M_Right_ring_finger.BMP,M
+529,530,1,2025-05-01T06:17:10.179834Z,530,/data/upload/7/3a92b18e-53__M_Right_thumb_finger.BMP,Arch,2.583,2025-05-01T06:17:10.179970Z,53__M_Right_thumb_finger.BMP,M
+530,531,1,2025-05-01T06:17:15.629523Z,531,/data/upload/7/60288bc6-54__M_Left_index_finger.BMP,Left Loop,4.214,2025-05-01T06:17:15.629592Z,54__M_Left_index_finger.BMP,M
+531,532,1,2025-05-01T06:17:20.207090Z,532,/data/upload/7/4330b7a5-54__M_Left_little_finger.BMP,Left Loop,3.177,2025-05-01T06:17:20.207150Z,54__M_Left_little_finger.BMP,M
+532,533,1,2025-05-01T06:17:29.537317Z,533,/data/upload/7/23486776-54__M_Left_middle_finger.BMP,Left Loop,7.955,2025-05-01T06:17:29.537368Z,54__M_Left_middle_finger.BMP,M
+533,534,1,2025-05-01T06:17:39.603802Z,534,/data/upload/7/445f1e27-54__M_Left_ring_finger.BMP,Left Loop,8.17,2025-05-01T06:17:39.603853Z,54__M_Left_ring_finger.BMP,M
+534,535,1,2025-05-01T06:17:46.394503Z,535,/data/upload/7/1468585e-54__M_Left_thumb_finger.BMP,Arch,5.417,2025-05-01T06:17:46.394552Z,54__M_Left_thumb_finger.BMP,M
+535,536,1,2025-05-01T06:17:51.239261Z,536,/data/upload/7/d4aad7d2-54__M_Right_index_finger.BMP,Right Loop,3.45,2025-05-01T06:17:51.239329Z,54__M_Right_index_finger.BMP,M
+536,537,1,2025-05-01T06:17:57.821704Z,537,/data/upload/7/b5a8ceb3-54__M_Right_little_finger.BMP,Left Loop,13.303,2025-05-01T06:22:14.877731Z,54__M_Right_little_finger.BMP,M
+537,538,1,2025-05-01T06:18:01.698593Z,538,/data/upload/7/cc0642bf-54__M_Right_middle_finger.BMP,Right Loop,2.508,2025-05-01T06:18:01.698654Z,54__M_Right_middle_finger.BMP,M
+538,539,1,2025-05-01T06:18:08.920719Z,539,/data/upload/7/3379a313-54__M_Right_ring_finger.BMP,Right Loop,5.503,2025-05-01T06:18:08.920770Z,54__M_Right_ring_finger.BMP,M
+539,540,1,2025-05-01T06:18:13.034321Z,540,/data/upload/7/6f79ef8e-54__M_Right_thumb_finger.BMP,Left Loop,2.754,2025-05-01T06:18:13.034366Z,54__M_Right_thumb_finger.BMP,M
+540,541,1,2025-05-01T06:18:42.673502Z,541,/data/upload/7/cac799a0-55__M_Left_index_finger.BMP,Arch,28.187,2025-05-01T06:18:42.673549Z,55__M_Left_index_finger.BMP,M
+541,542,1,2025-05-01T06:18:53.650326Z,542,/data/upload/7/63f49c7d-55__M_Left_little_finger.BMP,Tented Arch,8.402,2025-05-01T06:18:53.650391Z,55__M_Left_little_finger.BMP,M
+542,543,1,2025-05-01T06:19:00.463575Z,543,/data/upload/7/650bf58d-55__M_Left_middle_finger.BMP,Left Loop,4.861,2025-05-01T06:19:00.463658Z,55__M_Left_middle_finger.BMP,M
+543,544,1,2025-05-01T06:19:09.383065Z,544,/data/upload/7/59338b39-55__M_Left_ring_finger.BMP,Whorl,7.376,2025-05-01T06:19:09.383112Z,55__M_Left_ring_finger.BMP,M
+544,545,1,2025-05-01T06:19:13.612133Z,545,/data/upload/7/7378e9c7-55__M_Left_thumb_finger.BMP,Arch,2.537,2025-05-01T06:19:13.612183Z,55__M_Left_thumb_finger.BMP,M
+545,546,1,2025-05-01T06:19:24.035779Z,546,/data/upload/7/f6773aec-55__M_Right_index_finger.BMP,Right Loop,9.024,2025-05-01T06:19:24.035829Z,55__M_Right_index_finger.BMP,M
+546,547,1,2025-05-01T06:19:28.842812Z,547,/data/upload/7/0574225d-55__M_Right_little_finger.BMP,Right Loop,2.785,2025-05-01T06:19:28.842858Z,55__M_Right_little_finger.BMP,M
+547,548,1,2025-05-01T06:19:33.559977Z,548,/data/upload/7/f883fb92-55__M_Right_middle_finger.BMP,Right Loop,2.439,2025-05-01T06:19:33.560024Z,55__M_Right_middle_finger.BMP,M
+548,549,1,2025-05-01T06:19:37.673573Z,549,/data/upload/7/f98230ff-55__M_Right_ring_finger.BMP,Right Loop,2.503,2025-05-01T06:19:37.673678Z,55__M_Right_ring_finger.BMP,M
+549,550,1,2025-05-01T06:19:44.194547Z,550,/data/upload/7/8c8c6922-55__M_Right_thumb_finger.BMP,Arch,5.128,2025-05-01T06:19:44.194606Z,55__M_Right_thumb_finger.BMP,M
+550,551,1,2025-05-01T06:19:50.680772Z,551,/data/upload/7/56b78532-56__F_Left_index_finger.BMP,Arch,4.926,2025-05-01T06:19:50.680820Z,56__F_Left_index_finger.BMP,F
+551,552,1,2025-05-01T06:19:59.120128Z,552,/data/upload/7/297520ec-56__F_Left_little_finger.BMP,Left Loop,5.421,2025-05-01T06:19:59.120176Z,56__F_Left_little_finger.BMP,F
+552,553,1,2025-05-01T06:20:03.229260Z,553,/data/upload/7/ce5003a9-56__F_Left_middle_finger.BMP,Arch,2.52,2025-05-01T06:20:03.229328Z,56__F_Left_middle_finger.BMP,F
+553,554,1,2025-05-01T06:20:07.474921Z,554,/data/upload/7/59fe25f2-56__F_Left_ring_finger.BMP,Arch,2.581,2025-05-01T06:20:07.475007Z,56__F_Left_ring_finger.BMP,F
+554,555,1,2025-05-01T06:20:11.904197Z,555,/data/upload/7/efe0cce5-56__F_Left_thumb_finger.BMP,Arch,3.002,2025-05-01T06:20:11.904244Z,56__F_Left_thumb_finger.BMP,F
+555,556,1,2025-05-01T06:20:19.772497Z,556,/data/upload/7/048d9184-56__F_Right_index_finger.BMP,Arch,5.865,2025-05-01T06:20:19.772598Z,56__F_Right_index_finger.BMP,F
+556,557,1,2025-05-01T06:20:25.253758Z,557,/data/upload/7/50447fd8-56__F_Right_little_finger.BMP,Arch,3.768,2025-05-01T06:20:25.253806Z,56__F_Right_little_finger.BMP,F
+557,558,1,2025-05-01T06:20:30.595663Z,558,/data/upload/7/184d2843-56__F_Right_middle_finger.BMP,Arch,3.985,2025-05-01T06:20:30.595737Z,56__F_Right_middle_finger.BMP,F
+558,559,1,2025-05-01T06:20:36.414250Z,559,/data/upload/7/30422b19-56__F_Right_ring_finger.BMP,Arch,3.187,2025-05-01T06:20:36.414322Z,56__F_Right_ring_finger.BMP,F
+559,560,1,2025-05-01T06:20:41.189296Z,560,/data/upload/7/afdbf2b6-56__F_Right_thumb_finger.BMP,Arch,3.066,2025-05-01T06:20:41.189344Z,56__F_Right_thumb_finger.BMP,F
+560,561,1,2025-05-01T06:20:56.043503Z,561,/data/upload/7/3c9a15ce-57__M_Left_index_finger.BMP,Left Loop,13.271,2025-05-01T06:20:56.043552Z,57__M_Left_index_finger.BMP,M
+561,562,1,2025-05-01T06:21:02.566507Z,562,/data/upload/7/dfa941a0-57__M_Left_little_finger.BMP,Left Loop,13.142,2025-05-01T06:21:21.805610Z,57__M_Left_little_finger.BMP,M
+562,563,1,2025-05-01T06:21:07.987770Z,563,/data/upload/7/22c812ac-57__M_Left_middle_finger.BMP,Right Loop,2.968,2025-05-01T06:21:07.987853Z,57__M_Left_middle_finger.BMP,M
+563,564,1,2025-05-01T06:22:44.247091Z,564,/data/upload/7/f6cc13c0-57__M_Left_ring_finger.BMP,Whorl,7.487,2025-05-01T06:22:44.247180Z,57__M_Left_ring_finger.BMP,M
+564,565,1,2025-05-01T06:22:48.827888Z,565,/data/upload/7/aa4338ea-57__M_Left_thumb_finger.BMP,Arch,2.937,2025-05-01T06:22:48.827996Z,57__M_Left_thumb_finger.BMP,M
+565,566,1,2025-05-01T06:22:58.521185Z,566,/data/upload/7/950194e9-57__M_Right_index_finger.BMP,Right Loop,8.231,2025-05-01T06:22:58.521247Z,57__M_Right_index_finger.BMP,M
+566,567,1,2025-05-01T06:23:13.159155Z,567,/data/upload/7/6ff9268e-57__M_Right_little_finger.BMP,Right Loop,12.878,2025-05-01T06:23:13.159213Z,57__M_Right_little_finger.BMP,M
+567,568,1,2025-05-01T06:23:17.603307Z,568,/data/upload/7/eedee71b-57__M_Right_middle_finger.BMP,Right Loop,2.608,2025-05-01T06:23:17.603460Z,57__M_Right_middle_finger.BMP,M
+568,569,1,2025-05-01T06:23:26.681352Z,569,/data/upload/7/b701ff0b-57__M_Right_ring_finger.BMP,Whorl,7.437,2025-05-01T06:23:26.681397Z,57__M_Right_ring_finger.BMP,M
+569,570,1,2025-05-01T06:23:38.851026Z,570,/data/upload/7/27454ef8-57__M_Right_thumb_finger.BMP,Left Loop,10.618,2025-05-01T06:23:38.851098Z,57__M_Right_thumb_finger.BMP,M
+570,571,1,2025-05-01T06:23:47.329297Z,571,/data/upload/7/aa2cc7ba-58__M_Left_index_finger.BMP,Whorl,6.087,2025-05-01T06:23:47.329345Z,58__M_Left_index_finger.BMP,M
+571,572,1,2025-05-01T06:23:54.781392Z,572,/data/upload/7/39eb8b9a-58__M_Left_little_finger.BMP,Left Loop,5.931,2025-05-01T06:23:54.781479Z,58__M_Left_little_finger.BMP,M
+572,573,1,2025-05-01T06:24:02.529085Z,573,/data/upload/7/cfd19b49-58__M_Left_middle_finger.BMP,Right Loop,6.239,2025-05-01T06:24:02.529180Z,58__M_Left_middle_finger.BMP,M
+573,574,1,2025-05-01T06:24:09.411641Z,574,/data/upload/7/2ea473e3-58__M_Left_ring_finger.BMP,Whorl,4.91,2025-05-01T06:24:09.411696Z,58__M_Left_ring_finger.BMP,M
+574,575,1,2025-05-01T06:24:15.251768Z,575,/data/upload/7/68cf6d33-58__M_Left_thumb_finger.BMP,Left Loop,4.084,2025-05-01T06:24:15.251861Z,58__M_Left_thumb_finger.BMP,M
+575,576,1,2025-05-01T06:24:19.549691Z,576,/data/upload/7/6fc360bc-58__M_Right_index_finger.BMP,Whorl,2.6,2025-05-01T06:24:19.549760Z,58__M_Right_index_finger.BMP,M
+576,577,1,2025-05-01T06:24:25.391634Z,577,/data/upload/7/32103ea1-58__M_Right_little_finger.BMP,Right Loop,4.124,2025-05-01T06:24:25.391683Z,58__M_Right_little_finger.BMP,M
+577,578,1,2025-05-01T06:24:30.898489Z,578,/data/upload/7/16f3de1f-58__M_Right_middle_finger.BMP,Right Loop,2.857,2025-05-01T06:24:30.898592Z,58__M_Right_middle_finger.BMP,M
+578,579,1,2025-05-01T06:24:35.515162Z,579,/data/upload/7/915d4f5c-58__M_Right_ring_finger.BMP,Whorl,2.654,2025-05-01T06:24:35.515206Z,58__M_Right_ring_finger.BMP,M
+579,580,1,2025-05-01T06:24:42.379035Z,580,/data/upload/7/424c9587-58__M_Right_thumb_finger.BMP,Arch,4.552,2025-05-01T06:24:42.379105Z,58__M_Right_thumb_finger.BMP,M
+580,581,1,2025-05-01T06:24:55.157761Z,581,/data/upload/7/b1974d55-59__F_Left_index_finger.BMP,Arch,11.462,2025-05-01T06:24:55.157807Z,59__F_Left_index_finger.BMP,F
+581,582,1,2025-05-01T06:25:01.026284Z,582,/data/upload/7/b61b1e90-59__F_Left_little_finger.BMP,Arch,4.149,2025-05-01T06:25:01.026335Z,59__F_Left_little_finger.BMP,F
+582,583,1,2025-05-01T06:25:17.775657Z,583,/data/upload/7/bb0f9d48-59__F_Left_middle_finger.BMP,Left Loop,15.038,2025-05-01T06:25:17.775726Z,59__F_Left_middle_finger.BMP,F
+583,584,1,2025-05-01T06:25:23.012644Z,584,/data/upload/7/16fd3668-59__F_Left_ring_finger.BMP,Whorl,3.105,2025-05-01T06:25:23.012692Z,59__F_Left_ring_finger.BMP,F
+584,585,1,2025-05-01T06:25:28.639976Z,585,/data/upload/7/92b1c243-59__F_Left_thumb_finger.BMP,Arch,3.711,2025-05-01T06:25:28.640041Z,59__F_Left_thumb_finger.BMP,F
+585,586,1,2025-05-01T06:25:33.560310Z,586,/data/upload/7/b0df6015-59__F_Right_index_finger.BMP,Arch,2.781,2025-05-01T06:25:33.560370Z,59__F_Right_index_finger.BMP,F
+586,587,1,2025-05-01T06:25:42.076914Z,587,/data/upload/7/f70eb4a4-59__F_Right_little_finger.BMP,Right Loop,6.733,2025-05-01T06:25:42.076988Z,59__F_Right_little_finger.BMP,F
+587,588,1,2025-05-01T06:25:46.460272Z,588,/data/upload/7/38abea41-59__F_Right_middle_finger.BMP,Arch,2.08,2025-05-01T06:25:46.460333Z,59__F_Right_middle_finger.BMP,F
+588,589,1,2025-05-01T06:25:55.859152Z,589,/data/upload/7/84786f70-59__F_Right_ring_finger.BMP,Arch,7.747,2025-05-01T06:25:55.859199Z,59__F_Right_ring_finger.BMP,F
+589,590,1,2025-05-01T06:25:59.775901Z,590,/data/upload/7/30cb5f99-59__F_Right_thumb_finger.BMP,Arch,2.079,2025-05-01T06:25:59.775984Z,59__F_Right_thumb_finger.BMP,F
+590,591,1,2025-05-01T06:26:08.895093Z,591,/data/upload/7/6f102874-60__M_Left_index_finger.BMP,Left Loop,7.461,2025-05-01T06:26:08.895159Z,60__M_Left_index_finger.BMP,M
+591,592,1,2025-05-01T06:26:13.377668Z,592,/data/upload/7/f5e93e55-60__M_Left_little_finger.BMP,Arch,2.78,2025-05-01T06:26:13.377718Z,60__M_Left_little_finger.BMP,M
+592,593,1,2025-05-01T06:26:17.692929Z,593,/data/upload/7/bb85042d-60__M_Left_middle_finger.BMP,Arch,2.583,2025-05-01T06:26:17.693016Z,60__M_Left_middle_finger.BMP,M
+593,594,1,2025-05-01T06:26:22.464417Z,594,/data/upload/7/f406d53b-60__M_Left_ring_finger.BMP,Arch,2.551,2025-05-01T06:26:22.464466Z,60__M_Left_ring_finger.BMP,M
+594,595,1,2025-05-01T06:26:26.827544Z,595,/data/upload/7/74e2c28e-60__M_Left_thumb_finger.BMP,Arch,2.715,2025-05-01T06:26:26.827592Z,60__M_Left_thumb_finger.BMP,M
+595,596,1,2025-05-01T06:26:30.990218Z,596,/data/upload/7/45aeedcd-60__M_Right_index_finger.BMP,Arch,2.45,2025-05-01T06:26:30.990292Z,60__M_Right_index_finger.BMP,M
+596,597,1,2025-05-01T06:26:34.825642Z,597,/data/upload/7/072b6c39-60__M_Right_little_finger.BMP,Arch,2.465,2025-05-01T06:26:34.825684Z,60__M_Right_little_finger.BMP,M
+597,598,1,2025-05-01T06:26:39.104538Z,598,/data/upload/7/16cef4e9-60__M_Right_middle_finger.BMP,Arch,2.493,2025-05-01T06:26:39.104609Z,60__M_Right_middle_finger.BMP,M
+598,599,1,2025-05-01T06:26:46.774455Z,599,/data/upload/7/c60dd593-60__M_Right_ring_finger.BMP,Arch,3.451,2025-05-01T06:26:46.774530Z,60__M_Right_ring_finger.BMP,M
+599,600,1,2025-05-01T06:26:52.474310Z,600,/data/upload/7/2a9375b8-60__M_Right_thumb_finger.BMP,Arch,3.99,2025-05-01T06:26:52.474360Z,60__M_Right_thumb_finger.BMP,M
+600,601,1,2025-05-02T05:59:34.745999Z,601,/data/upload/8/67da053a-61__M_Left_index_finger.BMP,Right Loop,74.206,2025-05-02T05:59:34.746027Z,61__M_Left_index_finger.BMP,M
+601,602,1,2025-05-02T05:59:38.916142Z,602,/data/upload/8/2a3f6df5-61__M_Left_little_finger.BMP,Arch,2.536,2025-05-02T05:59:38.916171Z,61__M_Left_little_finger.BMP,M
+602,603,1,2025-05-02T05:59:44.017758Z,603,/data/upload/8/0376fa3a-61__M_Left_middle_finger.BMP,Arch,3.712,2025-05-02T05:59:44.017778Z,61__M_Left_middle_finger.BMP,M
+603,604,1,2025-05-02T05:59:47.321726Z,604,/data/upload/8/cfc79cca-61__M_Left_ring_finger.BMP,Arch,2.296,2025-05-02T05:59:47.321742Z,61__M_Left_ring_finger.BMP,M
+604,605,1,2025-05-02T05:59:51.938736Z,605,/data/upload/8/40f8a1bb-61__M_Left_thumb_finger.BMP,Arch,3.576,2025-05-02T05:59:51.938751Z,61__M_Left_thumb_finger.BMP,M
+605,606,1,2025-05-02T05:59:57.661296Z,606,/data/upload/8/11393788-61__M_Right_index_finger.BMP,Arch,4.589,2025-05-02T05:59:57.661312Z,61__M_Right_index_finger.BMP,M
+606,607,1,2025-05-02T06:00:01.332244Z,607,/data/upload/8/799b1ee1-61__M_Right_little_finger.BMP,Arch,2.539,2025-05-02T06:00:01.332259Z,61__M_Right_little_finger.BMP,M
+607,608,1,2025-05-02T06:00:04.677624Z,608,/data/upload/8/ea191baa-61__M_Right_middle_finger.BMP,Arch,2.424,2025-05-02T06:00:04.677641Z,61__M_Right_middle_finger.BMP,M
+608,609,1,2025-05-02T06:00:08.195425Z,609,/data/upload/8/ef4e1fbd-61__M_Right_ring_finger.BMP,Arch,2.447,2025-05-02T06:00:08.195441Z,61__M_Right_ring_finger.BMP,M
+609,610,1,2025-05-02T06:00:36.675761Z,610,/data/upload/8/063ff4a2-61__M_Right_thumb_finger.BMP,Arch,14.912,2025-05-02T06:00:36.675776Z,61__M_Right_thumb_finger.BMP,M
+610,611,1,2025-05-02T06:00:47.722630Z,611,/data/upload/8/5a5f706c-62__M_Left_index_finger.BMP,Left Loop,10.009,2025-05-02T06:00:47.722655Z,62__M_Left_index_finger.BMP,M
+611,612,1,2025-05-02T06:00:55.303809Z,612,/data/upload/8/70bfb7aa-62__M_Left_little_finger.BMP,Left Loop,6.427,2025-05-02T06:00:55.303823Z,62__M_Left_little_finger.BMP,M
+612,613,1,2025-05-02T06:01:03.254126Z,613,/data/upload/8/5d5964b9-62__M_Left_middle_finger.BMP,Left Loop,6.483,2025-05-02T06:01:03.254145Z,62__M_Left_middle_finger.BMP,M
+613,614,1,2025-05-02T06:01:08.803209Z,614,/data/upload/8/8595a4ba-62__M_Left_ring_finger.BMP,Whorl,4.169,2025-05-02T06:01:08.803226Z,62__M_Left_ring_finger.BMP,M
+614,615,1,2025-05-02T06:01:15.848216Z,615,/data/upload/8/61c3eaf7-62__M_Left_thumb_finger.BMP,Arch,3.455,2025-05-02T06:01:15.848232Z,62__M_Left_thumb_finger.BMP,M
+615,616,1,2025-05-02T06:01:23.075727Z,616,/data/upload/8/3d56364e-62__M_Right_index_finger.BMP,Arch,5.355,2025-05-02T06:01:23.075743Z,62__M_Right_index_finger.BMP,M
+616,617,1,2025-05-02T06:01:28.202114Z,617,/data/upload/8/036e29b4-62__M_Right_little_finger.BMP,Whorl,3.938,2025-05-02T06:01:28.202129Z,62__M_Right_little_finger.BMP,M
+617,618,1,2025-05-02T06:01:36.571124Z,618,/data/upload/8/f01769f2-62__M_Right_middle_finger.BMP,Right Loop,7.341,2025-05-02T06:01:36.571151Z,62__M_Right_middle_finger.BMP,M
+618,619,1,2025-05-02T06:02:11.205864Z,619,/data/upload/8/34441cfc-62__M_Right_ring_finger.BMP,Arch,33.638,2025-05-02T06:02:11.205879Z,62__M_Right_ring_finger.BMP,M
+619,620,1,2025-05-02T06:02:18.655053Z,620,/data/upload/8/43e9ff1c-62__M_Right_thumb_finger.BMP,Arch,3.596,2025-05-02T06:02:18.655069Z,62__M_Right_thumb_finger.BMP,M
+620,621,1,2025-05-02T06:02:27.325248Z,621,/data/upload/8/2f74c1f5-63__M_Left_index_finger.BMP,Whorl,7.418,2025-05-02T06:02:27.325264Z,63__M_Left_index_finger.BMP,M
+621,622,1,2025-05-02T06:02:31.921507Z,622,/data/upload/8/c658585b-63__M_Left_little_finger.BMP,Arch,3.409,2025-05-02T06:02:31.921523Z,63__M_Left_little_finger.BMP,M
+622,623,1,2025-05-02T06:02:37.038051Z,623,/data/upload/8/f1ae20ef-63__M_Left_middle_finger.BMP,Arch,4.131,2025-05-02T06:02:37.038077Z,63__M_Left_middle_finger.BMP,M
+623,624,1,2025-05-02T06:02:41.018167Z,624,/data/upload/8/e9be8a7f-63__M_Left_ring_finger.BMP,Arch,2.613,2025-05-02T06:02:41.018183Z,63__M_Left_ring_finger.BMP,M
+624,625,1,2025-05-02T06:02:46.003909Z,625,/data/upload/8/cf6937d9-63__M_Left_thumb_finger.BMP,Arch,3.248,2025-05-02T06:02:46.003927Z,63__M_Left_thumb_finger.BMP,M
+625,626,1,2025-05-02T06:02:55.442744Z,626,/data/upload/8/78741e26-63__M_Right_index_finger.BMP,Left Loop,7.877,2025-05-02T06:02:55.442760Z,63__M_Right_index_finger.BMP,M
+626,627,1,2025-05-02T06:02:59.919526Z,627,/data/upload/8/8167b2eb-63__M_Right_little_finger.BMP,Right Loop,13.783,2025-05-02T06:03:13.849229Z,63__M_Right_little_finger.BMP,M
+627,628,1,2025-05-02T06:03:17.444169Z,628,/data/upload/8/b1542ef2-63__M_Right_middle_finger.BMP,Arch,2.479,2025-05-02T06:03:17.444186Z,63__M_Right_middle_finger.BMP,M
+628,629,1,2025-05-02T06:03:21.228889Z,629,/data/upload/8/24bbd0b8-63__M_Right_ring_finger.BMP,Arch,2.795,2025-05-02T06:03:21.228907Z,63__M_Right_ring_finger.BMP,M
+629,630,1,2025-05-02T06:03:25.458878Z,630,/data/upload/8/da66138c-63__M_Right_thumb_finger.BMP,Arch,3.201,2025-05-02T06:03:25.458894Z,63__M_Right_thumb_finger.BMP,M
+630,631,1,2025-05-02T06:03:30.266286Z,631,/data/upload/8/e8c024e7-64__M_Left_index_finger.BMP,Arch,3.272,2025-05-02T06:03:30.266306Z,64__M_Left_index_finger.BMP,M
+631,632,1,2025-05-02T06:03:34.335119Z,632,/data/upload/8/47f28c70-64__M_Left_little_finger.BMP,Arch,2.738,2025-05-02T06:03:34.335136Z,64__M_Left_little_finger.BMP,M
+632,633,1,2025-05-02T06:03:57.215242Z,633,/data/upload/8/fda21a3a-64__M_Left_middle_finger.BMP,Arch,21.4,2025-05-02T06:03:57.215257Z,64__M_Left_middle_finger.BMP,M
+633,634,1,2025-05-02T06:04:01.228826Z,634,/data/upload/8/d385b222-64__M_Left_ring_finger.BMP,Arch,2.472,2025-05-02T06:04:01.228841Z,64__M_Left_ring_finger.BMP,M
+634,635,1,2025-05-02T06:04:04.784187Z,635,/data/upload/8/644db038-64__M_Left_thumb_finger.BMP,Arch,2.539,2025-05-02T06:04:04.784207Z,64__M_Left_thumb_finger.BMP,M
+635,636,1,2025-05-02T06:04:08.612446Z,636,/data/upload/8/58e00f4e-64__M_Right_index_finger.BMP,Whorl,2.414,2025-05-02T06:04:08.612461Z,64__M_Right_index_finger.BMP,M
+636,637,1,2025-05-02T06:04:15.600692Z,637,/data/upload/8/5b90415b-64__M_Right_little_finger.BMP,Right Loop,5.7,2025-05-02T06:04:15.600708Z,64__M_Right_little_finger.BMP,M
+637,638,1,2025-05-02T06:04:28.987273Z,638,/data/upload/8/cc2fa230-64__M_Right_middle_finger.BMP,Left Loop,6.156,2025-05-02T06:04:28.987297Z,64__M_Right_middle_finger.BMP,M
+638,639,1,2025-05-02T06:04:36.594955Z,639,/data/upload/8/96cf1cfe-64__M_Right_ring_finger.BMP,Right Loop,6.527,2025-05-02T06:04:36.594980Z,64__M_Right_ring_finger.BMP,M
+639,640,1,2025-05-02T06:04:41.171042Z,640,/data/upload/8/5893278f-64__M_Right_thumb_finger.BMP,Arch,3.622,2025-05-02T06:04:41.171063Z,64__M_Right_thumb_finger.BMP,M
+640,641,1,2025-05-02T06:04:52.077268Z,641,/data/upload/8/eb4e279c-65__M_Left_index_finger.BMP,Tented Arch,9.169,2025-05-02T06:04:52.077303Z,65__M_Left_index_finger.BMP,M
+641,642,1,2025-05-02T06:05:09.630795Z,642,/data/upload/8/5a220443-65__M_Left_little_finger.BMP,Left Loop,22.762,2025-05-02T06:05:24.050607Z,65__M_Left_little_finger.BMP,M
+642,643,1,2025-05-02T06:05:32.551742Z,643,/data/upload/8/7e70cfea-65__M_Left_middle_finger.BMP,Left Loop,7.164,2025-05-02T06:05:32.551765Z,65__M_Left_middle_finger.BMP,M
+643,644,1,2025-05-02T06:05:45.231988Z,644,/data/upload/8/be10ee31-65__M_Left_ring_finger.BMP,Left Loop,11.374,2025-05-02T06:05:45.232003Z,65__M_Left_ring_finger.BMP,M
+644,645,1,2025-05-02T06:05:48.913870Z,645,/data/upload/8/a9d5c391-65__M_Left_thumb_finger.BMP,Arch,2.388,2025-05-02T06:05:48.913886Z,65__M_Left_thumb_finger.BMP,M
+645,646,1,2025-05-02T06:06:10.681836Z,646,/data/upload/8/69b245cd-65__M_Right_index_finger.BMP,Right Loop,4.646,2025-05-02T06:06:10.681852Z,65__M_Right_index_finger.BMP,M
+646,647,1,2025-05-02T06:06:17.682742Z,647,/data/upload/8/0291f9c1-65__M_Right_little_finger.BMP,Right Loop,5.738,2025-05-02T06:06:17.682758Z,65__M_Right_little_finger.BMP,M
+647,648,1,2025-05-02T06:06:29.958828Z,648,/data/upload/8/07875498-65__M_Right_middle_finger.BMP,Right Loop,11.096,2025-05-02T06:06:29.958845Z,65__M_Right_middle_finger.BMP,M
+648,649,1,2025-05-02T06:06:35.472175Z,649,/data/upload/8/f9aff9fb-65__M_Right_ring_finger.BMP,Right Loop,3.724,2025-05-02T06:06:35.472193Z,65__M_Right_ring_finger.BMP,M
+649,650,1,2025-05-02T06:06:44.669805Z,650,/data/upload/8/701467e2-65__M_Right_thumb_finger.BMP,Whorl,8.302,2025-05-02T06:06:44.669822Z,65__M_Right_thumb_finger.BMP,M
+650,651,1,2025-05-02T06:06:55.090026Z,651,/data/upload/8/b6fefde9-66__F_Left_index_finger.BMP,Left Loop,9.251,2025-05-02T06:06:55.090041Z,66__F_Left_index_finger.BMP,F
+651,652,1,2025-05-02T06:07:04.648404Z,652,/data/upload/8/2f157470-66__F_Left_little_finger.BMP,Left Loop,8.544,2025-05-02T06:07:04.648420Z,66__F_Left_little_finger.BMP,F
+652,653,1,2025-05-02T06:07:15.642323Z,653,/data/upload/8/6a4ce5e9-66__F_Left_middle_finger.BMP,Left Loop,9.343,2025-05-02T06:07:15.642341Z,66__F_Left_middle_finger.BMP,F
+653,654,1,2025-05-02T06:07:22.688633Z,654,/data/upload/8/d4460287-66__F_Left_ring_finger.BMP,Left Loop,5.977,2025-05-02T06:07:22.688649Z,66__F_Left_ring_finger.BMP,F
+654,655,1,2025-05-02T06:07:27.308980Z,655,/data/upload/8/7daa1637-66__F_Left_thumb_finger.BMP,Arch,3.285,2025-05-02T06:07:27.308996Z,66__F_Left_thumb_finger.BMP,F
+655,656,1,2025-05-02T06:07:36.616734Z,656,/data/upload/8/3040e859-66__F_Right_index_finger.BMP,Whorl,7.292,2025-05-02T06:07:36.616751Z,66__F_Right_index_finger.BMP,F
+656,657,1,2025-05-02T06:07:49.448441Z,657,/data/upload/8/c256e99a-66__F_Right_little_finger.BMP,Right Loop,11.8,2025-05-02T06:07:49.448459Z,66__F_Right_little_finger.BMP,F
+657,658,1,2025-05-02T06:07:54.966293Z,658,/data/upload/8/af1297b6-66__F_Right_middle_finger.BMP,Right Loop,4.383,2025-05-02T06:07:54.966311Z,66__F_Right_middle_finger.BMP,F
+658,659,1,2025-05-02T06:07:58.824388Z,659,/data/upload/8/282a8f2d-66__F_Right_ring_finger.BMP,Whorl,2.835,2025-05-02T06:07:58.824404Z,66__F_Right_ring_finger.BMP,F
+659,660,1,2025-05-02T06:08:03.376065Z,660,/data/upload/8/f868fefd-66__F_Right_thumb_finger.BMP,Arch,2.972,2025-05-02T06:08:03.376082Z,66__F_Right_thumb_finger.BMP,F
+660,661,1,2025-05-02T06:08:11.069371Z,661,/data/upload/8/0731334f-67__F_Left_index_finger.BMP,Arch,6.535,2025-05-02T06:08:11.069389Z,67__F_Left_index_finger.BMP,F
+661,662,1,2025-05-02T06:08:22.419295Z,662,/data/upload/8/2967df98-67__F_Left_little_finger.BMP,Left Loop,9.926,2025-05-02T06:08:22.419324Z,67__F_Left_little_finger.BMP,F
+662,663,1,2025-05-02T06:08:57.423273Z,663,/data/upload/8/caf18d57-67__F_Left_middle_finger.BMP,Left Loop,33.406,2025-05-02T06:08:57.423297Z,67__F_Left_middle_finger.BMP,F
+663,664,1,2025-05-02T06:09:04.608762Z,664,/data/upload/8/d58a45e1-67__F_Left_ring_finger.BMP,Left Loop,6.177,2025-05-02T06:09:04.608788Z,67__F_Left_ring_finger.BMP,F
+664,665,1,2025-05-02T06:09:08.449929Z,665,/data/upload/8/ee691483-67__F_Left_thumb_finger.BMP,Arch,2.746,2025-05-02T06:09:08.449946Z,67__F_Left_thumb_finger.BMP,F
+665,666,1,2025-05-02T06:09:12.281912Z,666,/data/upload/8/2b559c90-67__F_Right_index_finger.BMP,Arch,2.816,2025-05-02T06:09:12.281970Z,67__F_Right_index_finger.BMP,F
+666,667,1,2025-05-02T06:09:20.003800Z,667,/data/upload/8/bcf32e35-67__F_Right_little_finger.BMP,Right Loop,6.029,2025-05-02T06:09:20.003818Z,67__F_Right_little_finger.BMP,F
+667,668,1,2025-05-02T06:09:25.194116Z,668,/data/upload/8/6c5f22c2-67__F_Right_middle_finger.BMP,Arch,3.931,2025-05-02T06:09:25.194133Z,67__F_Right_middle_finger.BMP,F
+668,669,1,2025-05-02T06:10:00.588584Z,669,/data/upload/8/7d11790e-67__F_Right_ring_finger.BMP,Right Loop,15.352,2025-05-02T06:10:00.588600Z,67__F_Right_ring_finger.BMP,F
+669,670,1,2025-05-02T06:10:05.985961Z,670,/data/upload/8/cb1559bc-67__F_Right_thumb_finger.BMP,Arch,4.007,2025-05-02T06:10:05.985977Z,67__F_Right_thumb_finger.BMP,F
+670,671,1,2025-05-02T06:10:22.522739Z,671,/data/upload/8/cd145a9c-68__M_Left_index_finger.BMP,Tented Arch,15.563,2025-05-02T06:10:22.522786Z,68__M_Left_index_finger.BMP,M
+671,672,1,2025-05-02T06:10:29.014157Z,672,/data/upload/8/9ce3a3b9-68__M_Left_little_finger.BMP,Arch,4.9,2025-05-02T06:10:29.014173Z,68__M_Left_little_finger.BMP,M
+672,673,1,2025-05-02T06:10:41.451564Z,673,/data/upload/8/180f1b6e-68__M_Left_middle_finger.BMP,Left Loop,10.779,2025-05-02T06:10:41.451581Z,68__M_Left_middle_finger.BMP,M
+673,674,1,2025-05-02T06:11:00.443064Z,674,/data/upload/8/57e59300-68__M_Left_ring_finger.BMP,Left Loop,6.219,2025-05-02T06:11:00.443081Z,68__M_Left_ring_finger.BMP,M
+674,675,1,2025-05-02T06:11:14.923256Z,675,/data/upload/8/f8f8bf85-68__M_Left_thumb_finger.BMP,Right Loop,13.204,2025-05-02T06:11:14.923271Z,68__M_Left_thumb_finger.BMP,M
+675,676,1,2025-05-02T06:13:24.495400Z,676,/data/upload/8/7d9aaad7-68__M_Right_index_finger.BMP,Arch,128.373,2025-05-02T06:13:24.495416Z,68__M_Right_index_finger.BMP,M
+676,677,1,2025-05-02T06:14:03.957574Z,677,/data/upload/8/7858eebb-68__M_Right_little_finger.BMP,Right Loop,38.056,2025-05-02T06:14:03.957590Z,68__M_Right_little_finger.BMP,M
+677,678,1,2025-05-02T06:14:08.775361Z,678,/data/upload/8/32fae808-68__M_Right_middle_finger.BMP,Right Loop,3.872,2025-05-02T06:14:08.775377Z,68__M_Right_middle_finger.BMP,M
+678,679,1,2025-05-02T06:14:14.149426Z,679,/data/upload/8/d825bee7-68__M_Right_ring_finger.BMP,Right Loop,4.008,2025-05-02T06:14:14.149443Z,68__M_Right_ring_finger.BMP,M
+679,680,1,2025-05-02T06:14:25.466164Z,680,/data/upload/8/2f8d6167-68__M_Right_thumb_finger.BMP,Arch,3.394,2025-05-02T06:14:25.466185Z,68__M_Right_thumb_finger.BMP,M
+680,681,1,2025-05-02T06:14:32.931349Z,681,/data/upload/8/be5ae2ed-69__M_Left_index_finger.BMP,Left Loop,6.248,2025-05-02T06:14:32.931365Z,69__M_Left_index_finger.BMP,M
+681,682,1,2025-05-02T06:14:42.681793Z,682,/data/upload/8/38c0df79-69__M_Left_little_finger.BMP,Left Loop,8.097,2025-05-02T06:14:42.681827Z,69__M_Left_little_finger.BMP,M
+682,683,1,2025-05-02T06:14:54.674040Z,683,/data/upload/8/29de1ba4-69__M_Left_middle_finger.BMP,Left Loop,10.858,2025-05-02T06:14:54.674061Z,69__M_Left_middle_finger.BMP,M
+683,684,1,2025-05-02T06:15:00.417879Z,684,/data/upload/8/531f3b99-69__M_Left_ring_finger.BMP,Arch,4.04,2025-05-02T06:15:00.417898Z,69__M_Left_ring_finger.BMP,M
+684,685,1,2025-05-02T06:15:07.331155Z,685,/data/upload/8/8ade6afb-69__M_Left_thumb_finger.BMP,Arch,5.807,2025-05-02T06:15:07.331171Z,69__M_Left_thumb_finger.BMP,M
+685,686,1,2025-05-02T06:15:16.064701Z,686,/data/upload/8/19fe3bbc-69__M_Right_index_finger.BMP,Right Loop,7.479,2025-05-02T06:15:16.064717Z,69__M_Right_index_finger.BMP,M
+686,687,1,2025-05-02T06:15:26.602125Z,687,/data/upload/8/b4b3510c-69__M_Right_little_finger.BMP,Right Loop,9.365,2025-05-02T06:15:26.602141Z,69__M_Right_little_finger.BMP,M
+687,688,1,2025-05-02T06:15:31.649915Z,688,/data/upload/8/aac5f63a-69__M_Right_middle_finger.BMP,Right Loop,3.513,2025-05-02T06:15:31.649932Z,69__M_Right_middle_finger.BMP,M
+688,689,1,2025-05-02T06:16:05.671360Z,689,/data/upload/8/21c603ae-69__M_Right_ring_finger.BMP,Right Loop,32.971,2025-05-02T06:16:05.671377Z,69__M_Right_ring_finger.BMP,M
+689,690,1,2025-05-02T06:16:18.705132Z,690,/data/upload/8/4effeecb-69__M_Right_thumb_finger.BMP,Right Loop,6.402,2025-05-02T06:16:18.705150Z,69__M_Right_thumb_finger.BMP,M
+690,691,1,2025-05-02T06:16:25.289715Z,691,/data/upload/8/542564e1-70__M_Left_index_finger.BMP,Arch,4.876,2025-05-02T06:16:25.289732Z,70__M_Left_index_finger.BMP,M
+691,692,1,2025-05-02T06:16:31.546177Z,692,/data/upload/8/c08c2b40-70__M_Left_little_finger.BMP,Arch,5.077,2025-05-02T06:16:31.546194Z,70__M_Left_little_finger.BMP,M
+692,693,1,2025-05-02T06:17:42.635357Z,693,/data/upload/8/35e8a56b-70__M_Left_middle_finger.BMP,Left Loop,69.97,2025-05-02T06:17:42.635388Z,70__M_Left_middle_finger.BMP,M
+693,694,1,2025-05-02T06:17:54.300076Z,694,/data/upload/8/b70ca832-70__M_Left_ring_finger.BMP,Arch,7.749,2025-05-02T06:17:54.300094Z,70__M_Left_ring_finger.BMP,M
+694,695,1,2025-05-02T06:17:57.701696Z,695,/data/upload/8/d4b4f64f-70__M_Left_thumb_finger.BMP,Arch,2.384,2025-05-02T06:17:57.701712Z,70__M_Left_thumb_finger.BMP,M
+695,696,1,2025-05-02T06:18:17.747111Z,696,/data/upload/8/7fd0e5fd-70__M_Right_index_finger.BMP,Arch,19.03,2025-05-02T06:18:17.747127Z,70__M_Right_index_finger.BMP,M
+696,697,1,2025-05-02T06:18:27.347008Z,697,/data/upload/8/918f43d0-70__M_Right_little_finger.BMP,Arch,7.856,2025-05-02T06:18:27.347034Z,70__M_Right_little_finger.BMP,M
+697,698,1,2025-05-02T06:18:35.615899Z,698,/data/upload/8/9f38eaaf-70__M_Right_middle_finger.BMP,Arch,6.83,2025-05-02T06:18:35.615915Z,70__M_Right_middle_finger.BMP,M
+698,699,1,2025-05-02T06:18:45.616782Z,699,/data/upload/8/c991ab38-70__M_Right_ring_finger.BMP,Arch,8.428,2025-05-02T06:18:45.616798Z,70__M_Right_ring_finger.BMP,M
+699,700,1,2025-05-02T06:18:50.812342Z,700,/data/upload/8/8627b1cc-70__M_Right_thumb_finger.BMP,Arch,3.575,2025-05-02T06:18:50.812357Z,70__M_Right_thumb_finger.BMP,M
+700,701,1,2025-05-03T14:08:51.820080Z,701,/data/upload/9/2c355883-71__M_Left_index_finger.BMP,Left Loop,14.212,2025-05-03T14:08:51.820095Z,71__M_Left_index_finger.BMP,M
+701,702,1,2025-05-03T14:09:00.509496Z,702,/data/upload/9/7c01994a-71__M_Left_little_finger.BMP,Left Loop,7.25,2025-05-03T14:09:00.509516Z,71__M_Left_little_finger.BMP,M
+702,703,1,2025-05-03T14:09:14.967147Z,703,/data/upload/9/c28179bc-71__M_Left_middle_finger.BMP,Left Loop,13.367,2025-05-03T14:09:14.967170Z,71__M_Left_middle_finger.BMP,M
+703,704,1,2025-05-03T14:09:24.731237Z,704,/data/upload/9/26153250-71__M_Left_ring_finger.BMP,Left Loop,8.27,2025-05-03T14:09:24.731252Z,71__M_Left_ring_finger.BMP,M
+704,705,1,2025-05-03T14:09:31.205892Z,705,/data/upload/9/69af113f-71__M_Left_thumb_finger.BMP,Arch,3.927,2025-05-03T14:09:31.205910Z,71__M_Left_thumb_finger.BMP,M
+705,706,1,2025-05-03T14:09:39.024532Z,706,/data/upload/9/134bceec-71__M_Right_index_finger.BMP,Right Loop,6.688,2025-05-03T14:09:39.024549Z,71__M_Right_index_finger.BMP,M
+706,707,1,2025-05-03T14:09:45.540222Z,707,/data/upload/9/4148a7a7-71__M_Right_little_finger.BMP,Right Loop,5.267,2025-05-03T14:09:45.540237Z,71__M_Right_little_finger.BMP,M
+707,708,1,2025-05-03T14:09:52.460474Z,708,/data/upload/9/a3b5848c-71__M_Right_middle_finger.BMP,Right Loop,5.553,2025-05-03T14:09:52.460492Z,71__M_Right_middle_finger.BMP,M
+708,709,1,2025-05-03T14:09:59.003532Z,709,/data/upload/9/b71ebde1-71__M_Right_ring_finger.BMP,Arch,4.776,2025-05-03T14:09:59.003554Z,71__M_Right_ring_finger.BMP,M
+709,710,1,2025-05-03T14:10:06.418150Z,710,/data/upload/9/a842b8f3-71__M_Right_thumb_finger.BMP,Arch,5.702,2025-05-03T14:10:06.418165Z,71__M_Right_thumb_finger.BMP,M
+710,711,1,2025-05-03T14:10:24.283341Z,711,/data/upload/9/21a0b11c-72__M_Left_index_finger.BMP,Left Loop,16.61,2025-05-03T14:10:24.283356Z,72__M_Left_index_finger.BMP,M
+711,712,1,2025-05-03T14:10:42.602331Z,712,/data/upload/9/54f9e2d0-72__M_Left_little_finger.BMP,Left Loop,7.788,2025-05-03T14:10:42.602351Z,72__M_Left_little_finger.BMP,M
+712,713,1,2025-05-03T14:10:50.159418Z,713,/data/upload/9/9620af5f-72__M_Left_middle_finger.BMP,Left Loop,6.21,2025-05-03T14:10:50.159433Z,72__M_Left_middle_finger.BMP,M
+713,714,1,2025-05-03T14:10:57.143828Z,714,/data/upload/9/929061c9-72__M_Left_ring_finger.BMP,Whorl,5.047,2025-05-03T14:10:57.143845Z,72__M_Left_ring_finger.BMP,M
+714,715,1,2025-05-03T14:11:01.672158Z,715,/data/upload/9/e9cd0306-72__M_Left_thumb_finger.BMP,Arch,3.317,2025-05-03T14:11:01.672177Z,72__M_Left_thumb_finger.BMP,M
+715,716,1,2025-05-03T14:11:16.430657Z,716,/data/upload/9/68b483f8-72__M_Right_index_finger.BMP,Right Loop,13.127,2025-05-03T14:11:16.430674Z,72__M_Right_index_finger.BMP,M
+716,717,1,2025-05-03T14:11:30.731068Z,717,/data/upload/9/38245a03-72__M_Right_little_finger.BMP,Left Loop,13.189,2025-05-03T14:11:30.731087Z,72__M_Right_little_finger.BMP,M
+717,718,1,2025-05-03T14:11:36.012679Z,718,/data/upload/9/6fee136e-72__M_Right_middle_finger.BMP,Right Loop,3.907,2025-05-03T14:11:36.012695Z,72__M_Right_middle_finger.BMP,M
+718,719,1,2025-05-03T14:11:44.161225Z,719,/data/upload/9/2c3db069-72__M_Right_ring_finger.BMP,Whorl,6.404,2025-05-03T14:11:44.161241Z,72__M_Right_ring_finger.BMP,M
+719,720,1,2025-05-03T14:11:48.617252Z,720,/data/upload/9/d5d02f7b-72__M_Right_thumb_finger.BMP,Arch,2.968,2025-05-03T14:11:48.617268Z,72__M_Right_thumb_finger.BMP,M
+720,721,1,2025-05-03T14:11:57.791402Z,721,/data/upload/9/4ca4b1d5-73__M_Left_index_finger.BMP,Right Loop,7.756,2025-05-03T14:11:57.791418Z,73__M_Left_index_finger.BMP,M
+721,722,1,2025-05-03T14:12:02.380840Z,722,/data/upload/9/f3b200de-73__M_Left_little_finger.BMP,Arch,2.987,2025-05-03T14:12:02.380857Z,73__M_Left_little_finger.BMP,M
+722,723,1,2025-05-03T14:12:07.932220Z,723,/data/upload/9/00bb78f3-73__M_Left_middle_finger.BMP,Left Loop,10.44,2025-05-03T14:12:18.625826Z,73__M_Left_middle_finger.BMP,M
+723,724,1,2025-05-03T14:15:05.379585Z,724,/data/upload/9/ea6357ef-73__M_Left_ring_finger.BMP,Right Loop,6.726,2025-05-03T14:15:05.379601Z,73__M_Left_ring_finger.BMP,M
+724,725,1,2025-05-03T14:15:10.017069Z,725,/data/upload/9/8279e12a-73__M_Left_thumb_finger.BMP,Arch,3.607,2025-05-03T14:15:10.017085Z,73__M_Left_thumb_finger.BMP,M
+725,726,1,2025-05-03T14:15:19.858280Z,726,/data/upload/9/e97a5aaf-73__M_Right_index_finger.BMP,Left Loop,8.881,2025-05-03T14:15:19.858297Z,73__M_Right_index_finger.BMP,M
+726,727,1,2025-05-03T14:15:26.066690Z,727,/data/upload/9/b2419557-73__M_Right_little_finger.BMP,Right Loop,4.803,2025-05-03T14:15:26.066706Z,73__M_Right_little_finger.BMP,M
+727,728,1,2025-05-03T14:15:34.081966Z,728,/data/upload/9/409e0e78-73__M_Right_middle_finger.BMP,Right Loop,6.724,2025-05-03T14:15:34.081983Z,73__M_Right_middle_finger.BMP,M
+728,729,1,2025-05-03T14:15:38.853687Z,729,/data/upload/9/f6458e59-73__M_Right_ring_finger.BMP,Right Loop,3.036,2025-05-03T14:15:38.853704Z,73__M_Right_ring_finger.BMP,M
+729,730,1,2025-05-03T14:15:43.061080Z,730,/data/upload/9/901b395e-73__M_Right_thumb_finger.BMP,Arch,2.881,2025-05-03T14:15:43.061098Z,73__M_Right_thumb_finger.BMP,M
+730,731,1,2025-05-03T14:15:50.645821Z,731,/data/upload/9/e434d857-74__F_Left_index_finger.BMP,Tented Arch,6.036,2025-05-03T14:15:50.645847Z,74__F_Left_index_finger.BMP,F
+731,732,1,2025-05-03T14:15:59.782081Z,732,/data/upload/9/8db634b1-74__F_Left_little_finger.BMP,Left Loop,7.354,2025-05-03T14:15:59.782097Z,74__F_Left_little_finger.BMP,F
+732,733,1,2025-05-03T14:16:05.332023Z,733,/data/upload/9/bc942862-74__F_Left_middle_finger.BMP,Left Loop,4.436,2025-05-03T14:16:05.332038Z,74__F_Left_middle_finger.BMP,F
+733,734,1,2025-05-03T14:16:09.403256Z,734,/data/upload/9/41397c1b-74__F_Left_ring_finger.BMP,Whorl,2.803,2025-05-03T14:16:09.403276Z,74__F_Left_ring_finger.BMP,F
+734,735,1,2025-05-03T14:16:21.589949Z,735,/data/upload/9/019aca38-74__F_Left_thumb_finger.BMP,Right Loop,10.882,2025-05-03T14:16:21.589965Z,74__F_Left_thumb_finger.BMP,F
+735,736,1,2025-05-03T14:16:28.914110Z,736,/data/upload/9/64e8995d-74__F_Right_index_finger.BMP,Tented Arch,5.28,2025-05-03T14:16:28.914126Z,74__F_Right_index_finger.BMP,F
+736,737,1,2025-05-03T14:16:36.933986Z,737,/data/upload/9/e33e3f09-74__F_Right_little_finger.BMP,Right Loop,6.723,2025-05-03T14:16:36.934001Z,74__F_Right_little_finger.BMP,F
+737,738,1,2025-05-03T14:16:41.425692Z,738,/data/upload/9/8207c8ca-74__F_Right_middle_finger.BMP,Right Loop,3.086,2025-05-03T14:16:41.425714Z,74__F_Right_middle_finger.BMP,F
+738,739,1,2025-05-03T14:16:47.764946Z,739,/data/upload/9/a2dc3bdd-74__F_Right_ring_finger.BMP,Right Loop,4.315,2025-05-03T14:16:47.764962Z,74__F_Right_ring_finger.BMP,F
+739,740,1,2025-05-03T14:17:00.928704Z,740,/data/upload/9/1ddf1faa-74__F_Right_thumb_finger.BMP,Left Loop,9.002,2025-05-03T14:17:00.928721Z,74__F_Right_thumb_finger.BMP,F
+740,741,1,2025-05-03T14:17:09.286582Z,741,/data/upload/9/41ca13df-75__F_Left_index_finger.BMP,Left Loop,7.205,2025-05-03T14:17:09.286599Z,75__F_Left_index_finger.BMP,F
+741,742,1,2025-05-03T14:17:18.318988Z,742,/data/upload/9/7c895b08-75__F_Left_little_finger.BMP,Arch,7.544,2025-05-03T14:17:18.319005Z,75__F_Left_little_finger.BMP,F
+742,743,1,2025-05-03T14:17:37.732471Z,743,/data/upload/9/09ec30d8-75__F_Left_middle_finger.BMP,Left Loop,17.922,2025-05-03T14:17:37.732487Z,75__F_Left_middle_finger.BMP,F
+743,744,1,2025-05-03T14:17:43.725854Z,744,/data/upload/9/66f89151-75__F_Left_ring_finger.BMP,Left Loop,4.702,2025-05-03T14:17:43.725870Z,75__F_Left_ring_finger.BMP,F
+744,745,1,2025-05-03T14:17:49.357533Z,745,/data/upload/9/9d388c14-75__F_Left_thumb_finger.BMP,Arch,3.724,2025-05-03T14:17:49.357550Z,75__F_Left_thumb_finger.BMP,F
+745,746,1,2025-05-03T14:18:01.461046Z,746,/data/upload/9/b2a0caf8-75__F_Right_index_finger.BMP,Left Loop,4.289,2025-05-03T14:18:01.461067Z,75__F_Right_index_finger.BMP,F
+746,747,1,2025-05-03T14:18:07.827642Z,747,/data/upload/9/3681186f-75__F_Right_little_finger.BMP,Right Loop,4.922,2025-05-03T14:18:07.827657Z,75__F_Right_little_finger.BMP,F
+747,748,1,2025-05-03T14:18:12.773573Z,748,/data/upload/9/1a55bba6-75__F_Right_middle_finger.BMP,Right Loop,3.756,2025-05-03T14:18:12.773589Z,75__F_Right_middle_finger.BMP,F
+748,749,1,2025-05-03T14:18:18.683938Z,749,/data/upload/9/3a7ad606-75__F_Right_ring_finger.BMP,Right Loop,4.253,2025-05-03T14:18:18.683955Z,75__F_Right_ring_finger.BMP,F
+749,750,1,2025-05-03T14:18:23.040424Z,750,/data/upload/9/a4d47581-75__F_Right_thumb_finger.BMP,Arch,3.178,2025-05-03T14:18:23.040440Z,75__F_Right_thumb_finger.BMP,F
+750,751,1,2025-05-03T14:18:32.598564Z,751,/data/upload/9/ecc7224c-76__F_Left_index_finger.BMP,Whorl,8.378,2025-05-03T14:18:32.598581Z,76__F_Left_index_finger.BMP,F
+751,752,1,2025-05-03T14:18:37.884638Z,752,/data/upload/9/b508c1d5-76__F_Left_little_finger.BMP,Whorl,3.703,2025-05-03T14:18:37.884654Z,76__F_Left_little_finger.BMP,F
+752,753,1,2025-05-03T14:18:44.597225Z,753,/data/upload/9/4851284c-76__F_Left_middle_finger.BMP,Left Loop,5.335,2025-05-03T14:18:44.597249Z,76__F_Left_middle_finger.BMP,F
+753,754,1,2025-05-03T14:18:50.002641Z,754,/data/upload/9/437fe600-76__F_Left_ring_finger.BMP,Whorl,3.613,2025-05-03T14:18:50.002667Z,76__F_Left_ring_finger.BMP,F
+754,755,1,2025-05-03T14:19:01.734822Z,755,/data/upload/9/97f8bd4c-76__F_Left_thumb_finger.BMP,Arch,10.532,2025-05-03T14:19:01.734838Z,76__F_Left_thumb_finger.BMP,F
+755,756,1,2025-05-03T14:19:18.562057Z,756,/data/upload/9/a830d01b-76__F_Right_index_finger.BMP,Right Loop,14.677,2025-05-03T14:19:18.562101Z,76__F_Right_index_finger.BMP,F
+756,757,1,2025-05-03T14:19:23.363548Z,757,/data/upload/9/350b967e-76__F_Right_little_finger.BMP,Right Loop,3.295,2025-05-03T14:19:23.363583Z,76__F_Right_little_finger.BMP,F
+757,758,1,2025-05-03T14:19:27.361571Z,758,/data/upload/9/2e0aaf59-76__F_Right_middle_finger.BMP,Arch,2.132,2025-05-03T14:19:27.361587Z,76__F_Right_middle_finger.BMP,F
+758,759,1,2025-05-03T14:19:32.181905Z,759,/data/upload/9/798266eb-76__F_Right_ring_finger.BMP,Right Loop,3.38,2025-05-03T14:19:32.181922Z,76__F_Right_ring_finger.BMP,F
+759,760,1,2025-05-03T14:19:35.844592Z,760,/data/upload/9/29ee1dcb-76__F_Right_thumb_finger.BMP,Arch,2.449,2025-05-03T14:19:35.844607Z,76__F_Right_thumb_finger.BMP,F
+760,761,1,2025-05-03T14:19:48.141788Z,761,/data/upload/9/3a595994-77__M_Left_index_finger.BMP,Right Loop,10.812,2025-05-03T14:19:48.141802Z,77__M_Left_index_finger.BMP,M
+761,762,1,2025-05-03T14:20:14.130771Z,762,/data/upload/9/f137504b-77__M_Left_little_finger.BMP,Left Loop,24.569,2025-05-03T14:20:14.130787Z,77__M_Left_little_finger.BMP,M
+762,763,1,2025-05-03T14:20:20.029768Z,763,/data/upload/9/30b19300-77__M_Left_middle_finger.BMP,Arch,4.576,2025-05-03T14:20:20.029784Z,77__M_Left_middle_finger.BMP,M
+763,764,1,2025-05-03T14:20:34.115760Z,764,/data/upload/9/8ef26a93-77__M_Left_ring_finger.BMP,Arch,12.332,2025-05-03T14:20:34.115777Z,77__M_Left_ring_finger.BMP,M
+764,765,1,2025-05-03T14:20:39.188368Z,765,/data/upload/9/ea1a5891-77__M_Left_thumb_finger.BMP,Arch,3.891,2025-05-03T14:20:39.188383Z,77__M_Left_thumb_finger.BMP,M
+765,766,1,2025-05-03T14:20:53.470677Z,766,/data/upload/9/08e48742-77__M_Right_index_finger.BMP,Tented Arch,13.164,2025-05-03T14:20:53.470707Z,77__M_Right_index_finger.BMP,M
+766,767,1,2025-05-03T14:20:59.570598Z,767,/data/upload/9/a49e85f9-77__M_Right_little_finger.BMP,Right Loop,4.145,2025-05-03T14:20:59.570618Z,77__M_Right_little_finger.BMP,M
+767,768,1,2025-05-03T14:21:04.414492Z,768,/data/upload/9/8a704433-77__M_Right_middle_finger.BMP,Arch,3.709,2025-05-03T14:21:04.414507Z,77__M_Right_middle_finger.BMP,M
+768,769,1,2025-05-03T14:21:10.655469Z,769,/data/upload/9/4520e4f7-77__M_Right_ring_finger.BMP,Right Loop,4.708,2025-05-03T14:21:10.655485Z,77__M_Right_ring_finger.BMP,M
+769,770,1,2025-05-03T14:21:15.497749Z,770,/data/upload/9/d09771fe-77__M_Right_thumb_finger.BMP,Arch,3.046,2025-05-03T14:21:15.497765Z,77__M_Right_thumb_finger.BMP,M
+770,771,1,2025-05-03T14:21:20.743144Z,771,/data/upload/9/3fc4759e-78__F_Left_index_finger.BMP,Whorl,4.046,2025-05-03T14:21:20.743159Z,78__F_Left_index_finger.BMP,F
+771,772,1,2025-05-03T14:21:29.757112Z,772,/data/upload/9/fa692a87-78__F_Left_little_finger.BMP,Left Loop,7.867,2025-05-03T14:21:29.757128Z,78__F_Left_little_finger.BMP,F
+772,773,1,2025-05-03T14:21:35.424028Z,773,/data/upload/9/503f3f2f-78__F_Left_middle_finger.BMP,Left Loop,4.082,2025-05-03T14:21:35.424046Z,78__F_Left_middle_finger.BMP,F
+773,774,1,2025-05-03T14:21:43.027523Z,774,/data/upload/9/c392916a-78__F_Left_ring_finger.BMP,Whorl,6.325,2025-05-03T14:21:43.027540Z,78__F_Left_ring_finger.BMP,F
+774,775,1,2025-05-03T14:21:47.653645Z,775,/data/upload/9/7747a175-78__F_Left_thumb_finger.BMP,Arch,2.661,2025-05-03T14:21:47.653661Z,78__F_Left_thumb_finger.BMP,F
+775,776,1,2025-05-03T14:22:01.429359Z,776,/data/upload/9/afeb2b0c-78__F_Right_index_finger.BMP,Right Loop,12.633,2025-05-03T14:22:01.429377Z,78__F_Right_index_finger.BMP,F
+776,777,1,2025-05-03T14:22:13.223331Z,777,/data/upload/9/6c7610b0-78__F_Right_little_finger.BMP,Right Loop,9.961,2025-05-03T14:22:13.223348Z,78__F_Right_little_finger.BMP,F
+777,778,1,2025-05-03T14:22:18.211499Z,778,/data/upload/9/d588838b-78__F_Right_middle_finger.BMP,Right Loop,3.488,2025-05-03T14:22:18.211518Z,78__F_Right_middle_finger.BMP,F
+778,779,1,2025-05-03T14:22:22.472699Z,779,/data/upload/9/6e7fa8c3-78__F_Right_ring_finger.BMP,Right Loop,2.967,2025-05-03T14:22:22.472718Z,78__F_Right_ring_finger.BMP,F
+779,780,1,2025-05-03T14:23:04.069754Z,780,/data/upload/9/93e73a61-78__F_Right_thumb_finger.BMP,Arch,39.997,2025-05-03T14:23:04.069780Z,78__F_Right_thumb_finger.BMP,F
+780,781,1,2025-05-03T14:23:12.361929Z,781,/data/upload/9/99b57e1a-79__M_Left_index_finger.BMP,Arch,7.055,2025-05-03T14:23:12.361946Z,79__M_Left_index_finger.BMP,M
+781,782,1,2025-05-03T14:23:33.553836Z,782,/data/upload/9/5e757a85-79__M_Left_little_finger.BMP,Left Loop,19.288,2025-05-03T14:23:33.553852Z,79__M_Left_little_finger.BMP,M
+782,783,1,2025-05-03T14:23:39.236975Z,783,/data/upload/9/b5601f79-79__M_Left_middle_finger.BMP,Arch,4.043,2025-05-03T14:23:39.236991Z,79__M_Left_middle_finger.BMP,M
+783,784,1,2025-05-03T14:23:43.448849Z,784,/data/upload/9/e4d7a266-79__M_Left_ring_finger.BMP,Arch,2.978,2025-05-03T14:23:43.448869Z,79__M_Left_ring_finger.BMP,M
+784,785,1,2025-05-03T14:23:49.611688Z,785,/data/upload/9/6308fe23-79__M_Left_thumb_finger.BMP,Arch,4.995,2025-05-03T14:23:49.611704Z,79__M_Left_thumb_finger.BMP,M
+785,786,1,2025-05-03T14:23:59.399270Z,786,/data/upload/9/c0394953-79__M_Right_index_finger.BMP,Right Loop,7.977,2025-05-03T14:23:59.399286Z,79__M_Right_index_finger.BMP,M
+786,787,1,2025-05-03T14:24:03.496911Z,787,/data/upload/9/707ceaf8-79__M_Right_little_finger.BMP,Right Loop,2.913,2025-05-03T14:24:03.496927Z,79__M_Right_little_finger.BMP,M
+787,788,1,2025-05-03T14:24:07.881173Z,788,/data/upload/9/18c0286c-79__M_Right_middle_finger.BMP,Right Loop,2.935,2025-05-03T14:24:07.881188Z,79__M_Right_middle_finger.BMP,M
+788,789,1,2025-05-03T14:24:13.034285Z,789,/data/upload/9/70a37c5e-79__M_Right_ring_finger.BMP,Right Loop,3.385,2025-05-03T14:24:13.034301Z,79__M_Right_ring_finger.BMP,M
+789,790,1,2025-05-03T14:24:19.086408Z,790,/data/upload/9/86c931da-79__M_Right_thumb_finger.BMP,Arch,4.971,2025-05-03T14:24:19.086424Z,79__M_Right_thumb_finger.BMP,M
+790,791,1,2025-05-03T14:24:28.433993Z,791,/data/upload/9/af521f12-80__M_Left_index_finger.BMP,Arch,7.842,2025-05-03T14:24:28.434010Z,80__M_Left_index_finger.BMP,M
+791,792,1,2025-05-03T14:24:33.696633Z,792,/data/upload/9/3a224b35-80__M_Left_little_finger.BMP,Arch,4.188,2025-05-03T14:24:33.696649Z,80__M_Left_little_finger.BMP,M
+792,793,1,2025-05-03T14:24:37.836434Z,793,/data/upload/9/7ceb8365-80__M_Left_middle_finger.BMP,Arch,2.491,2025-05-03T14:24:37.836449Z,80__M_Left_middle_finger.BMP,M
+793,794,1,2025-05-03T14:24:41.926041Z,794,/data/upload/9/6562803a-80__M_Left_ring_finger.BMP,Arch,2.261,2025-05-03T14:24:41.926058Z,80__M_Left_ring_finger.BMP,M
+794,795,1,2025-05-03T14:24:46.910756Z,795,/data/upload/9/8d10964d-80__M_Left_thumb_finger.BMP,Arch,3.173,2025-05-03T14:24:46.910781Z,80__M_Left_thumb_finger.BMP,M
+795,796,1,2025-05-03T14:24:54.470431Z,796,/data/upload/9/657a58a3-80__M_Right_index_finger.BMP,Arch,5.664,2025-05-03T14:24:54.470450Z,80__M_Right_index_finger.BMP,M
+796,797,1,2025-05-03T14:25:01.009522Z,797,/data/upload/9/0e0289a7-80__M_Right_little_finger.BMP,Arch,4.886,2025-05-03T14:25:01.009539Z,80__M_Right_little_finger.BMP,M
+797,798,1,2025-05-03T14:25:05.716524Z,798,/data/upload/9/750ec91f-80__M_Right_middle_finger.BMP,Arch,3.348,2025-05-03T14:25:05.716543Z,80__M_Right_middle_finger.BMP,M
+798,799,1,2025-05-03T14:25:10.700002Z,799,/data/upload/9/17d10422-80__M_Right_ring_finger.BMP,Arch,3.242,2025-05-03T14:25:10.700018Z,80__M_Right_ring_finger.BMP,M
+799,800,1,2025-05-03T14:25:18.712507Z,800,/data/upload/9/15e0467f-80__M_Right_thumb_finger.BMP,Arch,5.165,2025-05-03T14:25:18.712523Z,80__M_Right_thumb_finger.BMP,M
+800,801,1,2025-05-05T15:08:38.078637Z,801,/data/upload/10/f4127609-81__F_Left_index_finger.BMP,Left Loop,10.675,2025-05-05T15:08:38.078707Z,81__F_Left_index_finger.BMP,F
+801,802,1,2025-05-05T15:08:48.177286Z,802,/data/upload/10/f07efe1f-81__F_Left_little_finger.BMP,Left Loop,8.632,2025-05-05T15:08:48.177333Z,81__F_Left_little_finger.BMP,F
+802,803,1,2025-05-05T15:08:55.112415Z,803,/data/upload/10/fbd47238-81__F_Left_middle_finger.BMP,Whorl,5.421,2025-05-05T15:08:55.112475Z,81__F_Left_middle_finger.BMP,F
+803,804,1,2025-05-05T15:09:00.456903Z,804,/data/upload/10/036104de-81__F_Left_ring_finger.BMP,Whorl,3.885,2025-05-05T15:09:00.456947Z,81__F_Left_ring_finger.BMP,F
+804,805,1,2025-05-05T15:09:05.143796Z,805,/data/upload/10/95201839-81__F_Left_thumb_finger.BMP,Arch,2.367,2025-05-05T15:09:05.143844Z,81__F_Left_thumb_finger.BMP,F
+805,806,1,2025-05-05T15:09:16.472795Z,806,/data/upload/10/c322e698-81__F_Right_index_finger.BMP,Right Loop,8.149,2025-05-05T15:09:16.472843Z,81__F_Right_index_finger.BMP,F
+806,807,1,2025-05-05T15:09:24.483289Z,807,/data/upload/10/c055577a-81__F_Right_little_finger.BMP,Whorl,3.137,2025-05-05T15:09:24.483337Z,81__F_Right_little_finger.BMP,F
+807,808,1,2025-05-05T15:09:31.341796Z,808,/data/upload/10/24885e4b-81__F_Right_middle_finger.BMP,Right Loop,5.294,2025-05-05T15:09:31.341842Z,81__F_Right_middle_finger.BMP,F
+808,809,1,2025-05-05T15:09:39.846237Z,809,/data/upload/10/a32ff5b9-81__F_Right_ring_finger.BMP,Right Loop,6.87,2025-05-05T15:09:39.846283Z,81__F_Right_ring_finger.BMP,F
+809,810,1,2025-05-05T15:09:44.829403Z,810,/data/upload/10/e4d1aaec-81__F_Right_thumb_finger.BMP,Right Loop,3.128,2025-05-05T15:09:44.829480Z,81__F_Right_thumb_finger.BMP,F
+810,811,1,2025-05-05T15:09:48.957041Z,811,/data/upload/10/9631da36-82__M_Left_index_finger.BMP,Whorl,2.824,2025-05-05T15:09:48.957117Z,82__M_Left_index_finger.BMP,M
+811,812,1,2025-05-05T15:09:54.463194Z,812,/data/upload/10/f8c1175f-82__M_Left_little_finger.BMP,Left Loop,3.78,2025-05-05T15:09:54.463246Z,82__M_Left_little_finger.BMP,M
+812,813,1,2025-05-05T15:10:05.997285Z,813,/data/upload/10/ababc52f-82__M_Left_middle_finger.BMP,Left Loop,12.515,2025-05-05T15:10:13.852948Z,82__M_Left_middle_finger.BMP,M
+813,814,1,2025-05-05T15:10:20.044520Z,814,/data/upload/10/d07c225f-82__M_Left_ring_finger.BMP,Left Loop,4.34,2025-05-05T15:10:20.044565Z,82__M_Left_ring_finger.BMP,M
+814,815,1,2025-05-05T15:10:26.733405Z,815,/data/upload/10/b47d8714-82__M_Left_thumb_finger.BMP,Left Loop,5.096,2025-05-05T15:10:26.733479Z,82__M_Left_thumb_finger.BMP,M
+815,816,1,2025-05-05T15:10:33.957314Z,816,/data/upload/10/3ecc5780-82__M_Right_index_finger.BMP,Right Loop,5.322,2025-05-05T15:10:33.957364Z,82__M_Right_index_finger.BMP,M
+816,817,1,2025-05-05T15:10:38.875839Z,817,/data/upload/10/e5e1d24c-82__M_Right_little_finger.BMP,Right Loop,3.332,2025-05-05T15:10:38.875910Z,82__M_Right_little_finger.BMP,M
+817,818,1,2025-05-05T15:10:42.793116Z,818,/data/upload/10/2b5cf0a4-82__M_Right_middle_finger.BMP,Right Loop,2.221,2025-05-05T15:10:42.793224Z,82__M_Right_middle_finger.BMP,M
+818,819,1,2025-05-05T15:10:51.832093Z,819,/data/upload/10/1507d407-82__M_Right_ring_finger.BMP,Right Loop,7.455,2025-05-05T15:10:51.832159Z,82__M_Right_ring_finger.BMP,M
+819,820,1,2025-05-05T15:10:57.520953Z,820,/data/upload/10/f2fbb9a5-82__M_Right_thumb_finger.BMP,Arch,4.088,2025-05-05T15:10:57.521057Z,82__M_Right_thumb_finger.BMP,M
+820,821,1,2025-05-05T15:11:03.286063Z,821,/data/upload/10/fcb7a4f6-83__M_Left_index_finger.BMP,Arch,4.181,2025-05-05T15:11:03.286111Z,83__M_Left_index_finger.BMP,M
+821,822,1,2025-05-05T15:11:08.689819Z,822,/data/upload/10/ec569d00-83__M_Left_little_finger.BMP,Left Loop,3.716,2025-05-05T15:11:08.689866Z,83__M_Left_little_finger.BMP,M
+822,823,1,2025-05-05T15:11:14.209752Z,823,/data/upload/10/82abc60e-83__M_Left_middle_finger.BMP,Right Loop,3.893,2025-05-05T15:11:14.209803Z,83__M_Left_middle_finger.BMP,M
+823,824,1,2025-05-05T15:11:21.947904Z,824,/data/upload/10/27a6ea07-83__M_Left_ring_finger.BMP,Whorl,5.961,2025-05-05T15:11:21.948025Z,83__M_Left_ring_finger.BMP,M
+824,825,1,2025-05-05T15:11:26.044388Z,825,/data/upload/10/b6fcfff5-83__M_Left_thumb_finger.BMP,Arch,2.412,2025-05-05T15:11:26.044448Z,83__M_Left_thumb_finger.BMP,M
+825,826,1,2025-05-05T15:11:30.807882Z,826,/data/upload/10/48acf3a8-83__M_Right_index_finger.BMP,Arch,2.958,2025-05-05T15:11:30.807944Z,83__M_Right_index_finger.BMP,M
+826,827,1,2025-05-05T15:11:36.191538Z,827,/data/upload/10/ba5ea4eb-83__M_Right_little_finger.BMP,Right Loop,4.085,2025-05-05T15:11:36.191586Z,83__M_Right_little_finger.BMP,M
+827,828,1,2025-05-05T15:11:43.193264Z,828,/data/upload/10/f844830b-83__M_Right_middle_finger.BMP,Right Loop,5.174,2025-05-05T15:11:43.193339Z,83__M_Right_middle_finger.BMP,M
+828,829,1,2025-05-05T15:11:50.868264Z,829,/data/upload/10/27f253f7-83__M_Right_ring_finger.BMP,Right Loop,5.906,2025-05-05T15:11:50.868315Z,83__M_Right_ring_finger.BMP,M
+829,830,1,2025-05-05T15:11:55.658073Z,830,/data/upload/10/d8b6a9a8-83__M_Right_thumb_finger.BMP,Arch,2.965,2025-05-05T15:11:55.658143Z,83__M_Right_thumb_finger.BMP,M
+830,831,1,2025-05-05T15:12:02.515586Z,831,/data/upload/10/1530f6fc-84__M_Left_index_finger.BMP,Left Loop,5.567,2025-05-05T15:12:02.515664Z,84__M_Left_index_finger.BMP,M
+831,832,1,2025-05-05T15:12:08.733007Z,832,/data/upload/10/c173bc0a-84__M_Left_little_finger.BMP,Arch,4.499,2025-05-05T15:12:08.733060Z,84__M_Left_little_finger.BMP,M
+832,833,1,2025-05-05T15:12:23.591036Z,833,/data/upload/10/01aecf7d-84__M_Left_middle_finger.BMP,Right Loop,12.844,2025-05-05T15:12:23.591127Z,84__M_Left_middle_finger.BMP,M
+833,834,1,2025-05-05T15:12:32.560526Z,834,/data/upload/10/f7fbaa39-84__M_Left_ring_finger.BMP,Left Loop,7.561,2025-05-05T15:12:32.560570Z,84__M_Left_ring_finger.BMP,M
+834,835,1,2025-05-05T15:12:38.008463Z,835,/data/upload/10/a54bbb22-84__M_Left_thumb_finger.BMP,Arch,3.244,2025-05-05T15:12:38.008510Z,84__M_Left_thumb_finger.BMP,M
+835,836,1,2025-05-05T15:12:42.467694Z,836,/data/upload/10/5acae1ac-84__M_Right_index_finger.BMP,Right Loop,2.687,2025-05-05T15:12:42.467741Z,84__M_Right_index_finger.BMP,M
+836,837,1,2025-05-05T15:12:46.599941Z,837,/data/upload/10/d98dbb8b-84__M_Right_little_finger.BMP,Right Loop,2.723,2025-05-05T15:12:46.600047Z,84__M_Right_little_finger.BMP,M
+837,838,1,2025-05-05T15:12:50.795244Z,838,/data/upload/10/4b2300f8-84__M_Right_middle_finger.BMP,Right Loop,2.389,2025-05-05T15:12:50.795293Z,84__M_Right_middle_finger.BMP,M
+838,839,1,2025-05-05T15:12:55.898412Z,839,/data/upload/10/63ed3959-84__M_Right_ring_finger.BMP,Arch,3.321,2025-05-05T15:12:55.898462Z,84__M_Right_ring_finger.BMP,M
+839,840,1,2025-05-05T15:13:00.530243Z,840,/data/upload/10/bb319948-84__M_Right_thumb_finger.BMP,Arch,3.086,2025-05-05T15:13:00.530321Z,84__M_Right_thumb_finger.BMP,M
+840,841,1,2025-05-05T15:13:07.478835Z,841,/data/upload/10/922ed65c-85__M_Left_index_finger.BMP,Arch,5.179,2025-05-05T15:13:07.478982Z,85__M_Left_index_finger.BMP,M
+841,842,1,2025-05-05T15:13:21.759244Z,842,/data/upload/10/b72ad746-85__M_Left_little_finger.BMP,Tented Arch,12.527,2025-05-05T15:13:21.759314Z,85__M_Left_little_finger.BMP,M
+842,843,1,2025-05-05T15:13:30.846304Z,843,/data/upload/10/8939d44f-85__M_Left_middle_finger.BMP,Right Loop,7.393,2025-05-05T15:13:30.846354Z,85__M_Left_middle_finger.BMP,M
+843,844,1,2025-05-05T15:13:37.117631Z,844,/data/upload/10/240306e6-85__M_Left_ring_finger.BMP,Arch,4.608,2025-05-05T15:13:37.117703Z,85__M_Left_ring_finger.BMP,M
+844,845,1,2025-05-05T15:13:43.928432Z,845,/data/upload/10/25969631-85__M_Left_thumb_finger.BMP,Arch,4.86,2025-05-05T15:13:43.928482Z,85__M_Left_thumb_finger.BMP,M
+845,846,1,2025-05-05T15:13:52.100676Z,846,/data/upload/10/4a8264c6-85__M_Right_index_finger.BMP,Right Loop,6.564,2025-05-05T15:13:52.100766Z,85__M_Right_index_finger.BMP,M
+846,847,1,2025-05-05T15:13:57.019845Z,847,/data/upload/10/88267ef6-85__M_Right_little_finger.BMP,Right Loop,2.884,2025-05-05T15:13:57.019992Z,85__M_Right_little_finger.BMP,M
+847,848,1,2025-05-05T15:14:06.924599Z,848,/data/upload/10/8258104e-85__M_Right_middle_finger.BMP,Right Loop,7.592,2025-05-05T15:14:06.924712Z,85__M_Right_middle_finger.BMP,M
+848,849,1,2025-05-05T15:14:11.530757Z,849,/data/upload/10/de0898e2-85__M_Right_ring_finger.BMP,Right Loop,2.587,2025-05-05T15:14:11.530809Z,85__M_Right_ring_finger.BMP,M
+849,850,1,2025-05-05T15:14:16.891129Z,850,/data/upload/10/14906496-85__M_Right_thumb_finger.BMP,Arch,3.997,2025-05-05T15:14:16.891177Z,85__M_Right_thumb_finger.BMP,M
+850,851,1,2025-05-05T15:14:28.379075Z,851,/data/upload/10/76025980-86__M_Left_index_finger.BMP,Left Loop,9.846,2025-05-05T15:14:28.379155Z,86__M_Left_index_finger.BMP,M
+851,852,1,2025-05-05T15:14:33.204218Z,852,/data/upload/10/63d77db3-86__M_Left_little_finger.BMP,Left Loop,3.048,2025-05-05T15:14:33.204272Z,86__M_Left_little_finger.BMP,M
+852,853,1,2025-05-05T15:14:39.266561Z,853,/data/upload/10/2379c300-86__M_Left_middle_finger.BMP,Left Loop,4.349,2025-05-05T15:14:39.266606Z,86__M_Left_middle_finger.BMP,M
+853,854,1,2025-05-05T15:14:45.485386Z,854,/data/upload/10/c192df96-86__M_Left_ring_finger.BMP,Left Loop,4.379,2025-05-05T15:14:45.485433Z,86__M_Left_ring_finger.BMP,M
+854,855,1,2025-05-05T15:14:56.923537Z,855,/data/upload/10/f42e21d7-86__M_Left_thumb_finger.BMP,Left Loop,9.725,2025-05-05T15:14:56.923582Z,86__M_Left_thumb_finger.BMP,M
+855,856,1,2025-05-05T15:15:01.587769Z,856,/data/upload/10/0bae24bf-86__M_Right_index_finger.BMP,Right Loop,2.847,2025-05-05T15:15:01.587826Z,86__M_Right_index_finger.BMP,M
+856,857,1,2025-05-05T15:15:06.373490Z,857,/data/upload/10/9ba38a87-86__M_Right_little_finger.BMP,Right Loop,3.048,2025-05-05T15:15:06.373538Z,86__M_Right_little_finger.BMP,M
+857,858,1,2025-05-05T15:15:10.743119Z,858,/data/upload/10/f5ac5adc-86__M_Right_middle_finger.BMP,Right Loop,2.494,2025-05-05T15:15:10.743168Z,86__M_Right_middle_finger.BMP,M
+858,859,1,2025-05-05T15:15:17.261671Z,859,/data/upload/10/0355150b-86__M_Right_ring_finger.BMP,Right Loop,4.542,2025-05-05T15:15:17.261731Z,86__M_Right_ring_finger.BMP,M
+859,860,1,2025-05-05T15:15:25.573769Z,860,/data/upload/10/8b2756cf-86__M_Right_thumb_finger.BMP,Arch,6.518,2025-05-05T15:15:25.573813Z,86__M_Right_thumb_finger.BMP,M
+860,861,1,2025-05-05T15:15:33.242535Z,861,/data/upload/10/30d823a8-87__M_Left_index_finger.BMP,Left Loop,5.875,2025-05-05T15:15:33.242579Z,87__M_Left_index_finger.BMP,M
+861,862,1,2025-05-05T15:15:40.960269Z,862,/data/upload/10/855104e9-87__M_Left_little_finger.BMP,Right Loop,5.307,2025-05-05T15:15:40.960314Z,87__M_Left_little_finger.BMP,M
+862,863,1,2025-05-05T15:15:50.492607Z,863,/data/upload/10/a18fb50c-87__M_Left_middle_finger.BMP,Left Loop,7.604,2025-05-05T15:15:50.492668Z,87__M_Left_middle_finger.BMP,M
+863,864,1,2025-05-05T15:15:57.636518Z,864,/data/upload/10/c8dae4e7-87__M_Left_ring_finger.BMP,Left Loop,5.368,2025-05-05T15:15:57.636580Z,87__M_Left_ring_finger.BMP,M
+864,865,1,2025-05-05T15:16:01.712763Z,865,/data/upload/10/d79cf9e0-87__M_Left_thumb_finger.BMP,Arch,2.393,2025-05-05T15:16:01.712845Z,87__M_Left_thumb_finger.BMP,M
+865,866,1,2025-05-05T15:16:08.676405Z,866,/data/upload/10/f16cbe18-87__M_Right_index_finger.BMP,Right Loop,5.285,2025-05-05T15:16:08.676451Z,87__M_Right_index_finger.BMP,M
+866,867,1,2025-05-05T15:16:12.995183Z,867,/data/upload/10/06cb0a5f-87__M_Right_little_finger.BMP,Right Loop,2.595,2025-05-05T15:16:12.995229Z,87__M_Right_little_finger.BMP,M
+867,868,1,2025-05-05T15:16:20.102374Z,868,/data/upload/10/220b9c9d-87__M_Right_middle_finger.BMP,Right Loop,5.34,2025-05-05T15:16:20.102421Z,87__M_Right_middle_finger.BMP,M
+868,869,1,2025-05-05T15:16:24.847983Z,869,/data/upload/10/892aeb6d-87__M_Right_ring_finger.BMP,Right Loop,3.081,2025-05-05T15:16:24.848068Z,87__M_Right_ring_finger.BMP,M
+869,870,1,2025-05-05T15:16:29.108725Z,870,/data/upload/10/8b0d78d0-87__M_Right_thumb_finger.BMP,Arch,2.389,2025-05-05T15:16:29.108817Z,87__M_Right_thumb_finger.BMP,M
+870,871,1,2025-05-05T15:16:33.983745Z,871,/data/upload/10/0de6b91f-88__F_Left_index_finger.BMP,Arch,3.113,2025-05-05T15:16:33.983837Z,88__F_Left_index_finger.BMP,F
+871,872,1,2025-05-05T15:16:39.115872Z,872,/data/upload/10/f2b08dd1-88__F_Left_little_finger.BMP,Arch,3.431,2025-05-05T15:16:39.115986Z,88__F_Left_little_finger.BMP,F
+872,873,1,2025-05-05T15:16:43.563062Z,873,/data/upload/10/26192c85-88__F_Left_middle_finger.BMP,Arch,2.756,2025-05-05T15:16:43.563140Z,88__F_Left_middle_finger.BMP,F
+873,874,1,2025-05-05T15:16:48.563339Z,874,/data/upload/10/9bbba0f3-88__F_Left_ring_finger.BMP,Arch,3.345,2025-05-05T15:16:48.563416Z,88__F_Left_ring_finger.BMP,F
+874,875,1,2025-05-05T15:16:53.486320Z,875,/data/upload/10/2ecdeb60-88__F_Left_thumb_finger.BMP,Arch,2.906,2025-05-05T15:16:53.486409Z,88__F_Left_thumb_finger.BMP,F
+875,876,1,2025-05-05T15:16:59.163903Z,876,/data/upload/10/5100537f-88__F_Right_index_finger.BMP,Tented Arch,4.06,2025-05-05T15:16:59.163952Z,88__F_Right_index_finger.BMP,F
+876,877,1,2025-05-05T15:17:03.780934Z,877,/data/upload/10/372f5cf4-88__F_Right_little_finger.BMP,Arch,2.508,2025-05-05T15:17:03.780984Z,88__F_Right_little_finger.BMP,F
+877,878,1,2025-05-05T15:17:09.049945Z,878,/data/upload/10/5324295f-88__F_Right_middle_finger.BMP,Arch,2.939,2025-05-05T15:17:09.050031Z,88__F_Right_middle_finger.BMP,F
+878,879,1,2025-05-05T15:17:13.041480Z,879,/data/upload/10/b7047152-88__F_Right_ring_finger.BMP,Arch,2.198,2025-05-05T15:17:13.041559Z,88__F_Right_ring_finger.BMP,F
+879,880,1,2025-05-05T15:17:24.987342Z,880,/data/upload/10/1cb0879a-88__F_Right_thumb_finger.BMP,Arch,10.584,2025-05-05T15:17:24.987390Z,88__F_Right_thumb_finger.BMP,F
+880,881,1,2025-05-05T15:17:36.529681Z,881,/data/upload/10/4f85ef77-89__M_Left_index_finger.BMP,Right Loop,9.771,2025-05-05T15:17:36.529725Z,89__M_Left_index_finger.BMP,M
+881,882,1,2025-05-05T15:17:48.338722Z,882,/data/upload/10/ae8aa062-89__M_Left_little_finger.BMP,Right Loop,9.406,2025-05-05T15:17:48.338773Z,89__M_Left_little_finger.BMP,M
+882,883,1,2025-05-05T15:18:06.406117Z,883,/data/upload/10/5cee8070-89__M_Left_middle_finger.BMP,Whorl,16.339,2025-05-05T15:18:06.406207Z,89__M_Left_middle_finger.BMP,M
+883,884,1,2025-05-05T15:18:21.134088Z,884,/data/upload/10/1e74f075-89__M_Left_ring_finger.BMP,Whorl,12.695,2025-05-05T15:18:21.134147Z,89__M_Left_ring_finger.BMP,M
+884,885,1,2025-05-05T15:18:25.279944Z,885,/data/upload/10/e4ec11f9-89__M_Left_thumb_finger.BMP,Arch,2.405,2025-05-05T15:18:25.280015Z,89__M_Left_thumb_finger.BMP,M
+885,886,1,2025-05-05T15:18:34.067785Z,886,/data/upload/10/08aff705-89__M_Right_index_finger.BMP,Left Loop,7.174,2025-05-05T15:18:34.067850Z,89__M_Right_index_finger.BMP,M
+886,887,1,2025-05-05T15:18:44.577148Z,887,/data/upload/10/647d841d-89__M_Right_little_finger.BMP,Arch,8.266,2025-05-05T15:18:44.577203Z,89__M_Right_little_finger.BMP,M
+887,888,1,2025-05-05T15:18:49.380292Z,888,/data/upload/10/46c36a29-89__M_Right_middle_finger.BMP,Arch,3.347,2025-05-05T15:18:49.380337Z,89__M_Right_middle_finger.BMP,M
+888,889,1,2025-05-05T15:19:02.628836Z,889,/data/upload/10/fde701f1-89__M_Right_ring_finger.BMP,Arch,7.389,2025-05-05T15:19:02.628931Z,89__M_Right_ring_finger.BMP,M
+889,890,1,2025-05-05T15:19:06.532662Z,890,/data/upload/10/9007beea-89__M_Right_thumb_finger.BMP,Arch,2.524,2025-05-05T15:19:06.532710Z,89__M_Right_thumb_finger.BMP,M
+890,891,1,2025-05-05T15:19:13.076272Z,891,/data/upload/10/9da2c7c6-90__M_Left_index_finger.BMP,Right Loop,5.229,2025-05-05T15:19:13.076376Z,90__M_Left_index_finger.BMP,M
+891,892,1,2025-05-05T15:19:19.203439Z,892,/data/upload/10/37717466-90__M_Left_little_finger.BMP,Left Loop,4.78,2025-05-05T15:19:19.203487Z,90__M_Left_little_finger.BMP,M
+892,893,1,2025-05-05T15:19:25.586771Z,893,/data/upload/10/d5d337bb-90__M_Left_middle_finger.BMP,Right Loop,4.607,2025-05-05T15:19:25.586812Z,90__M_Left_middle_finger.BMP,M
+893,894,1,2025-05-05T15:19:31.688282Z,894,/data/upload/10/18cc9265-90__M_Left_ring_finger.BMP,Right Loop,4.577,2025-05-05T15:19:31.688355Z,90__M_Left_ring_finger.BMP,M
+894,895,1,2025-05-05T15:19:39.233310Z,895,/data/upload/10/bdf45449-90__M_Left_thumb_finger.BMP,Right Loop,6.179,2025-05-05T15:19:39.233358Z,90__M_Left_thumb_finger.BMP,M
+895,896,1,2025-05-05T15:19:46.822071Z,896,/data/upload/10/c36dfd2d-90__M_Right_index_finger.BMP,Right Loop,5.932,2025-05-05T15:19:46.822114Z,90__M_Right_index_finger.BMP,M
+896,897,1,2025-05-05T15:19:51.979581Z,897,/data/upload/10/86b7fa71-90__M_Right_little_finger.BMP,Right Loop,3.486,2025-05-05T15:19:51.979658Z,90__M_Right_little_finger.BMP,M
+897,898,1,2025-05-05T15:19:57.281911Z,898,/data/upload/10/da73e51e-90__M_Right_middle_finger.BMP,Right Loop,2.676,2025-05-05T15:19:57.282003Z,90__M_Right_middle_finger.BMP,M
+898,899,1,2025-05-05T15:20:01.392640Z,899,/data/upload/10/c17f8f8e-90__M_Right_ring_finger.BMP,Right Loop,2.2,2025-05-05T15:20:01.392741Z,90__M_Right_ring_finger.BMP,M
+899,900,1,2025-05-05T15:20:07.104531Z,900,/data/upload/10/33770034-90__M_Right_thumb_finger.BMP,Right Loop,4.05,2025-05-05T15:20:07.104574Z,90__M_Right_thumb_finger.BMP,M
+900,901,1,2025-05-07T18:16:06.269846Z,901,/data/upload/11/0aff81d4-91__F_Left_index_finger.BMP,Arch,57.503,2025-05-07T18:16:06.269893Z,91__F_Left_index_finger.BMP,F
+901,902,1,2025-05-07T18:16:11.388233Z,902,/data/upload/11/f151d12a-91__F_Left_little_finger.BMP,Arch,2.708,2025-05-07T18:16:11.388307Z,91__F_Left_little_finger.BMP,F
+902,903,1,2025-05-07T18:16:15.478693Z,903,/data/upload/11/9c32881e-91__F_Left_middle_finger.BMP,Arch,2.461,2025-05-07T18:16:15.478738Z,91__F_Left_middle_finger.BMP,F
+903,904,1,2025-05-07T18:16:31.296891Z,904,/data/upload/11/9d7387b5-91__F_Left_ring_finger.BMP,Arch,14.332,2025-05-07T18:16:31.296937Z,91__F_Left_ring_finger.BMP,F
+904,905,1,2025-05-07T18:16:39.433601Z,905,/data/upload/11/44d3864b-91__F_Left_thumb_finger.BMP,Arch,6.24,2025-05-07T18:16:39.433732Z,91__F_Left_thumb_finger.BMP,F
+905,906,1,2025-05-07T18:16:51.464066Z,906,/data/upload/11/d2bc9cb9-91__F_Right_index_finger.BMP,Arch,10.101,2025-05-07T18:16:51.464157Z,91__F_Right_index_finger.BMP,F
+906,907,1,2025-05-07T18:17:20.635229Z,907,/data/upload/11/b148f258-91__F_Right_little_finger.BMP,Right Loop,27.26,2025-05-07T18:17:20.635273Z,91__F_Right_little_finger.BMP,F
+907,908,1,2025-05-07T18:17:26.206067Z,908,/data/upload/11/cf714882-91__F_Right_middle_finger.BMP,Arch,3.474,2025-05-07T18:17:26.206112Z,91__F_Right_middle_finger.BMP,F
+908,909,1,2025-05-07T18:17:33.893685Z,909,/data/upload/11/88e08d53-91__F_Right_ring_finger.BMP,Arch,5.585,2025-05-07T18:17:33.893730Z,91__F_Right_ring_finger.BMP,F
+909,910,1,2025-05-07T18:17:38.827495Z,910,/data/upload/11/df2ece81-91__F_Right_thumb_finger.BMP,Arch,2.816,2025-05-07T18:17:38.827613Z,91__F_Right_thumb_finger.BMP,F
+910,911,1,2025-05-07T18:17:50.041971Z,911,/data/upload/11/38e7bd2d-92__F_Left_index_finger.BMP,Tented Arch,9.378,2025-05-07T18:17:50.042017Z,92__F_Left_index_finger.BMP,F
+911,912,1,2025-05-07T18:17:56.813087Z,912,/data/upload/11/6fec8de2-92__F_Left_little_finger.BMP,Whorl,4.506,2025-05-07T18:17:56.813131Z,92__F_Left_little_finger.BMP,F
+912,913,1,2025-05-07T18:18:12.363939Z,913,/data/upload/11/01209c07-92__F_Left_middle_finger.BMP,Tented Arch,10.988,2025-05-07T18:18:12.364030Z,92__F_Left_middle_finger.BMP,F
+913,914,1,2025-05-07T18:18:30.725890Z,914,/data/upload/11/1ec405dc-92__F_Left_ring_finger.BMP,Left Loop,16.436,2025-05-07T18:18:30.725951Z,92__F_Left_ring_finger.BMP,F
+914,915,1,2025-05-07T18:18:36.853282Z,915,/data/upload/11/e771b044-92__F_Left_thumb_finger.BMP,Right Loop,3.98,2025-05-07T18:18:36.853342Z,92__F_Left_thumb_finger.BMP,F
+915,916,1,2025-05-07T18:18:45.369244Z,916,/data/upload/11/c4ce3c9f-92__F_Right_index_finger.BMP,Right Loop,6.716,2025-05-07T18:18:45.369340Z,92__F_Right_index_finger.BMP,F
+916,917,1,2025-05-07T18:18:51.054094Z,917,/data/upload/11/22be1c47-92__F_Right_little_finger.BMP,Right Loop,3.89,2025-05-07T18:18:51.054187Z,92__F_Right_little_finger.BMP,F
+917,918,1,2025-05-07T18:18:59.493905Z,918,/data/upload/11/7b934513-92__F_Right_middle_finger.BMP,Right Loop,6.264,2025-05-07T18:18:59.493951Z,92__F_Right_middle_finger.BMP,F
+918,919,1,2025-05-07T18:19:03.837111Z,919,/data/upload/11/47f1f635-92__F_Right_ring_finger.BMP,Right Loop,2.588,2025-05-07T18:19:03.837176Z,92__F_Right_ring_finger.BMP,F
+919,920,1,2025-05-07T18:20:06.151224Z,920,/data/upload/11/ac3be802-92__F_Right_thumb_finger.BMP,Right Loop,60.164,2025-05-07T18:20:06.151271Z,92__F_Right_thumb_finger.BMP,F
+920,921,1,2025-05-07T18:20:14.296171Z,921,/data/upload/11/031a8047-93__M_Left_index_finger.BMP,Left Loop,6.135,2025-05-07T18:20:14.296217Z,93__M_Left_index_finger.BMP,M
+921,922,1,2025-05-07T18:20:21.786013Z,922,/data/upload/11/b3dcea3b-93__M_Left_little_finger.BMP,Left Loop,5.616,2025-05-07T18:20:21.786095Z,93__M_Left_little_finger.BMP,M
+922,923,1,2025-05-07T18:20:26.603414Z,923,/data/upload/11/066b9fb8-93__M_Left_middle_finger.BMP,Left Loop,2.979,2025-05-07T18:20:26.603466Z,93__M_Left_middle_finger.BMP,M
+923,924,1,2025-05-07T18:20:34.754056Z,924,/data/upload/11/50f49d77-93__M_Left_ring_finger.BMP,Left Loop,5.93,2025-05-07T18:20:34.754102Z,93__M_Left_ring_finger.BMP,M
+924,925,1,2025-05-07T18:20:40.647375Z,925,/data/upload/11/ceaaa938-93__M_Left_thumb_finger.BMP,Right Loop,3.882,2025-05-07T18:20:40.647420Z,93__M_Left_thumb_finger.BMP,M
+925,926,1,2025-05-07T18:20:45.452971Z,926,/data/upload/11/acbd26a2-93__M_Right_index_finger.BMP,Right Loop,3.078,2025-05-07T18:20:45.453017Z,93__M_Right_index_finger.BMP,M
+926,927,1,2025-05-07T18:20:51.456603Z,927,/data/upload/11/11321964-93__M_Right_little_finger.BMP,Right Loop,4.041,2025-05-07T18:20:51.456672Z,93__M_Right_little_finger.BMP,M
+927,928,1,2025-05-07T18:21:01.065742Z,928,/data/upload/11/41f33ef6-93__M_Right_middle_finger.BMP,Right Loop,7.51,2025-05-07T18:21:01.065826Z,93__M_Right_middle_finger.BMP,M
+928,929,1,2025-05-07T18:21:07.682747Z,929,/data/upload/11/564e2b9b-93__M_Right_ring_finger.BMP,Right Loop,4.488,2025-05-07T18:21:07.682802Z,93__M_Right_ring_finger.BMP,M
+929,930,1,2025-05-07T18:21:56.244146Z,930,/data/upload/11/53d9b543-93__M_Right_thumb_finger.BMP,Right Loop,35.385,2025-05-07T18:21:56.244196Z,93__M_Right_thumb_finger.BMP,M
+930,931,1,2025-05-07T18:22:05.223438Z,931,/data/upload/11/9dc11c9c-94__M_Left_index_finger.BMP,Right Loop,7.092,2025-05-07T18:22:05.223492Z,94__M_Left_index_finger.BMP,M
+931,932,1,2025-05-07T18:22:11.835950Z,932,/data/upload/11/2e86fb12-94__M_Left_little_finger.BMP,Whorl,3.813,2025-05-07T18:22:11.836011Z,94__M_Left_little_finger.BMP,M
+932,933,1,2025-05-07T18:22:16.409640Z,933,/data/upload/11/540e9982-94__M_Left_middle_finger.BMP,Arch,2.682,2025-05-07T18:22:16.409685Z,94__M_Left_middle_finger.BMP,M
+933,934,1,2025-05-07T18:22:31.628838Z,934,/data/upload/11/93a26835-94__M_Left_ring_finger.BMP,Whorl,13.403,2025-05-07T18:22:31.628884Z,94__M_Left_ring_finger.BMP,M
+934,935,1,2025-05-07T18:22:38.250552Z,935,/data/upload/11/a999cf3e-94__M_Left_thumb_finger.BMP,Arch,4.902,2025-05-07T18:22:38.250618Z,94__M_Left_thumb_finger.BMP,M
+935,936,1,2025-05-07T18:22:44.225877Z,936,/data/upload/11/2e444ae7-94__M_Right_index_finger.BMP,Arch,4.093,2025-05-07T18:22:44.225923Z,94__M_Right_index_finger.BMP,M
+936,937,1,2025-05-07T18:22:49.490642Z,937,/data/upload/11/1ccd54f5-94__M_Right_little_finger.BMP,Arch,3.587,2025-05-07T18:22:49.490690Z,94__M_Right_little_finger.BMP,M
+937,938,1,2025-05-07T18:22:54.322730Z,938,/data/upload/11/448a92da-94__M_Right_middle_finger.BMP,Right Loop,2.96,2025-05-07T18:22:54.322798Z,94__M_Right_middle_finger.BMP,M
+938,939,1,2025-05-07T18:23:00.063397Z,939,/data/upload/11/371bbeaa-94__M_Right_ring_finger.BMP,Arch,3.611,2025-05-07T18:23:00.063443Z,94__M_Right_ring_finger.BMP,M
+939,940,1,2025-05-07T18:23:10.918671Z,940,/data/upload/11/a08ba7be-94__M_Right_thumb_finger.BMP,Arch,9.163,2025-05-07T18:23:10.918720Z,94__M_Right_thumb_finger.BMP,M
+940,941,1,2025-05-07T18:23:18.107999Z,941,/data/upload/11/8d0a6b41-95__M_Left_index_finger.BMP,Arch,5.312,2025-05-07T18:23:18.108054Z,95__M_Left_index_finger.BMP,M
+941,942,1,2025-05-07T18:23:23.718818Z,942,/data/upload/11/7a199636-95__M_Left_little_finger.BMP,Arch,3.517,2025-05-07T18:23:23.718867Z,95__M_Left_little_finger.BMP,M
+942,943,1,2025-05-07T18:23:32.427068Z,943,/data/upload/11/21c77794-95__M_Left_middle_finger.BMP,Left Loop,6.918,2025-05-07T18:23:32.427176Z,95__M_Left_middle_finger.BMP,M
+943,944,1,2025-05-07T18:23:38.534581Z,944,/data/upload/11/3fdb5ff1-95__M_Left_ring_finger.BMP,Left Loop,4.123,2025-05-07T18:23:38.534663Z,95__M_Left_ring_finger.BMP,M
+944,945,1,2025-05-07T18:23:44.894146Z,945,/data/upload/11/1880d998-95__M_Left_thumb_finger.BMP,Arch,4.659,2025-05-07T18:23:44.894194Z,95__M_Left_thumb_finger.BMP,M
+945,946,1,2025-05-07T18:23:49.496470Z,946,/data/upload/11/6a7c2658-95__M_Right_index_finger.BMP,Arch,2.876,2025-05-07T18:23:49.496538Z,95__M_Right_index_finger.BMP,M
+946,947,1,2025-05-07T18:23:55.305932Z,947,/data/upload/11/e7ba958b-95__M_Right_little_finger.BMP,Right Loop,3.446,2025-05-07T18:23:55.305991Z,95__M_Right_little_finger.BMP,M
+947,948,1,2025-05-07T18:24:02.159706Z,948,/data/upload/11/42204eee-95__M_Right_middle_finger.BMP,Right Loop,4.657,2025-05-07T18:24:02.159751Z,95__M_Right_middle_finger.BMP,M
+948,949,1,2025-05-07T18:24:14.064800Z,949,/data/upload/11/616bdd18-95__M_Right_ring_finger.BMP,Arch,9.636,2025-05-07T18:24:14.064848Z,95__M_Right_ring_finger.BMP,M
+949,950,1,2025-05-07T18:24:50.512369Z,950,/data/upload/11/11d088a1-95__M_Right_thumb_finger.BMP,Arch,4.335,2025-05-07T18:24:50.512452Z,95__M_Right_thumb_finger.BMP,M
+950,951,1,2025-05-07T18:24:56.897066Z,951,/data/upload/11/fd51f84e-96__M_Left_index_finger.BMP,Arch,4.244,2025-05-07T18:24:56.897114Z,96__M_Left_index_finger.BMP,M
+951,952,1,2025-05-07T18:25:05.320748Z,952,/data/upload/11/0e703bed-96__M_Left_little_finger.BMP,Left Loop,6.6,2025-05-07T18:25:05.320825Z,96__M_Left_little_finger.BMP,M
+952,953,1,2025-05-07T18:25:13.566621Z,953,/data/upload/11/109050c5-96__M_Left_middle_finger.BMP,Right Loop,6.47,2025-05-07T18:25:13.566680Z,96__M_Left_middle_finger.BMP,M
+953,954,1,2025-05-07T18:25:35.487123Z,954,/data/upload/11/4e2f38e1-96__M_Left_ring_finger.BMP,Arch,19.606,2025-05-07T18:25:35.487173Z,96__M_Left_ring_finger.BMP,M
+954,955,1,2025-05-07T18:25:41.491012Z,955,/data/upload/11/37ffef44-96__M_Left_thumb_finger.BMP,Arch,4.034,2025-05-07T18:25:41.491063Z,96__M_Left_thumb_finger.BMP,M
+955,956,1,2025-05-07T18:25:49.457921Z,956,/data/upload/11/95831865-96__M_Right_index_finger.BMP,Whorl,5.955,2025-05-07T18:25:49.457965Z,96__M_Right_index_finger.BMP,M
+956,957,1,2025-05-07T18:25:56.607348Z,957,/data/upload/11/da0582c1-96__M_Right_little_finger.BMP,Whorl,5.377,2025-05-07T18:25:56.607396Z,96__M_Right_little_finger.BMP,M
+957,958,1,2025-05-07T18:26:06.202500Z,958,/data/upload/11/80dc325f-96__M_Right_middle_finger.BMP,Whorl,7.415,2025-05-07T18:26:06.202566Z,96__M_Right_middle_finger.BMP,M
+958,959,1,2025-05-07T18:26:16.937972Z,959,/data/upload/11/1e8f4117-96__M_Right_ring_finger.BMP,Whorl,7.872,2025-05-07T18:26:16.938018Z,96__M_Right_ring_finger.BMP,M
+959,960,1,2025-05-07T18:26:26.031145Z,960,/data/upload/11/1cac9025-96__M_Right_thumb_finger.BMP,Right Loop,7.325,2025-05-07T18:26:26.031196Z,96__M_Right_thumb_finger.BMP,M
+960,961,1,2025-05-07T18:26:34.336097Z,961,/data/upload/11/ae80461c-97__M_Left_index_finger.BMP,Right Loop,6.776,2025-05-07T18:26:34.336157Z,97__M_Left_index_finger.BMP,M
+961,962,1,2025-05-07T18:26:45.093527Z,962,/data/upload/11/ed51398a-97__M_Left_little_finger.BMP,Arch,8.781,2025-05-07T18:26:45.093579Z,97__M_Left_little_finger.BMP,M
+962,963,1,2025-05-07T18:26:52.187645Z,963,/data/upload/11/afc84017-97__M_Left_middle_finger.BMP,Arch,4.224,2025-05-07T18:26:52.187694Z,97__M_Left_middle_finger.BMP,M
+963,964,1,2025-05-07T18:28:24.710557Z,964,/data/upload/11/f2860039-97__M_Left_ring_finger.BMP,Left Loop,14.469,2025-05-07T18:28:24.710666Z,97__M_Left_ring_finger.BMP,M
+964,965,1,2025-05-07T18:28:31.138743Z,965,/data/upload/11/3e58a540-97__M_Left_thumb_finger.BMP,Arch,4.034,2025-05-07T18:28:31.138790Z,97__M_Left_thumb_finger.BMP,M
+965,966,1,2025-05-07T18:28:56.013130Z,966,/data/upload/11/a92a84a4-97__M_Right_index_finger.BMP,Arch,23.146,2025-05-07T18:28:56.013185Z,97__M_Right_index_finger.BMP,M
+966,967,1,2025-05-07T18:29:01.815488Z,967,/data/upload/11/6b133620-97__M_Right_little_finger.BMP,Whorl,4.09,2025-05-07T18:29:01.815557Z,97__M_Right_little_finger.BMP,M
+967,968,1,2025-05-07T18:29:07.893767Z,968,/data/upload/11/7906d4aa-97__M_Right_middle_finger.BMP,Arch,4.0,2025-05-07T18:29:07.893838Z,97__M_Right_middle_finger.BMP,M
+968,969,1,2025-05-07T18:29:23.816217Z,969,/data/upload/11/5e590d4c-97__M_Right_ring_finger.BMP,Whorl,14.428,2025-05-07T18:29:23.816325Z,97__M_Right_ring_finger.BMP,M
+969,970,1,2025-05-07T18:29:39.479067Z,970,/data/upload/11/1228d25b-97__M_Right_thumb_finger.BMP,Arch,13.462,2025-05-07T18:29:39.479116Z,97__M_Right_thumb_finger.BMP,M
+970,971,1,2025-05-07T18:30:07.954281Z,971,/data/upload/11/a75d3a0a-98__M_Left_index_finger.BMP,Right Loop,26.037,2025-05-07T18:30:07.954330Z,98__M_Left_index_finger.BMP,M
+971,972,1,2025-05-07T18:30:36.182918Z,972,/data/upload/11/d8c76658-98__M_Left_little_finger.BMP,Right Loop,10.033,2025-05-07T18:30:36.182965Z,98__M_Left_little_finger.BMP,M
+972,973,1,2025-05-07T18:30:44.237352Z,973,/data/upload/11/922719ba-98__M_Left_middle_finger.BMP,Left Loop,6.246,2025-05-07T18:30:44.237400Z,98__M_Left_middle_finger.BMP,M
+973,974,1,2025-05-07T18:30:50.484920Z,974,/data/upload/11/74ca38b1-98__M_Left_ring_finger.BMP,Left Loop,4.4,2025-05-07T18:30:50.484977Z,98__M_Left_ring_finger.BMP,M
+974,975,1,2025-05-07T18:30:57.551664Z,975,/data/upload/11/802af300-98__M_Left_thumb_finger.BMP,Arch,4.711,2025-05-07T18:30:57.551743Z,98__M_Left_thumb_finger.BMP,M
+975,976,1,2025-05-07T18:31:04.674019Z,976,/data/upload/11/f380b2b0-98__M_Right_index_finger.BMP,Left Loop,5.396,2025-05-07T18:31:04.674077Z,98__M_Right_index_finger.BMP,M
+976,977,1,2025-05-07T18:31:09.127529Z,977,/data/upload/11/017f2a42-98__M_Right_little_finger.BMP,Right Loop,2.688,2025-05-07T18:31:09.127580Z,98__M_Right_little_finger.BMP,M
+977,978,1,2025-05-07T18:31:14.834940Z,978,/data/upload/11/e33e4e1e-98__M_Right_middle_finger.BMP,Right Loop,3.796,2025-05-07T18:31:14.834987Z,98__M_Right_middle_finger.BMP,M
+978,979,1,2025-05-07T18:31:22.123473Z,979,/data/upload/11/2bbe801c-98__M_Right_ring_finger.BMP,Right Loop,5.047,2025-05-07T18:31:22.123547Z,98__M_Right_ring_finger.BMP,M
+979,980,1,2025-05-07T18:31:27.614184Z,980,/data/upload/11/1f4b107b-98__M_Right_thumb_finger.BMP,Arch,3.753,2025-05-07T18:31:27.614229Z,98__M_Right_thumb_finger.BMP,M
+980,981,1,2025-05-07T18:31:40.300030Z,981,/data/upload/11/710d7385-99__M_Left_index_finger.BMP,Right Loop,12.11,2025-05-07T18:32:34.262238Z,99__M_Left_index_finger.BMP,M
+981,982,1,2025-05-07T18:31:48.479198Z,982,/data/upload/11/e2a6c69d-99__M_Left_little_finger.BMP,Left Loop,6.46,2025-05-07T18:31:48.479271Z,99__M_Left_little_finger.BMP,M
+982,983,1,2025-05-07T18:32:11.481452Z,983,/data/upload/11/ff4e813f-99__M_Left_middle_finger.BMP,Left Loop,24.519,2025-05-07T18:32:23.770179Z,99__M_Left_middle_finger.BMP,M
+983,984,1,2025-05-07T18:32:51.806896Z,984,/data/upload/11/17d9733e-99__M_Left_ring_finger.BMP,Left Loop,3.25,2025-05-07T18:32:51.807008Z,99__M_Left_ring_finger.BMP,M
+984,985,1,2025-05-07T18:32:59.107428Z,985,/data/upload/11/83842ec4-99__M_Left_thumb_finger.BMP,Arch,5.033,2025-05-07T18:32:59.107501Z,99__M_Left_thumb_finger.BMP,M
+985,986,1,2025-05-07T18:33:22.518255Z,986,/data/upload/11/219248e9-99__M_Right_index_finger.BMP,Left Loop,21.517,2025-05-07T18:33:22.518303Z,99__M_Right_index_finger.BMP,M
+986,987,1,2025-05-07T18:33:35.994387Z,987,/data/upload/11/bb23cc58-99__M_Right_little_finger.BMP,Arch,11.094,2025-05-07T18:33:35.994523Z,99__M_Right_little_finger.BMP,M
+987,988,1,2025-05-07T18:33:40.532179Z,988,/data/upload/11/92f63ab1-99__M_Right_middle_finger.BMP,Arch,2.805,2025-05-07T18:33:40.532226Z,99__M_Right_middle_finger.BMP,M
+988,989,1,2025-05-07T18:33:47.368739Z,989,/data/upload/11/69295e98-99__M_Right_ring_finger.BMP,Right Loop,5.109,2025-05-07T18:33:47.368842Z,99__M_Right_ring_finger.BMP,M
+989,990,1,2025-05-07T18:33:52.284808Z,990,/data/upload/11/60cf1e1c-99__M_Right_thumb_finger.BMP,Arch,2.818,2025-05-07T18:33:52.284856Z,99__M_Right_thumb_finger.BMP,M
+990,991,1,2025-05-07T18:34:00.276742Z,991,/data/upload/11/46ce5af6-100__M_Left_index_finger.BMP,Left Loop,6.076,2025-05-07T18:34:00.276788Z,100__M_Left_index_finger.BMP,M
+991,992,1,2025-05-07T18:34:05.353320Z,992,/data/upload/11/7c9391c1-100__M_Left_little_finger.BMP,Left Loop,3.136,2025-05-07T18:34:05.353366Z,100__M_Left_little_finger.BMP,M
+992,993,1,2025-05-07T18:34:10.037697Z,993,/data/upload/11/1f5b8059-100__M_Left_middle_finger.BMP,Left Loop,2.727,2025-05-07T18:34:10.037744Z,100__M_Left_middle_finger.BMP,M
+993,994,1,2025-05-07T18:34:16.692250Z,994,/data/upload/11/e3e8c8bb-100__M_Left_ring_finger.BMP,Whorl,5.033,2025-05-07T18:34:16.692303Z,100__M_Left_ring_finger.BMP,M
+994,995,1,2025-05-07T18:34:26.303770Z,995,/data/upload/11/94cc390b-100__M_Left_thumb_finger.BMP,Right Loop,7.952,2025-05-07T18:34:26.303859Z,100__M_Left_thumb_finger.BMP,M
+995,996,1,2025-05-07T18:34:40.003464Z,996,/data/upload/11/a29e76fc-100__M_Right_index_finger.BMP,Whorl,12.091,2025-05-07T18:34:40.003556Z,100__M_Right_index_finger.BMP,M
+996,997,1,2025-05-07T18:34:46.652443Z,997,/data/upload/11/ddf31bb6-100__M_Right_little_finger.BMP,Right Loop,4.375,2025-05-07T18:34:46.652488Z,100__M_Right_little_finger.BMP,M
+997,998,1,2025-05-07T18:35:17.080767Z,998,/data/upload/11/94103703-100__M_Right_middle_finger.BMP,Arch,15.459,2025-05-07T18:35:38.299974Z,100__M_Right_middle_finger.BMP,M
+998,999,1,2025-05-07T18:35:44.166031Z,999,/data/upload/11/2eeae9a0-100__M_Right_ring_finger.BMP,Arch,4.048,2025-05-07T18:35:44.166110Z,100__M_Right_ring_finger.BMP,M
+999,1000,1,2025-05-07T18:35:51.157098Z,1000,/data/upload/11/8855354e-100__M_Right_thumb_finger.BMP,Arch,4.875,2025-05-07T18:35:51.157180Z,100__M_Right_thumb_finger.BMP,M
